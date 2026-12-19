@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-19T01:54:46.772376+00:00",
+  "models": [
+    {
+      "model_id": "PAD-01_DELAY_RISK",
+      "purpose": "Dự báo xác suất chuyến/đơn vận tải trễ so với thời điểm cam kết trước lúc lấy hàng.",
+      "data_source": "historical_operations.csv (1,233 bản ghi; zero GPS/weather leakage)",
+      "label": "is_delayed_vs_committed (1 = thực tế trễ > committed_end_at)",
+      "feature_cutoff": "committed_start_at < 2026-09-04 13:17:00",
+      "split": "Chronological Train=986 / Test=247",
+      "baseline": "DummyMostFreq + Historical Rate (29.72%)",
+      "selected_model": "LogisticRegression(C=0.1) @ operating threshold 0.35",
+      "metrics": {
+        "roc_auc": 0.7413,
+        "pr_auc": 0.5986,
+        "recall_at_035": 0.8608,
+        "precision_at_035": 0.4172,
+        "brier": 0.2098
+      },
+      "limitations": "Không có dữ liệu GPS/thời tiết realtime; chỉ hỗ trợ DSP kiểm tra ưu tiên, không tự đổi lịch.",
+      "version": "v2.0-time-split"
+    },
+    {
+      "model_id": "PAD-02_FLEET_DEMAND",
+      "purpose": "Dự báo số xe cần theo tuần và loại tải trọng (kèm khoảng bất định), hỗ trợ MGR/DSP lập kế hoạch.",
+      "data_source": "historical_operations.csv tổng hợp chuỗi tuần hoàn chỉnh theo vehicle_type (lag nhân quả)",
+      "label": "target_vehicles (tổng lượt phân xe trong tuần)",
+      "feature_cutoff": "week_start < 2026-08-24",
+      "split": "Temporal Backtest Train=114 tuần-xe / Test=39 tuần-xe",
+      "baseline": "NaiveLastPeriod MAE=3.4615, MovingAverage(4w) MAE=3.0321",
+      "selected_model": "HistGB(L1,reg=5)",
+      "metrics": {
+        "test_mae": 2.76,
+        "test_rmse": 3.4608,
+        "test_wape": 0.4047,
+        "interval_p80_half_width": 4.458
+      },
+      "limitations": "Phạm vi chuỗi ~1 năm, cắt tuần rìa chưa đóng sổ; không tự thuê ngoài/giữ xe.",
+      "version": "v2.0-time-split"
+    },
+    {
+      "model_id": "PAD-03_OVERDUE_RECEIVABLES",
+      "purpose": "Xếp hạng ưu tiên khoản phải thu có nguy cơ quá hạn cho FIN/SAL/MGR (tuyệt đối ẩn khỏi GST/DSP/WHS).",
+      "data_source": "historical_payments.csv (1,696 đơn hợp lệ khác CANCELLED; snapshot trước payment_due_date)",
+      "label": "is_overdue_payment",
+      "feature_cutoff": "payment_due_date < 2026-09-04 00:00:00",
+      "split": "Chronological Train=1357 / Test=339",
+      "baseline": "DueDateSortBaseline PR-AUC=0.2384, Recall@Top30%=0.2674",
+      "selected_model": "HistGradientBoosting",
+      "metrics": {
+        "model": "HistGradientBoosting",
+        "roc_auc": 0.7859,
+        "pr_auc": 0.5675,
+        "brier": 0.1854,
+        "recall_top30pct": 0.593,
+        "top_decile_lift": 2.667,
+        "lift_vs_due_date": 2.217
+      },
+      "limitations": "Không tự gửi nhắc nợ; không dùng thuộc tính nhạy cảm/tín dụng ngoài phạm vi BR-14.",
+      "version": "v2.0-time-split"
+    },
+    {
+      "model_id": "PAD-04_WAREHOUSE_ANOMALY",
+      "purpose": "Cảnh báo giao dịch điều chỉnh kho WHS-05 bất thường trình WHS/MGR kiểm tra (rule cứng BR-11 vẫn chặn tồn âm).",
+      "data_source": "historical_warehouse_adjustments.csv (138 phiếu ADJUSTMENT)",
+      "label": "is_whs_anomaly_ground_truth (chỉ dùng eval; IsolationForest học unsupervised)",
+      "feature_cutoff": "Tại thời điểm lập phiếu WHS-05 trước khi MGR duyệt",
+      "split": "Unsupervised scoring + controlled WHS test set (n=138)",
+      "baseline": "IQR Rule đơn biến (vr>0.190)",
+      "selected_model": "Dual_Guard(IQR+IsoForest)",
+      "metrics": {
+        "method": "Dual_Guard(IQR+IsoForest)",
+        "f1": 0.8732,
+        "precision": 0.775,
+        "recall": 1.0,
+        "precision_at_top25": 1.0,
+        "flagged_count": 40,
+        "alerts_per_30days": 13.33
+      },
+      "limitations": "Không tự khóa hoặc hủy phiếu kho; quyết định POSTED/REJECTED hoàn toàn thuộc MGR.",
+      "version": "v2.0-dual-guard"
+    }
+  ]
+}

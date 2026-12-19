@@ -1,0 +1,214 @@
+{
+  "id": "ahamove_surcharges",
+  "provider": "Ahamove (Quy định phí phát sinh xe tải)",
+  "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+  "srs_mapping": [
+    "POL-SAL-002",
+    "POL-TRN-001",
+    "SAL-08"
+  ],
+  "source_url": "https://ahamove.com/dich-vu-xe-tai-ra-mat-tinh-nang-moi-gui-yeu-cau-phi-phat-sinh",
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "title": "HƯỚNG DẪN KHAI BÁO PHỤ PHÍ PHÁT SINH DỊCH VỤ XE 3/4 BÁNH W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS",
+  "block_count": 49,
+  "char_count": 5000,
+  "structured_blocks": [
+    {
+      "tag": "h1",
+      "text": "HƯỚNG DẪN KHAI BÁO PHỤ PHÍ PHÁT SINH DỊCH VỤ XE 3/4 BÁNH"
+    },
+    {
+      "tag": "p",
+      "text": "Dành cho Đối tác xe 3/4 Bánh,"
+    },
+    {
+      "tag": "p",
+      "text": "Nhận thấy Đối tác trong quá trình thực hiện đơn hàng sẽ có phát sinh các chi phí không được đặt trên đơn, Ahamove cho ra mắt tính năng GỬI YÊU CẦU THANH TOÁN PHÍ PHÁT SINH . Tính năng này nhằm đảm bảo quyền lợi về thu nhập và là cơ sở khai báo phát sinh chuẩn chỉnh trong quá trình thực hiện đơn hàng của đối tác."
+    },
+    {
+      "tag": "h1",
+      "text": "1. Lợi ích khi Khai báo phụ phí"
+    },
+    {
+      "tag": "p",
+      "text": "✔️ Bảo vệ Tài khoản của Đối tác trong trường hợp Khách hàng khiếu nại “Thu thêm tiền” vì mọi thông tin phụ phí sẽ được công khai trên đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "✔️ Đối tác có thể nhận được thêm Phụ phí trong trường hợp Khách hàng đồng ý thanh toán cho các dịch vụ phát sinh ngoài đơn hàng (Phí gửi xe, Phí đường bộ, Phí chờ, Phí bốc xếp)"
+    },
+    {
+      "tag": "h4",
+      "text": "LƯU Ý QUAN TRỌNG:"
+    },
+    {
+      "tag": "li",
+      "text": "Đối tác có thể chủ động thông báo và thương lượng với khách hàng về các dịch vụ phát sinh/phụ phí đi kèm, tuy nhiên không được thúc ép khách hàng phải thanh toán dưới mọi hình thức."
+    },
+    {
+      "tag": "li",
+      "text": "Khai báo rõ ràng và trung thực với Ahamove về các khoản phụ phí trên đơn hàng."
+    },
+    {
+      "tag": "li",
+      "text": "Chụp ảnh và cung cấp bằng chứng xác thực theo quy định (tại mục 2)"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp Đối tác không thực hiện Khai báo và có phát sinh khiếu nại từ Khách hàng, Ahamove sẽ áp dụng chế tài xử lý theo quy định Đảm bảo chất lượng."
+    },
+    {
+      "tag": "h1",
+      "text": "2. Định nghĩa các loại phụ phí và bằng chứng cần cung cấp"
+    },
+    {
+      "tag": "h4",
+      "text": "Phụ phí"
+    },
+    {
+      "tag": "h4",
+      "text": "Định nghĩa"
+    },
+    {
+      "tag": "h4",
+      "text": "Bằng chứng"
+    },
+    {
+      "tag": "h4",
+      "text": "Phí giữ xe djfdfdfdfsdd"
+    },
+    {
+      "tag": "tr",
+      "text": "Phí gửi xe phát sinh tại các điểm có thu phí gửi xe trong quá trình thực hiện đơn hàng."
+    },
+    {
+      "tag": "h4",
+      "text": "Phí đường bộ"
+    },
+    {
+      "tag": "tr",
+      "text": "Phí mua vé lưu thông đường bộ, phà hoặc loại hình đường bộ khác liên quan trong quá trình thực hiện đơn."
+    },
+    {
+      "tag": "p",
+      "text": "Ảnh chụp phiếu thu đường bộ (điện tử)"
+    },
+    {
+      "tag": "p",
+      "text": "Ảnh chụp phiếu thu đường bộ (vật lý)"
+    },
+    {
+      "tag": "h4",
+      "text": "Phí chờ"
+    },
+    {
+      "tag": "p",
+      "text": "Phí chờ cho tổng thời gian chờ lấy hàng và chờ bàn giao hàng:"
+    },
+    {
+      "tag": "p",
+      "text": "- Thời gian chờ lấy hàng: thời gian tính từ thời điểm xe có mặt tại điểm lấy hàng đến khi hoàn thành bàn giao hàng tại điểm lấy (không tính thời gian bốc xếp)."
+    },
+    {
+      "tag": "p",
+      "text": "- Thời gian chờ bàn giao hàng: thời gian tính từ thời điểm xe có mặt tại điểm giao hàng đến khi hoàn thành bàn giao hàng tại điểm giao (không tính thời gian bốc xếp)."
+    },
+    {
+      "tag": "h4",
+      "text": "Phí bốc xếp"
+    },
+    {
+      "tag": "tr",
+      "text": "Phí bốc xếp hàng hóa phát sinh trong quá trình bàn giao hàng. (Tham khảo thêm qui định dịch vụ bốc xếp ở cuối bài viết này)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý: Ngoài các bằng chứng trên, Đối tác có thể cung cấp thêm các bằng chứng xác thực liên quan đến việc thu thêm tiền (nếu có)"
+    },
+    {
+      "tag": "h1",
+      "text": "3. Hướng dẫn khai báo trên ứng dụng"
+    },
+    {
+      "tag": "p",
+      "text": "BƯỚC 1: Thông báo và thương lượng với khách hàng về các dịch vụ phát sinh và phụ sinh đi kèm"
+    },
+    {
+      "tag": "p",
+      "text": "BƯỚC 2: Sau khi Khách hàng đồng ý, Đối tác thực hiện Khai báo tại giai đoạn Trước khi cập nhật trạng thái hoàn thành đơn hàng:"
+    },
+    {
+      "tag": "h1",
+      "text": "4. Các câu hỏi thường gặp"
+    },
+    {
+      "tag": "p",
+      "text": "1. Khi nào cần khai báo phụ phí?"
+    },
+    {
+      "tag": "p",
+      "text": "Khi có phát sinh dịch vụ, yêu cầu từ phía khách hàng và 2 bên có thoả thuận về khoản chi phí này."
+    },
+    {
+      "tag": "p",
+      "text": "2. Tôi có nhận được phụ phí sau khi Khai Báo không?"
+    },
+    {
+      "tag": "p",
+      "text": "Sau khi đối tác thực hiện khai báo (có sự đồng thuận từ khách hàng), Đối tác có thể nhận lại được khoản phụ phí trên do khách hàng chi trả theo hình thức chi trả của đơn hàng. - Đơn trả cước qua ví , đối tác cần yêu cầu Khách hàng thao tác THANH TOÁN trên app của Khách. - Đơn trả cước bằng tiền mặt , đối tác cần thu tiền của Khách theo số tiền phát sinh trên app."
+    },
+    {
+      "tag": "p",
+      "text": "3. Đối tác có bị trừ thuế TNCN khi thực hiện khai báo các khoản phụ phí không?"
+    },
+    {
+      "tag": "p",
+      "text": "Căn cứ theo Nghị định số 126/2020/NĐ-CP ngày 19/10/2020 về Quy định chi tiết một số điều luật quản lý Thuế, áp dụng thuế TNCN (1,5%) đối với các khoản thưởng, hỗ trợ đạt doanh số, chi hỗ trợ bằng tiền hoặc không bằng tiền (“Khoản Thưởng” theo Nghị định số 126/2020/NĐ-CP ngày 19/10/2020). Vì vậy đối với các khoản phụ phí được khai báo (trừ phí gửi xe, phí đường bộ) đều được trừ thuế TNCN (1.5%) theo quy định của Cơ quan Thuế. Số tiền tạm trích giữ liên quan đến nghĩa vụ thuế phát sinh từ doanh thu được chia và các khoản hỗ trợ phát sinh trong năm của Đối tác sẽ nhằm phục vụ cho kế hoạch thực hiện nghĩa vụ thuế 2024."
+    },
+    {
+      "tag": "p",
+      "text": "4. Nếu không khai báo thì có ảnh hưởng gì không?"
+    },
+    {
+      "tag": "p",
+      "text": "Trường hợp đối tác thu thêm tiền nhưng không khai báo qua app, Đối tác sẽ chịu mọi chế tài liên quan nếu phía Khách hàng khiếu nại vấn đề “Thu thêm tiền”."
+    },
+    {
+      "tag": "p",
+      "text": "5. Tại sao tôi phải khai báo?"
+    },
+    {
+      "tag": "p",
+      "text": "Việc khai báo nhằm hỗ trợ Ahamove ghi nhận các thông tin đơn hàng thực tế và là cơ sở để bảo vệ quyền lợi của Đối tác khi có phát sinh khiếu nại."
+    },
+    {
+      "tag": "p",
+      "text": "6. Tôi có thể Khai Báo phụ phí sau khi hoàn thành đơn hàng được không?"
+    },
+    {
+      "tag": "p",
+      "text": "Đối tác lưu ý : Mỗi đơn hàng chỉ được khai báo phụ phí 1 lần duy nhất TRƯỚC KHI HOÀN THÀNH ĐƠN HÀNG (Theo hướng dẫn tại mục 3). Vì vậy vui lòng thực hiện Khai báo và kiểm tra các thông tin trước khi hoàn thành đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "7. Với những đơn hàng nào thì tôi có thể áp dụng khai báo phụ phí?"
+    },
+    {
+      "tag": "p",
+      "text": "Khai báo phụ phí phát sinh chỉ áp dụng với đơn hàng của dịch vụ siêu tốc, doanh nghiệp, tiết kiệm trong ngày."
+    },
+    {
+      "tag": "h1",
+      "text": "THAM KHẢO THÊM"
+    },
+    {
+      "tag": "p",
+      "text": "Quy định BỐC XẾP"
+    },
+    {
+      "tag": "p",
+      "text": "Nếu cần hỗ trợ về các vấn đề khác, Quý Đối tác vui lòng yêu cầu trợ giúp tại mục Thêm > Trợ giúp > Trò chuyện ngay trên ứng dụng Tài xế Aha hoặc liên hệ Tổng đài Ahamove : 1900 54 54 11"
+    }
+  ],
+  "full_markdown": "# HƯỚNG DẪN KHAI BÁO PHỤ PHÍ PHÁT SINH DỊCH VỤ XE 3/4 BÁNH\n\nDành cho Đối tác xe 3/4 Bánh,\nNhận thấy Đối tác trong quá trình thực hiện đơn hàng sẽ có phát sinh các chi phí không được đặt trên đơn, Ahamove cho ra mắt tính năng GỬI YÊU CẦU THANH TOÁN PHÍ PHÁT SINH . Tính năng này nhằm đảm bảo quyền lợi về thu nhập và là cơ sở khai báo phát sinh chuẩn chỉnh trong quá trình thực hiện đơn hàng của đối tác.\n\n# 1. Lợi ích khi Khai báo phụ phí\n\n✔️ Bảo vệ Tài khoản của Đối tác trong trường hợp Khách hàng khiếu nại “Thu thêm tiền” vì mọi thông tin phụ phí sẽ được công khai trên đơn hàng.\n✔️ Đối tác có thể nhận được thêm Phụ phí trong trường hợp Khách hàng đồng ý thanh toán cho các dịch vụ phát sinh ngoài đơn hàng (Phí gửi xe, Phí đường bộ, Phí chờ, Phí bốc xếp)\n\n#### LƯU Ý QUAN TRỌNG:\n\n- Đối tác có thể chủ động thông báo và thương lượng với khách hàng về các dịch vụ phát sinh/phụ phí đi kèm, tuy nhiên không được thúc ép khách hàng phải thanh toán dưới mọi hình thức.\n- Khai báo rõ ràng và trung thực với Ahamove về các khoản phụ phí trên đơn hàng.\n- Chụp ảnh và cung cấp bằng chứng xác thực theo quy định (tại mục 2)\n- Trường hợp Đối tác không thực hiện Khai báo và có phát sinh khiếu nại từ Khách hàng, Ahamove sẽ áp dụng chế tài xử lý theo quy định Đảm bảo chất lượng.\n\n# 2. Định nghĩa các loại phụ phí và bằng chứng cần cung cấp\n\n#### Phụ phí\n\n#### Định nghĩa\n\n#### Bằng chứng\n\n#### Phí giữ xe djfdfdfdfsdd\n\n| Phí gửi xe phát sinh tại các điểm có thu phí gửi xe trong quá trình thực hiện đơn hàng. |\n\n#### Phí đường bộ\n\n| Phí mua vé lưu thông đường bộ, phà hoặc loại hình đường bộ khác liên quan trong quá trình thực hiện đơn. |\nẢnh chụp phiếu thu đường bộ (điện tử)\nẢnh chụp phiếu thu đường bộ (vật lý)\n\n#### Phí chờ\n\nPhí chờ cho tổng thời gian chờ lấy hàng và chờ bàn giao hàng:\n- Thời gian chờ lấy hàng: thời gian tính từ thời điểm xe có mặt tại điểm lấy hàng đến khi hoàn thành bàn giao hàng tại điểm lấy (không tính thời gian bốc xếp).\n- Thời gian chờ bàn giao hàng: thời gian tính từ thời điểm xe có mặt tại điểm giao hàng đến khi hoàn thành bàn giao hàng tại điểm giao (không tính thời gian bốc xếp).\n\n#### Phí bốc xếp\n\n| Phí bốc xếp hàng hóa phát sinh trong quá trình bàn giao hàng. (Tham khảo thêm qui định dịch vụ bốc xếp ở cuối bài viết này) |\nLưu ý: Ngoài các bằng chứng trên, Đối tác có thể cung cấp thêm các bằng chứng xác thực liên quan đến việc thu thêm tiền (nếu có)\n\n# 3. Hướng dẫn khai báo trên ứng dụng\n\nBƯỚC 1: Thông báo và thương lượng với khách hàng về các dịch vụ phát sinh và phụ sinh đi kèm\nBƯỚC 2: Sau khi Khách hàng đồng ý, Đối tác thực hiện Khai báo tại giai đoạn Trước khi cập nhật trạng thái hoàn thành đơn hàng:\n\n# 4. Các câu hỏi thường gặp\n\n1. Khi nào cần khai báo phụ phí?\nKhi có phát sinh dịch vụ, yêu cầu từ phía khách hàng và 2 bên có thoả thuận về khoản chi phí này.\n2. Tôi có nhận được phụ phí sau khi Khai Báo không?\nSau khi đối tác thực hiện khai báo (có sự đồng thuận từ khách hàng), Đối tác có thể nhận lại được khoản phụ phí trên do khách hàng chi trả theo hình thức chi trả của đơn hàng. - Đơn trả cước qua ví , đối tác cần yêu cầu Khách hàng thao tác THANH TOÁN trên app của Khách. - Đơn trả cước bằng tiền mặt , đối tác cần thu tiền của Khách theo số tiền phát sinh trên app.\n3. Đối tác có bị trừ thuế TNCN khi thực hiện khai báo các khoản phụ phí không?\nCăn cứ theo Nghị định số 126/2020/NĐ-CP ngày 19/10/2020 về Quy định chi tiết một số điều luật quản lý Thuế, áp dụng thuế TNCN (1,5%) đối với các khoản thưởng, hỗ trợ đạt doanh số, chi hỗ trợ bằng tiền hoặc không bằng tiền (“Khoản Thưởng” theo Nghị định số 126/2020/NĐ-CP ngày 19/10/2020). Vì vậy đối với các khoản phụ phí được khai báo (trừ phí gửi xe, phí đường bộ) đều được trừ thuế TNCN (1.5%) theo quy định của Cơ quan Thuế. Số tiền tạm trích giữ liên quan đến nghĩa vụ thuế phát sinh từ doanh thu được chia và các khoản hỗ trợ phát sinh trong năm của Đối tác sẽ nhằm phục vụ cho kế hoạch thực hiện nghĩa vụ thuế 2024.\n4. Nếu không khai báo thì có ảnh hưởng gì không?\nTrường hợp đối tác thu thêm tiền nhưng không khai báo qua app, Đối tác sẽ chịu mọi chế tài liên quan nếu phía Khách hàng khiếu nại vấn đề “Thu thêm tiền”.\n5. Tại sao tôi phải khai báo?\nViệc khai báo nhằm hỗ trợ Ahamove ghi nhận các thông tin đơn hàng thực tế và là cơ sở để bảo vệ quyền lợi của Đối tác khi có phát sinh khiếu nại.\n6. Tôi có thể Khai Báo phụ phí sau khi hoàn thành đơn hàng được không?\nĐối tác lưu ý : Mỗi đơn hàng chỉ được khai báo phụ phí 1 lần duy nhất TRƯỚC KHI HOÀN THÀNH ĐƠN HÀNG (Theo hướng dẫn tại mục 3). Vì vậy vui lòng thực hiện Khai báo và kiểm tra các thông tin trước khi hoàn thành đơn hàng.\n7. Với những đơn hàng nào thì tôi có thể áp dụng khai báo phụ phí?\nKhai báo phụ phí phát sinh chỉ áp dụng với đơn hàng của dịch vụ siêu tốc, doanh nghiệp, tiết kiệm trong ngày.\n\n# THAM KHẢO THÊM\n\nQuy định BỐC XẾP\nNếu cần hỗ trợ về các vấn đề khác, Quý Đối tác vui lòng yêu cầu trợ giúp tại mục Thêm > Trợ giúp > Trò chuyện ngay trên ứng dụng Tài xế Aha hoặc liên hệ Tổng đài Ahamove : 1900 54 54 11"
+}

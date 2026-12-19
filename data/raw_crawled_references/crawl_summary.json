@@ -1,0 +1,263 @@
+{
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "total_targets": 14,
+  "succeeded": 12,
+  "blocked_or_failed": 2,
+  "results": [
+    {
+      "id": "lalamove_privacy",
+      "provider": "Lalamove Vietnam",
+      "domain_group": "FREIGHT_AND_PRIVACY",
+      "srs_mapping": [
+        "POL-COM-001",
+        "POL-PUB-001"
+      ],
+      "url": "https://www.lalamove.com/vi-vn/privacy-policy",
+      "final_url": "https://www.lalamove.com/vi-vn/privacy-policy",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "Chính sách bảo mật cho người dùng | Lalamove Vietnam Follow us on Facebook Follow us on Instagram Follow us on Youtube",
+      "block_count": 115,
+      "char_count": 43370,
+      "saved_file": "data/raw_crawled_references/lalamove_privacy.json",
+      "note": ""
+    },
+    {
+      "id": "lalamove_terms",
+      "provider": "Lalamove Vietnam",
+      "domain_group": "FREIGHT_AND_PRIVACY",
+      "srs_mapping": [
+        "POL-SAL-001",
+        "POL-TRN-001",
+        "POL-SAL-002"
+      ],
+      "url": "https://www.lalamove.com/vi-vn/terms-and-conditions",
+      "final_url": "https://www.lalamove.com/vi-vn/terms-and-conditions",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "Điều khoản và Điều kiện đối với người dùng | Lalamove Vietnam Follow us on Facebook Follow us on Instagram Follow us on Youtube",
+      "block_count": 450,
+      "char_count": 145971,
+      "saved_file": "data/raw_crawled_references/lalamove_terms.json",
+      "note": ""
+    },
+    {
+      "id": "lalamove_faq",
+      "provider": "Lalamove Vietnam",
+      "domain_group": "FREIGHT_AND_PRIVACY",
+      "srs_mapping": [
+        "FAQ-PUB-001",
+        "FAQ-TRN-001"
+      ],
+      "url": "https://www.lalamove.com/vi-vn/faq",
+      "final_url": "https://www.lalamove.com/vi-vn/faq",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "Frequently Asked Questions | Same Day Delivery | Lalamove Follow us on Facebook Follow us on Instagram Follow us on Youtube",
+      "block_count": 745,
+      "char_count": 130529,
+      "saved_file": "data/raw_crawled_references/lalamove_faq.json",
+      "note": ""
+    },
+    {
+      "id": "lalamove_pricing_truck",
+      "provider": "Lalamove Vietnam",
+      "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+      "srs_mapping": [
+        "POL-TRN-001",
+        "SAL-08",
+        "GUIDE-PUB-001"
+      ],
+      "url": "https://www.lalamove.com/vi-vn/all-vehicle-pricing-detail",
+      "final_url": "https://www.lalamove.com/vi-vn/bang-gia-giao-hang",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "Bảng Giá Giao Hàng và Di Chuyển Lalamove Follow us on Facebook Follow us on Instagram Follow us on Youtube",
+      "block_count": 1034,
+      "char_count": 59419,
+      "saved_file": "data/raw_crawled_references/lalamove_pricing_truck.json",
+      "note": ""
+    },
+    {
+      "id": "ahamove_truck_handbook",
+      "provider": "Ahamove",
+      "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+      "srs_mapping": [
+        "POL-TRN-001",
+        "SOP-TRN-001",
+        "SAL-08"
+      ],
+      "url": "https://www.ahamove.com/xe-taivan-so-tay-truc-tuyen-danh-cho-doi-tac-ahamove",
+      "final_url": "https://ahamove.com/xe-taivan-so-tay-truc-tuyen-danh-cho-doi-tac-ahamove",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "[XE TẢI/VAN] SỔ TAY TRỰC TUYẾN DÀNH CHO ĐỐI TÁC AHAMOVE",
+      "block_count": 28,
+      "char_count": 1993,
+      "saved_file": "data/raw_crawled_references/ahamove_truck_handbook.json",
+      "note": ""
+    },
+    {
+      "id": "ahamove_boc_xep",
+      "provider": "Ahamove (Quy định bốc xếp xe tải)",
+      "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+      "srs_mapping": [
+        "POL-TRN-001",
+        "SAL-08"
+      ],
+      "url": "https://ahamove.com/dich-vu-boc-xep-ahamove",
+      "final_url": "https://ahamove.com/dich-vu-boc-xep-ahamove",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "THÔNG TIN VỀ DỊCH VỤ BỐC XẾP AHAMOVE W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS",
+      "block_count": 176,
+      "char_count": 16491,
+      "saved_file": "data/raw_crawled_references/ahamove_boc_xep.json",
+      "note": ""
+    },
+    {
+      "id": "ahamove_surcharges",
+      "provider": "Ahamove (Quy định phí phát sinh xe tải)",
+      "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+      "srs_mapping": [
+        "POL-SAL-002",
+        "POL-TRN-001",
+        "SAL-08"
+      ],
+      "url": "https://ahamove.com/dich-vu-xe-tai-ra-mat-tinh-nang-moi-gui-yeu-cau-phi-phat-sinh",
+      "final_url": "https://ahamove.com/dich-vu-xe-tai-ra-mat-tinh-nang-moi-gui-yeu-cau-phi-phat-sinh",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "HƯỚNG DẪN KHAI BÁO PHỤ PHÍ PHÁT SINH DỊCH VỤ XE 3/4 BÁNH W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS",
+      "block_count": 49,
+      "char_count": 5000,
+      "saved_file": "data/raw_crawled_references/ahamove_surcharges.json",
+      "note": ""
+    },
+    {
+      "id": "ahamove_truck_pricing",
+      "provider": "Ahamove (Thông tin xe tải/van)",
+      "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+      "srs_mapping": [
+        "POL-TRN-001",
+        "GUIDE-PUB-001"
+      ],
+      "url": "https://ahamove.com/thong-tin-bang-gia-chiet-khau-cua-dich-vu-xe-ba-gac-ban-tai-xe-tai-tai-van",
+      "final_url": "https://ahamove.com/thong-tin-bang-gia-chiet-khau-cua-dich-vu-xe-ba-gac-ban-tai-xe-tai-tai-van",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "THÔNG TIN, BẢNG GIÁ & CHIẾT KHẤU CỦA DỊCH VỤ XE BA GÁC, BÁN TẢI, XE TẢI & TẢI VAN W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS",
+      "block_count": 41,
+      "char_count": 4763,
+      "saved_file": "data/raw_crawled_references/ahamove_truck_pricing.json",
+      "note": ""
+    },
+    {
+      "id": "sec_warehouse_services",
+      "provider": "SEC Warehouse",
+      "domain_group": "WAREHOUSE",
+      "srs_mapping": [
+        "POL-WHS-001",
+        "SOP-WHS-001",
+        "GUIDE-PUB-001"
+      ],
+      "url": "https://sec-warehouse.vn/dich-vu-cho-thue-kho",
+      "final_url": "https://sec-warehouse.vn/dich-vu-cho-thue-kho",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "Dịch Vụ Cho Thuê Kho Xưởng Uy Tín - SEC Warehouse",
+      "block_count": 33,
+      "char_count": 2457,
+      "saved_file": "data/raw_crawled_references/sec_warehouse_services.json",
+      "note": ""
+    },
+    {
+      "id": "sec_warehouse_pricing",
+      "provider": "SEC Warehouse",
+      "domain_group": "WAREHOUSE",
+      "srs_mapping": [
+        "GUIDE-PUB-001",
+        "POL-WHS-001",
+        "POL-SAL-001"
+      ],
+      "url": "https://sec-warehouse.vn/bang-gia-cho-thue-kho",
+      "final_url": "https://sec-warehouse.vn/bang-gia-cho-thue-kho",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "Bảng Giá Dịch Vụ Cho Thuê Kho Tp.HCM và Hà Nội 2026",
+      "block_count": 131,
+      "char_count": 9557,
+      "saved_file": "data/raw_crawled_references/sec_warehouse_pricing.json",
+      "note": ""
+    },
+    {
+      "id": "sec_warehouse_tips",
+      "provider": "SEC Warehouse (Quy chuẩn & Kinh nghiệm lưu kho)",
+      "domain_group": "WAREHOUSE",
+      "srs_mapping": [
+        "POL-WHS-001",
+        "FAQ-WHS-001"
+      ],
+      "url": "https://sec-warehouse.vn/meo-hay-nen-biet-khi-luu-kho-hang-hoa.html",
+      "final_url": "https://sec-warehouse.vn/meo-hay-nen-biet-khi-luu-kho-hang-hoa.html",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "Mẹo hay nên biết khi sử dụng kho để lưu trữ hàng hóa",
+      "block_count": 62,
+      "char_count": 5304,
+      "saved_file": "data/raw_crawled_references/sec_warehouse_tips.json",
+      "note": ""
+    },
+    {
+      "id": "viettelpost_privacy_spa",
+      "provider": "Viettel Post",
+      "domain_group": "FREIGHT_AND_PRIVACY",
+      "srs_mapping": [
+        "POL-COM-001"
+      ],
+      "url": "https://viettelpost.com.vn/chinh-sach-bao-mat/",
+      "final_url": "https://viettelpost.com.vn/chinh-sach-bao-mat/",
+      "status_code": 200,
+      "outcome": "SPA_JS_RENDERED_OR_EMPTY",
+      "title": "",
+      "block_count": 0,
+      "char_count": 0,
+      "saved_file": null,
+      "note": "Trang render bằng JavaScript (SPA) hoặc nội dung HTML tĩnh ngắn."
+    },
+    {
+      "id": "ghn_terms_protected",
+      "provider": "Giao Hang Nhanh (GHN)",
+      "domain_group": "FREIGHT_AND_PRIVACY",
+      "srs_mapping": [
+        "POL-TRN-001"
+      ],
+      "url": "https://ghn.vn/pages/dieu-khoan-su-dung",
+      "final_url": "https://ghn.vn/pages/dieu-khoan-su-dung",
+      "status_code": 200,
+      "outcome": "SUCCESS",
+      "title": "Điều khoản sử dụng dịch vụ Giao Hàng Nhanh – GHN.VN Giao Hàng Nhanh",
+      "block_count": 33,
+      "char_count": 3714,
+      "saved_file": "data/raw_crawled_references/ghn_terms_protected.json",
+      "note": ""
+    },
+    {
+      "id": "mioto_policies_spa",
+      "provider": "Mioto",
+      "domain_group": "VEHICLE_RENTAL",
+      "srs_mapping": [
+        "POL-RNT-001"
+      ],
+      "url": "https://www.mioto.vn/policies",
+      "final_url": "https://www.mioto.vn/policies",
+      "status_code": 200,
+      "outcome": "SPA_JS_RENDERED_OR_EMPTY",
+      "title": "Mioto - Ứng dụng cho thuê xe tự lái & có tài xế 4-7 chỗ",
+      "block_count": 0,
+      "char_count": 0,
+      "saved_file": null,
+      "note": "Trang render bằng JavaScript (SPA) hoặc nội dung HTML tĩnh ngắn."
+    }
+  ]
+}

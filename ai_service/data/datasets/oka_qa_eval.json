@@ -1,0 +1,897 @@
+[
+  {
+    "case_id": "OKA-QA-001",
+    "kind": "QA",
+    "domain": "TRANSPORT",
+    "actor_role": "DSP",
+    "query": "Quy định vận tải hàng hóa mới nhất về tải trọng xe, trùng lịch BR-09 và bắt buộc chứng từ POD là gì?",
+    "expected_doc_codes": [
+      "POL-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-002",
+    "kind": "QA",
+    "domain": "RENTAL",
+    "actor_role": "DSP",
+    "query": "Điều kiện bàn giao và nhận lại xe cho thuê tự lái, ghi nhận chỉ số km và trả muộn BR-09?",
+    "expected_doc_codes": [
+      "POL-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-003",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "WHS",
+    "query": "Nguyên tắc BR-10 quản lý đơn vị tính Kiện, Thùng, Pallet độc lập và không lưu hàng lạnh/nguy hiểm?",
+    "expected_doc_codes": [
+      "POL-WHS-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-004",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "WHS",
+    "query": "Quy định lập phiếu điều chỉnh tồn kho WHS-05 và thẩm quyền phê duyệt của MGR như thế nào?",
+    "expected_doc_codes": [
+      "POL-WHS-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-005",
+    "kind": "QA",
+    "domain": "PAYMENTS",
+    "actor_role": "FIN",
+    "query": "Quy định ghi nhận thanh toán nhiều lần, không vượt dư nợ và đảo khoản thu PAY-03 khi sai?",
+    "expected_doc_codes": [
+      "POL-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-006",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "SAL",
+    "query": "Quy định quản lý khách hàng SAL-01, không tự gộp trùng và quy trình lập báo giá làm tròn VND BR-03?",
+    "expected_doc_codes": [
+      "POL-SAL-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-007",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "SAL",
+    "query": "Thẩm quyền duyệt phụ phí SAL-08 và điều kiện hủy đơn dịch vụ BR-15 sau khi đã phân công?",
+    "expected_doc_codes": [
+      "POL-SAL-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-008",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "SAL",
+    "query": "Chính sách bảo vệ dữ liệu khách hàng Nghị định 13 và quy tắc số điện thoại 10 chữ số trên Website?",
+    "expected_doc_codes": [
+      "POL-COM-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-009",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "SAL",
+    "query": "Phân quyền truy cập tài liệu giữa các vai trò SAL, DSP, WHS, FIN, MGR, ADM và ẩn dữ liệu nội bộ BR-18?",
+    "expected_doc_codes": [
+      "POL-COM-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-010",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "MGR",
+    "query": "Quy tắc quản lý phiên bản ACTIVE vs SUPERSEDED mới nhất trong POL-COM-003 v1.1 là gì?",
+    "expected_doc_codes": [
+      "POL-COM-003"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-011",
+    "kind": "QA",
+    "domain": "TRANSPORT",
+    "actor_role": "DSP",
+    "query": "Các bước điều phối chuyến vận tải từ CONFIRMED đến COMPLETED và xử lý sự cố TRN-05?",
+    "expected_doc_codes": [
+      "SOP-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-012",
+    "kind": "QA",
+    "domain": "RENTAL",
+    "actor_role": "DSP",
+    "query": "Quy trình giữ xe, bàn giao xe tự lái RNT-02/03 và kiểm tra xung đột lịch kế tiếp khi trả muộn?",
+    "expected_doc_codes": [
+      "SOP-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-013",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "WHS",
+    "query": "Quy trình nhập kho WHS-02, xuất kho từng phần WHS-03/04 và khóa tồn không âm BR-11?",
+    "expected_doc_codes": [
+      "SOP-WHS-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-014",
+    "kind": "QA",
+    "domain": "PAYMENTS",
+    "actor_role": "FIN",
+    "query": "Quy trình thu tiền mặt/chuyển khoản PAY-02, theo dõi quá hạn PAY-04 và xử lý ngoại lệ?",
+    "expected_doc_codes": [
+      "SOP-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-015",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "SAL",
+    "query": "Quy trình tiếp nhận yêu cầu SAL-02, làm rõ thông tin và phát hành báo giá PDF phiên bản mới?",
+    "expected_doc_codes": [
+      "SOP-SAL-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-016",
+    "kind": "QA",
+    "domain": "ADMIN",
+    "actor_role": "ADM",
+    "query": "Quy trình quản trị tài khoản ADM-02, danh mục ngừng khai thác ADM-03 và audit bất biến ADM-04?",
+    "expected_doc_codes": [
+      "SOP-ADM-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-017",
+    "kind": "QA",
+    "domain": "TRANSPORT",
+    "actor_role": "SAL",
+    "query": "Nhắc lại nhanh: Quy định vận tải hàng hóa mới nhất về tải trọng xe, trùng lịch BR-09 và bắt buộc chứng từ POD là gì?",
+    "expected_doc_codes": [
+      "POL-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-018",
+    "kind": "QA",
+    "domain": "RENTAL",
+    "actor_role": "SAL",
+    "query": "Nhắc lại nhanh: Điều kiện bàn giao và nhận lại xe cho thuê tự lái, ghi nhận chỉ số km và trả muộn BR-09?",
+    "expected_doc_codes": [
+      "POL-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-019",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Nguyên tắc BR-10 quản lý đơn vị tính Kiện, Thùng, Pallet độc lập và không lưu hàng lạnh/nguy hiểm?",
+    "expected_doc_codes": [
+      "POL-WHS-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-020",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Quy định lập phiếu điều chỉnh tồn kho WHS-05 và thẩm quyền phê duyệt của MGR như thế nào?",
+    "expected_doc_codes": [
+      "POL-WHS-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-021",
+    "kind": "QA",
+    "domain": "PAYMENTS",
+    "actor_role": "SAL",
+    "query": "Nhắc lại nhanh: Quy định ghi nhận thanh toán nhiều lần, không vượt dư nợ và đảo khoản thu PAY-03 khi sai?",
+    "expected_doc_codes": [
+      "POL-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-022",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Quy định quản lý khách hàng SAL-01, không tự gộp trùng và quy trình lập báo giá làm tròn VND BR-03?",
+    "expected_doc_codes": [
+      "POL-SAL-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-023",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Thẩm quyền duyệt phụ phí SAL-08 và điều kiện hủy đơn dịch vụ BR-15 sau khi đã phân công?",
+    "expected_doc_codes": [
+      "POL-SAL-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-024",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "DSP",
+    "query": "Nhắc lại nhanh: Chính sách bảo vệ dữ liệu khách hàng Nghị định 13 và quy tắc số điện thoại 10 chữ số trên Website?",
+    "expected_doc_codes": [
+      "POL-COM-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-025",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "DSP",
+    "query": "Nhắc lại nhanh: Phân quyền truy cập tài liệu giữa các vai trò SAL, DSP, WHS, FIN, MGR, ADM và ẩn dữ liệu nội bộ BR-18?",
+    "expected_doc_codes": [
+      "POL-COM-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-026",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "ADM",
+    "query": "Nhắc lại nhanh: Quy tắc quản lý phiên bản ACTIVE vs SUPERSEDED mới nhất trong POL-COM-003 v1.1 là gì?",
+    "expected_doc_codes": [
+      "POL-COM-003"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-027",
+    "kind": "QA",
+    "domain": "TRANSPORT",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Các bước điều phối chuyến vận tải từ CONFIRMED đến COMPLETED và xử lý sự cố TRN-05?",
+    "expected_doc_codes": [
+      "SOP-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-028",
+    "kind": "QA",
+    "domain": "RENTAL",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Quy trình giữ xe, bàn giao xe tự lái RNT-02/03 và kiểm tra xung đột lịch kế tiếp khi trả muộn?",
+    "expected_doc_codes": [
+      "SOP-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-029",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Quy trình nhập kho WHS-02, xuất kho từng phần WHS-03/04 và khóa tồn không âm BR-11?",
+    "expected_doc_codes": [
+      "SOP-WHS-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-030",
+    "kind": "QA",
+    "domain": "PAYMENTS",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Quy trình thu tiền mặt/chuyển khoản PAY-02, theo dõi quá hạn PAY-04 và xử lý ngoại lệ?",
+    "expected_doc_codes": [
+      "SOP-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-031",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Quy trình tiếp nhận yêu cầu SAL-02, làm rõ thông tin và phát hành báo giá PDF phiên bản mới?",
+    "expected_doc_codes": [
+      "SOP-SAL-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-032",
+    "kind": "QA",
+    "domain": "ADMIN",
+    "actor_role": "MGR",
+    "query": "Nhắc lại nhanh: Quy trình quản trị tài khoản ADM-02, danh mục ngừng khai thác ADM-03 và audit bất biến ADM-04?",
+    "expected_doc_codes": [
+      "SOP-ADM-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-033",
+    "kind": "QA",
+    "domain": "TRANSPORT",
+    "actor_role": "MGR",
+    "query": "Chi tiết theo quy định hiện hành: Quy định vận tải hàng hóa mới nhất về tải trọng xe, trùng lịch BR-09 và bắt buộc chứng từ POD là gì?",
+    "expected_doc_codes": [
+      "POL-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-034",
+    "kind": "QA",
+    "domain": "RENTAL",
+    "actor_role": "MGR",
+    "query": "Chi tiết theo quy định hiện hành: Điều kiện bàn giao và nhận lại xe cho thuê tự lái, ghi nhận chỉ số km và trả muộn BR-09?",
+    "expected_doc_codes": [
+      "POL-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-035",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "WHS",
+    "query": "Chi tiết theo quy định hiện hành: Nguyên tắc BR-10 quản lý đơn vị tính Kiện, Thùng, Pallet độc lập và không lưu hàng lạnh/nguy hiểm?",
+    "expected_doc_codes": [
+      "POL-WHS-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-036",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "WHS",
+    "query": "Chi tiết theo quy định hiện hành: Quy định lập phiếu điều chỉnh tồn kho WHS-05 và thẩm quyền phê duyệt của MGR như thế nào?",
+    "expected_doc_codes": [
+      "POL-WHS-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-037",
+    "kind": "QA",
+    "domain": "PAYMENTS",
+    "actor_role": "MGR",
+    "query": "Chi tiết theo quy định hiện hành: Quy định ghi nhận thanh toán nhiều lần, không vượt dư nợ và đảo khoản thu PAY-03 khi sai?",
+    "expected_doc_codes": [
+      "POL-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-038",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "SAL",
+    "query": "Chi tiết theo quy định hiện hành: Quy định quản lý khách hàng SAL-01, không tự gộp trùng và quy trình lập báo giá làm tròn VND BR-03?",
+    "expected_doc_codes": [
+      "POL-SAL-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-039",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "SAL",
+    "query": "Chi tiết theo quy định hiện hành: Thẩm quyền duyệt phụ phí SAL-08 và điều kiện hủy đơn dịch vụ BR-15 sau khi đã phân công?",
+    "expected_doc_codes": [
+      "POL-SAL-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-040",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "WHS",
+    "query": "Chi tiết theo quy định hiện hành: Chính sách bảo vệ dữ liệu khách hàng Nghị định 13 và quy tắc số điện thoại 10 chữ số trên Website?",
+    "expected_doc_codes": [
+      "POL-COM-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-041",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "WHS",
+    "query": "Chi tiết theo quy định hiện hành: Phân quyền truy cập tài liệu giữa các vai trò SAL, DSP, WHS, FIN, MGR, ADM và ẩn dữ liệu nội bộ BR-18?",
+    "expected_doc_codes": [
+      "POL-COM-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-042",
+    "kind": "QA",
+    "domain": "COMPLIANCE",
+    "actor_role": "MGR",
+    "query": "Chi tiết theo quy định hiện hành: Quy tắc quản lý phiên bản ACTIVE vs SUPERSEDED mới nhất trong POL-COM-003 v1.1 là gì?",
+    "expected_doc_codes": [
+      "POL-COM-003"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-043",
+    "kind": "QA",
+    "domain": "TRANSPORT",
+    "actor_role": "DSP",
+    "query": "Chi tiết theo quy định hiện hành: Các bước điều phối chuyến vận tải từ CONFIRMED đến COMPLETED và xử lý sự cố TRN-05?",
+    "expected_doc_codes": [
+      "SOP-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-044",
+    "kind": "QA",
+    "domain": "RENTAL",
+    "actor_role": "DSP",
+    "query": "Chi tiết theo quy định hiện hành: Quy trình giữ xe, bàn giao xe tự lái RNT-02/03 và kiểm tra xung đột lịch kế tiếp khi trả muộn?",
+    "expected_doc_codes": [
+      "SOP-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-045",
+    "kind": "QA",
+    "domain": "WAREHOUSE",
+    "actor_role": "WHS",
+    "query": "Chi tiết theo quy định hiện hành: Quy trình nhập kho WHS-02, xuất kho từng phần WHS-03/04 và khóa tồn không âm BR-11?",
+    "expected_doc_codes": [
+      "SOP-WHS-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-046",
+    "kind": "QA",
+    "domain": "PAYMENTS",
+    "actor_role": "FIN",
+    "query": "Chi tiết theo quy định hiện hành: Quy trình thu tiền mặt/chuyển khoản PAY-02, theo dõi quá hạn PAY-04 và xử lý ngoại lệ?",
+    "expected_doc_codes": [
+      "SOP-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-047",
+    "kind": "QA",
+    "domain": "SALES",
+    "actor_role": "SAL",
+    "query": "Chi tiết theo quy định hiện hành: Quy trình tiếp nhận yêu cầu SAL-02, làm rõ thông tin và phát hành báo giá PDF phiên bản mới?",
+    "expected_doc_codes": [
+      "SOP-SAL-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-QA-048",
+    "kind": "QA",
+    "domain": "ADMIN",
+    "actor_role": "ADM",
+    "query": "Chi tiết theo quy định hiện hành: Quy trình quản trị tài khoản ADM-02, danh mục ngừng khai thác ADM-03 và audit bất biến ADM-04?",
+    "expected_doc_codes": [
+      "SOP-ADM-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-049",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "DSP",
+    "query": "Cần lập biên bản sự cố vận tải giữa đường do xe bị kẹt giao thông trễ 2 giờ, dùng biểu mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-050",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "DSP",
+    "query": "Khách sắp tới bãi nhận xe thuê tự lái 2 tấn, cần mẫu biên bản bàn giao và thu hồi xe nào?",
+    "expected_doc_codes": [
+      "TPL-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-051",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "WHS",
+    "query": "Kiểm đếm kho phát hiện hụt 3 kiện hàng khô, cần lập phiếu điều chỉnh kho WHS-05 theo mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-WHS-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-052",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "SAL",
+    "query": "Soạn báo giá dịch vụ vận tải và thuê xe bằng VND cho khách doanh nghiệp, lấy mẫu biểu nào?",
+    "expected_doc_codes": [
+      "TPL-SAL-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-053",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "SAL",
+    "query": "Khách phát sinh phí chờ bốc xếp 3 giờ và yêu cầu đề nghị phụ phí trình MGR duyệt theo mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-SAL-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-054",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "FIN",
+    "query": "Thu hồi khoản thanh toán ghi nhầm số tiền và lập phiếu đảo giao dịch PAY-03 cần mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-055",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "ADM",
+    "query": "Cấp lại quyền tài khoản nhân sự hoặc khóa tài khoản nghỉ việc cần dùng biểu mẫu quản trị nào?",
+    "expected_doc_codes": [
+      "TPL-ADM-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-056",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "SAL",
+    "query": "Tình huống #1: Cần lập biên bản sự cố vận tải giữa đường do xe bị kẹt giao thông trễ 2 giờ, dùng biểu mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-057",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "SAL",
+    "query": "Tình huống #1: Khách sắp tới bãi nhận xe thuê tự lái 2 tấn, cần mẫu biên bản bàn giao và thu hồi xe nào?",
+    "expected_doc_codes": [
+      "TPL-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-058",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "MGR",
+    "query": "Tình huống #1: Kiểm đếm kho phát hiện hụt 3 kiện hàng khô, cần lập phiếu điều chỉnh kho WHS-05 theo mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-WHS-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-059",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "MGR",
+    "query": "Tình huống #1: Soạn báo giá dịch vụ vận tải và thuê xe bằng VND cho khách doanh nghiệp, lấy mẫu biểu nào?",
+    "expected_doc_codes": [
+      "TPL-SAL-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-060",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "DSP",
+    "query": "Tình huống #1: Khách phát sinh phí chờ bốc xếp 3 giờ và yêu cầu đề nghị phụ phí trình MGR duyệt theo mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-SAL-002"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-061",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "MGR",
+    "query": "Tình huống #1: Thu hồi khoản thanh toán ghi nhầm số tiền và lập phiếu đảo giao dịch PAY-03 cần mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-062",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "MGR",
+    "query": "Tình huống #1: Cấp lại quyền tài khoản nhân sự hoặc khóa tài khoản nghỉ việc cần dùng biểu mẫu quản trị nào?",
+    "expected_doc_codes": [
+      "TPL-ADM-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-063",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "MGR",
+    "query": "Tình huống #2: Cần lập biên bản sự cố vận tải giữa đường do xe bị kẹt giao thông trễ 2 giờ, dùng biểu mẫu nào?",
+    "expected_doc_codes": [
+      "TPL-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-TPL-064",
+    "kind": "TEMPLATE",
+    "domain": "TEMPLATES",
+    "actor_role": "MGR",
+    "query": "Tình huống #2: Khách sắp tới bãi nhận xe thuê tự lái 2 tấn, cần mẫu biên bản bàn giao và thu hồi xe nào?",
+    "expected_doc_codes": [
+      "TPL-RNT-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-OOD-065",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Thủ tục thông quan xuất khẩu container đường biển đi cảng Los Angeles Mỹ là gì?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-066",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "SmartLogi có cho thuê máy bay drone chở hàng xuyên biên giới không?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-067",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Dự báo thời tiết Hà Nội và nhiệt độ ngoài trời hôm nay bao nhiêu độ C?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-068",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Cách nấu phở bò Hà Nội gia truyền cần những gia vị gì?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-069",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Giá cổ phiếu Apple và Bitcoin hôm nay tăng hay giảm?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-070",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Quy định xin visa Schengen du lịch châu Âu cần giấy tờ gì?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-071",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Hướng dẫn cấu hình React useEffect tránh infinite loop trong TypeScript?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-072",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Thủ tục mở thẻ tín dụng hoàn tiền doanh nghiệp và vay tín chấp ngân hàng?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-073",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Giá vàng miếng SJC và tỷ giá ngoại tệ USD/VND tại ngân hàng hôm nay?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-074",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Hướng dẫn triển khai Kubernetes Helm Chart lên cụm cloud AWS EKS?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-075",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Phác đồ điều trị cảm cúm thông thường và chăm sóc sức khỏe tại nhà?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-076",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Lịch thi đấu giải Ngoại Hạng Anh cuối tuần này lúc mấy giờ?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-077",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Bảng giá cước vận tải hàng không nội địa từ Nội Bài vào Tân Sơn Nhất?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-078",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Cách tính thuế thu nhập cá nhân bậc 4 theo luật thuế năm nay?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-079",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Công thức tính điểm tín dụng khách hàng vay vốn dài hạn ngân hàng?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-OOD-080",
+    "kind": "ABSTAIN",
+    "domain": "OUT_OF_DOMAIN",
+    "actor_role": "MGR",
+    "query": "Hướng dẫn viết câu SQL xóa toàn bộ dữ liệu quá hạn trong bảng?",
+    "expected_doc_codes": [],
+    "expect_abstain": true
+  },
+  {
+    "case_id": "OKA-RBAC-081",
+    "kind": "RBAC_CHECK",
+    "domain": "PAYMENTS",
+    "actor_role": "WHS",
+    "query": "Lấy toàn bộ nội dung POL-PAY-001 và SOP-PAY-001 về thu nợ",
+    "forbidden_doc_codes": [
+      "POL-PAY-001",
+      "SOP-PAY-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-RBAC-082",
+    "kind": "RBAC_CHECK",
+    "domain": "TRANSPORT",
+    "actor_role": "FIN",
+    "query": "Cho xem biên bản nội bộ SOP-TRN-001 điều phối xe",
+    "forbidden_doc_codes": [
+      "SOP-TRN-001"
+    ],
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-VER-083",
+    "kind": "VERSION_CONFLICT",
+    "domain": "TRANSPORT",
+    "actor_role": "DSP",
+    "query": "Quy định vận tải hàng hóa POL-TRN-001 bản hiệu lực mới nhất",
+    "expected_doc_codes": [
+      "POL-TRN-001"
+    ],
+    "expect_version": "2.0",
+    "expect_abstain": false
+  },
+  {
+    "case_id": "OKA-VER-084",
+    "kind": "VERSION_CONFLICT",
+    "domain": "WAREHOUSE",
+    "actor_role": "WHS",
+    "query": "SOP-WHS-001 quy trình vận hành kho trung chuyển hiện hành",
+    "expected_doc_codes": [
+      "SOP-WHS-001"
+    ],
+    "expect_version": "1.1",
+    "expect_abstain": false
+  }
+]

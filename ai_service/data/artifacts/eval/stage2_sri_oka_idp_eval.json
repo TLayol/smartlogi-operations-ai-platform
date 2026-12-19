@@ -1,0 +1,419 @@
+{
+  "sri": {
+    "sri01_id_qty_preservation_rate": 1.0,
+    "sri02_peer": [
+      {
+        "method": "exact",
+        "precision_at_5_hit": 0.925,
+        "recall": 0.925,
+        "ms_per_query": 8.48
+      },
+      {
+        "method": "sequence",
+        "precision_at_5_hit": 1.0,
+        "recall": 1.0,
+        "ms_per_query": 26.79
+      },
+      {
+        "method": "hybrid_tfidf_jaccard",
+        "precision_at_5_hit": 1.0,
+        "recall": 1.0,
+        "ms_per_query": 21.3
+      }
+    ],
+    "sri03_selected_model": "LogReg(C=4.0)",
+    "sri03_service_peer": [
+      {
+        "model": "DummyMostFreq",
+        "cv_macro_f1": 0.1582,
+        "test_macro_f1": 0.1667,
+        "test_accuracy": 0.3333
+      },
+      {
+        "model": "MultinomialNB",
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0,
+        "test_accuracy": 1.0
+      },
+      {
+        "model": "ComplementNB",
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0,
+        "test_accuracy": 1.0
+      },
+      {
+        "model": "LogReg(C=4.0)",
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0,
+        "test_accuracy": 1.0
+      },
+      {
+        "model": "CalibratedLinearSVC",
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0,
+        "test_accuracy": 1.0
+      },
+      {
+        "model": "RandomForest(100)",
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0,
+        "test_accuracy": 1.0
+      }
+    ],
+    "sri03_intent_test_macro_f1": 1.0,
+    "sri04_field_accuracy": {
+      "phone": 1.0,
+      "planned_date": 1.0,
+      "qty_weight": 1.0,
+      "address": 1.0
+    },
+    "sri05_clarification_cases": 120,
+    "sri05_compliance_rate": 1.0,
+    "sri02_sweep": [
+      {
+        "threshold": 0.45,
+        "precision": 0.2367,
+        "recall": 1.0,
+        "f1": 0.3828
+      },
+      {
+        "threshold": 0.5,
+        "precision": 0.2367,
+        "recall": 1.0,
+        "f1": 0.3828
+      },
+      {
+        "threshold": 0.55,
+        "precision": 0.2424,
+        "recall": 1.0,
+        "f1": 0.3902
+      },
+      {
+        "threshold": 0.6,
+        "precision": 0.2721,
+        "recall": 1.0,
+        "f1": 0.4278
+      },
+      {
+        "threshold": 0.65,
+        "precision": 0.303,
+        "recall": 1.0,
+        "f1": 0.4651
+      },
+      {
+        "threshold": 0.7,
+        "precision": 0.4706,
+        "recall": 1.0,
+        "f1": 0.64
+      },
+      {
+        "threshold": 0.75,
+        "precision": 0.6667,
+        "recall": 1.0,
+        "f1": 0.8
+      },
+      {
+        "threshold": 0.8,
+        "precision": 0.7143,
+        "recall": 1.0,
+        "f1": 0.8333
+      },
+      {
+        "threshold": 0.85,
+        "precision": 0.7917,
+        "recall": 0.95,
+        "f1": 0.8636
+      },
+      {
+        "threshold": 0.9,
+        "precision": 0.8222,
+        "recall": 0.925,
+        "f1": 0.8706
+      }
+    ],
+    "sri03_c_sweep": [
+      {
+        "C": 0.1,
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "C": 0.25,
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "C": 0.5,
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "C": 1.0,
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "C": 2.0,
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "C": 4.0,
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "C": 8.0,
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0
+      },
+      {
+        "C": 12.0,
+        "cv_macro_f1": 1.0,
+        "test_macro_f1": 1.0
+      }
+    ]
+  },
+  "oka": {
+    "ablation": [
+      {
+        "config": "BM25-Only (Filtered)",
+        "qa_recall_at_5": 0.9583,
+        "template_top3_hit": 1.0,
+        "ood_abstention_acc": 1.0,
+        "version_conflict_acc": 0.5,
+        "rbac_isolation_rate": 1.0,
+        "superseded_leak_cases": 0
+      },
+      {
+        "config": "Dense-Only (Filtered)",
+        "qa_recall_at_5": 1.0,
+        "template_top3_hit": 1.0,
+        "ood_abstention_acc": 1.0,
+        "version_conflict_acc": 0.5,
+        "rbac_isolation_rate": 1.0,
+        "superseded_leak_cases": 0
+      },
+      {
+        "config": "Naive Hybrid (No ACTIVE)",
+        "qa_recall_at_5": 1.0,
+        "template_top3_hit": 1.0,
+        "ood_abstention_acc": 1.0,
+        "version_conflict_acc": 0.0,
+        "rbac_isolation_rate": 1.0,
+        "superseded_leak_cases": 6
+      },
+      {
+        "config": "Proposed Hybrid (BM25+FAISS+ACTIVE+RBAC)",
+        "qa_recall_at_5": 1.0,
+        "template_top3_hit": 1.0,
+        "ood_abstention_acc": 1.0,
+        "version_conflict_acc": 1.0,
+        "rbac_isolation_rate": 1.0,
+        "superseded_leak_cases": 0
+      }
+    ],
+    "oka03_version_diffs": [
+      {
+        "doc_code": "POL-TRN-001",
+        "version_a": "1.0",
+        "version_b": "2.0",
+        "added_count": 12,
+        "removed_count": 3,
+        "impacted_srs_count": 11,
+        "impacted_docs_count": 10
+      },
+      {
+        "doc_code": "POL-COM-003",
+        "version_a": "1.0",
+        "version_b": "1.1",
+        "added_count": 12,
+        "removed_count": 3,
+        "impacted_srs_count": 4,
+        "impacted_docs_count": 10
+      },
+      {
+        "doc_code": "SOP-WHS-001",
+        "version_a": "1.0",
+        "version_b": "1.1",
+        "added_count": 12,
+        "removed_count": 3,
+        "impacted_srs_count": 8,
+        "impacted_docs_count": 10
+      },
+      {
+        "doc_code": "SOP-ADM-001",
+        "version_a": "1.0",
+        "version_b": "1.1",
+        "added_count": 12,
+        "removed_count": 3,
+        "impacted_srs_count": 5,
+        "impacted_docs_count": 6
+      }
+    ],
+    "oka_sweep": [
+      {
+        "min_overlap": 0.25,
+        "qa_valid_recall": 1.0,
+        "ood_abstention": 1.0
+      },
+      {
+        "min_overlap": 0.35,
+        "qa_valid_recall": 1.0,
+        "ood_abstention": 1.0
+      },
+      {
+        "min_overlap": 0.4,
+        "qa_valid_recall": 1.0,
+        "ood_abstention": 1.0
+      },
+      {
+        "min_overlap": 0.45,
+        "qa_valid_recall": 1.0,
+        "ood_abstention": 1.0
+      },
+      {
+        "min_overlap": 0.55,
+        "qa_valid_recall": 1.0,
+        "ood_abstention": 1.0
+      }
+    ]
+  },
+  "idp": {
+    "idp01_selected_model": "LogReg(C=2.0)",
+    "idp01_classifier_peer": [
+      {
+        "model": "DummyMostFreq",
+        "test_macro_f1": 0.093,
+        "test_accuracy": 0.2286
+      },
+      {
+        "model": "ComplementNB",
+        "test_macro_f1": 1.0,
+        "test_accuracy": 1.0
+      },
+      {
+        "model": "LogReg(C=2.0)",
+        "test_macro_f1": 1.0,
+        "test_accuracy": 1.0
+      },
+      {
+        "model": "LinearSVC(Calib)",
+        "test_macro_f1": 1.0,
+        "test_accuracy": 1.0
+      }
+    ],
+    "idp01_pdf_exact_match": {
+      "count": 60,
+      "doc_type": 1.0,
+      "order_code": 1.0,
+      "date": 1.0,
+      "amount_vnd": 1.0,
+      "quantity": 1.0,
+      "plate": 1.0,
+      "mean_ocr_conf": 0.9403,
+      "mean_latency_ms": 576.4
+    },
+    "idp01_image_ocr_exact_match": {
+      "count": 56,
+      "doc_type": 1.0,
+      "order_code": 1.0,
+      "date": 1.0,
+      "amount_vnd": 1.0,
+      "quantity": 0.8636,
+      "plate": 1.0,
+      "mean_ocr_conf": 0.8005,
+      "mean_latency_ms": 1675.5
+    },
+    "idp01_overall_exact_match": {
+      "count": 116,
+      "doc_type": 1.0,
+      "order_code": 1.0,
+      "date": 1.0,
+      "amount_vnd": 1.0,
+      "quantity": 0.9348,
+      "plate": 1.0,
+      "mean_ocr_conf": 0.8728,
+      "mean_latency_ms": 1107.0
+    },
+    "idp01_by_media_kind": {
+      "DIGITAL_PDF": {
+        "count": 40,
+        "doc_type": 1.0,
+        "order_code": 1.0,
+        "date": 1.0,
+        "amount_vnd": 1.0,
+        "quantity": 1.0,
+        "plate": 1.0,
+        "mean_ocr_conf": 1.0,
+        "mean_latency_ms": 28.6
+      },
+      "SCANNED_PDF": {
+        "count": 20,
+        "doc_type": 1.0,
+        "order_code": 1.0,
+        "date": 1.0,
+        "amount_vnd": 1.0,
+        "quantity": 1.0,
+        "plate": 1.0,
+        "mean_ocr_conf": 0.8208,
+        "mean_latency_ms": 1671.9
+      },
+      "CLEAN_IMAGE": {
+        "count": 20,
+        "doc_type": 1.0,
+        "order_code": 1.0,
+        "date": 1.0,
+        "amount_vnd": 1.0,
+        "quantity": 1.0,
+        "plate": 1.0,
+        "mean_ocr_conf": 0.8042,
+        "mean_latency_ms": 1505.7
+      },
+      "CAMERA_NOISY_IMAGE": {
+        "count": 36,
+        "doc_type": 1.0,
+        "order_code": 1.0,
+        "date": 1.0,
+        "amount_vnd": 1.0,
+        "quantity": 0.7857,
+        "plate": 1.0,
+        "mean_ocr_conf": 0.7984,
+        "mean_latency_ms": 1769.8
+      }
+    },
+    "idp01_blurry_gate_recall": 1.0,
+    "idp01_blurry_count": 4,
+    "idp02_blocking_recall": 0.975,
+    "idp02_false_positive_rate": 0.0658,
+    "idp03_checklist_accuracy": 1.0,
+    "idp04_summary_grounding_rate": 1.0,
+    "idp_sweep": [
+      {
+        "conf_threshold": 0.5,
+        "auto_accept_rate": 1.0,
+        "accepted_exact_acc": 1.0
+      },
+      {
+        "conf_threshold": 0.65,
+        "auto_accept_rate": 1.0,
+        "accepted_exact_acc": 1.0
+      },
+      {
+        "conf_threshold": 0.72,
+        "auto_accept_rate": 1.0,
+        "accepted_exact_acc": 1.0
+      },
+      {
+        "conf_threshold": 0.85,
+        "auto_accept_rate": 1.0,
+        "accepted_exact_acc": 1.0
+      },
+      {
+        "conf_threshold": 0.95,
+        "auto_accept_rate": 0.0,
+        "accepted_exact_acc": 0.0
+      }
+    ]
+  }
+}

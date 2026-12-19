@@ -1,0 +1,721 @@
+{
+  "id": "ahamove_boc_xep",
+  "provider": "Ahamove (Quy định bốc xếp xe tải)",
+  "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+  "srs_mapping": [
+    "POL-TRN-001",
+    "SAL-08"
+  ],
+  "source_url": "https://ahamove.com/dich-vu-boc-xep-ahamove",
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "title": "THÔNG TIN VỀ DỊCH VỤ BỐC XẾP AHAMOVE W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS",
+  "block_count": 176,
+  "char_count": 16491,
+  "structured_blocks": [
+    {
+      "tag": "h1",
+      "text": "THÔNG TIN VỀ DỊCH VỤ BỐC XẾP AHAMOVE"
+    },
+    {
+      "tag": "p",
+      "text": "Nhằm tạo điều kiện hoạt động thuận lợi và chuyên nghiệp dành cho Đối tác tài xế và Khách hàng trong quá trình trải nghiệm dịch vụ, Ahamove cập nhật nội dung và quy định chở hàng bằng xe máy của Dịch vụ Bốc xếp như sau:"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 1 | Đơn hàng không chọn dịch vụ bốc xếp"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Kích thước 3 chiều mỗi kiện hàng không có 1 chiều nào trên 120cm"
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa lên hoặc (và) xuống thùng xe cũng như sắp xếp hàng hóa trên thùng xe."
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 3, mục 5, mục 7)"
+    },
+    {
+      "tag": "h4",
+      "text": "b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 0.5m"
+    },
+    {
+      "tag": "p",
+      "text": "Hàng hóa tiếp nhận và bàn giao trong thùng xe tại vị trí đuôi xe hoặc (và) hông xe."
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe."
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa trong thùng xe tại vị trí đuôi xe."
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tiếp nhận hoặc (và) bàn giao hàng hóa trong thùng xe, tại vị trí đuôi xe."
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 2 | Bốc xếp tại đuôi xe (1 chiều):"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Kích thước 3 chiều không có 1 chiều nào trên 120 cm."
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa lên hoặc (và) xuống thùng xe cũng như sắp xếp hàng hóa trên thùng xe."
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 3)"
+    },
+    {
+      "tag": "h4",
+      "text": "b. Phạm vi hỗ trợ tính từ đuôi xe: 0.5m"
+    },
+    {
+      "tag": "p",
+      "text": "Hàng hóa tiếp nhận và bàn giao tại đuôi xe hoặc (và) hông xe."
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe."
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí đất liền ngay đuôi xe hoặc hông xe"
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tài xế hoặc phụ xe của tài xế tiếp nhận hàng hóa từ dưới đất lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe xuống đất"
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 3 | Bốc xếp đuôi xe có phụ xe (1 chiều)"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 60 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Tổng lượng hàng không vượt quá kích thước thùng xe"
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế và phụ xe trong việc bốc xếp hàng hóa lên hoặc (và) xuống thùng xe cũng như sắp xếp hàng hóa trên thùng xe."
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế và phụ xe, phía tài xế có quyền thương lượng cùng khách để có phương án thống nhất về bốc xếp."
+    },
+    {
+      "tag": "h4",
+      "text": "b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 0.5m"
+    },
+    {
+      "tag": "p",
+      "text": "Hàng hóa tiếp nhận và bàn giao tại đuôi xe và (hoặc) hông xe."
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe"
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí đất liền ngay đuôi xe hoặc hông xe."
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tài xế và phụ xe của tài xế tiếp nhận hàng hóa từ dưới đất lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe xuống đất"
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 4 | Bốc xếp cách đuôi xe 20m (1 chiều)"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Kích thước 3 chiều không có 1 chiều nào trên 120 cm."
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe."
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 5)"
+    },
+    {
+      "tag": "h4",
+      "text": "b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 20m"
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng."
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe."
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ"
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tài xế hoặc phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định."
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 5 | Bốc xếp cách đuôi xe 20m có phụ xe (1 chiều)"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 60 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Tổng lượng hàng không vượt quá kích thước thùng xe"
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế và phụ xe trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế và phụ xe, phía tài xế có quyền thương lượng cùng khách để có phương án thống nhất về bốc xếp"
+    },
+    {
+      "tag": "h4",
+      "text": "b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 20m"
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng."
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe"
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ"
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tài xế và phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định"
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 6 | Bốc xếp cách đuôi xe 20m lên 1 lầu (1 chiều)"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Kích thước 3 chiều không có 1 chiều nào trên 120 cm."
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe."
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 5)"
+    },
+    {
+      "tag": "h4",
+      "text": "b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 20m"
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí chỉ định (tiếp nhận hoặc (và) bàn giao hàng) của khách hàng mà phải lên lầu hoặc xuống hầm (chỉ lên bằng thang máy hoặc 1 lầu thang bộ)."
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng mà phải lên lầu hoặc xuống hầm (chỉ lên bằng thang máy hoặc tối đa 1 lầu thang bộ"
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe."
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ"
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tài xế hoặc phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định."
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 7 | Bốc xếp 20m có phụ xe và lên 1 lầu (1 chiều):"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 60 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Tổng lượng hàng không vượt quá kích thước thùng xe"
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế và phụ xe trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế và phụ xe, phía tài xế có quyền thương lượng cùng khách để có phương án thống nhất về bốc xếp"
+    },
+    {
+      "tag": "h4",
+      "text": "b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 20m"
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí chỉ định (tiếp nhận hoặc (và) bàn giao hàng) của khách hàng mà phải lên lầu hoặc xuống hầm (chỉ lên bằng thang máy hoặc 1 lầu thang bộ)."
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng mà phải lên lầu hoặc xuống hầm (chỉ lên bằng thang máy hoặc tối đa 1 lầu thang bộ."
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe"
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ"
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tài xế và phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định"
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 8 | Bốc xếp cách đuôi xe 50m (1 chiều)"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Kích thước 3 chiều không có 1 chiều nào trên 120 cm"
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 7)"
+    },
+    {
+      "tag": "h4",
+      "text": "b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 50m"
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí chỉ định (tiếp nhận hoặc (và) bàn giao hàng) của khách hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng."
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe"
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ"
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tài xế hoặc phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định."
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "Mục 9 | Bốc xếp cách đuôi xe 50m có phụ xe (1 chiều)"
+    },
+    {
+      "tag": "h4",
+      "text": "a. Điều kiện hàng hóa:"
+    },
+    {
+      "tag": "p",
+      "text": "Khi hàng hóa thỏa mãn cả 2 điều kiện sau:"
+    },
+    {
+      "tag": "p",
+      "text": "(1) Khối lượng mỗi kiện hàng hoá dưới 60 Kg"
+    },
+    {
+      "tag": "p",
+      "text": "(2) Tổng lượng hàng không vượt quá kích thước thùng xe"
+    },
+    {
+      "tag": "p",
+      "text": "LƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế và phụ xe trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế và phụ xe, phía tài xế có quyền thương lượng cùng khách để có phương án thống nhất về bốc xếp"
+    },
+    {
+      "tag": "h4",
+      "text": "b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 50m"
+    },
+    {
+      "tag": "p",
+      "text": "Tính từ đuôi xe đến vị trí chỉ định (tiếp nhận hoặc (và) bàn giao hàng) của khách hàng"
+    },
+    {
+      "tag": "h4",
+      "text": "c. Trách nhiệm của khách hàng:"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe"
+    },
+    {
+      "tag": "li",
+      "text": "Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ"
+    },
+    {
+      "tag": "h4",
+      "text": "d. Trách nhiệm của Đối tác tài xế:"
+    },
+    {
+      "tag": "li",
+      "text": "Tài xế và phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định."
+    },
+    {
+      "tag": "li",
+      "text": "Sắp xếp hàng hóa trong thùng xe"
+    },
+    {
+      "tag": "h2",
+      "text": "THAM KHẢO THÊM"
+    },
+    {
+      "tag": "p",
+      "text": "Các lưu ý liên quan đến dịch vụ Bốc xếp của dịch vụ 4 bánh:"
+    },
+    {
+      "tag": "p",
+      "text": "QUY ĐỊNH CHUNG VỀ HÀNG HOÁ"
+    },
+    {
+      "tag": "li",
+      "text": "Tổng kích thước tất cả hàng hóa không vượt kích thước lòng thùng tối đa của dịch vụ"
+    },
+    {
+      "tag": "li",
+      "text": "Tổng khối lượng tất cả hàng hóa không vượt khối lượng chuyên chở tối đa của dịch vụ"
+    },
+    {
+      "tag": "li",
+      "text": "Trường hợp tổng hàng hóa có khối lượng hoặc kích thước vượt kích thước tối đa của loại dịch vụ, khách hàng cần đặt lại dịch vụ phù hợp"
+    },
+    {
+      "tag": "p",
+      "text": "NGHĨA VỤ CỦA TÀI XẾ KHI THỰC HIỆN BỐC XẾP"
+    },
+    {
+      "tag": "li",
+      "text": "Đối với những đơn hàng không vi phạm Điều kiện hàng hóa tại mục 1. Không bao gồm bốc xếp của dịch vụ Van 500kg, Tải 500kg, Bán Tải, Ba gác, đối tác tài xế có nghĩa vụ bốc xếp hàng hóa tại vị trí đuôi xe lên thùng xe và từ thùng xe xuống đuôi xe cũng như sắp xếp hàng hóa trong thùng xe cho khách dù phía Khách hàng không đặt bốc xếp."
+    },
+    {
+      "tag": "li",
+      "text": "Đối tác tài xế có quyền cho phụ xe làm thay thế công việc bốc xếp, miễn là đảm bảo chất lượng công việc."
+    },
+    {
+      "tag": "li",
+      "text": "Việc sắp xếp hàng hóa trong thùng xe cần đảm bảo không gây hư hỏng hàng hóa cho khách hàng và không gây ảnh hưởng về mặt tài sản xe của đối tác tài xế. Phương thức sắp xếp hàng hóa đến từ sự đồng thuận của cả tài xế và khách hàng. Trường hợp không có sự đồng nhất trong phương thức sắp xếp hàng hóa, tài xế có quyền từ chối đơn hàng để tránh thiệt hại không đáng có."
+    },
+    {
+      "tag": "li",
+      "text": "Việc sắp xếp hàng hóa cần có cam kết giữa 2 phía tài xế và khách hàng (giấy tờ, ghi âm, quay, chụp,...) để đảm bảo bằng chứng khi có khiếu nại từ bất kỳ phía nào."
+    },
+    {
+      "tag": "li",
+      "text": "Phạm vi các dịch vụ bốc xếp đoạn ngắn là dưới 20m tính từ đuôi xe hoặc hông xe, không bao gồm lên tầng lầu hoặc tầng lầu có hỗ trợ thang máy, hoặc tầng hầm."
+    },
+    {
+      "tag": "li",
+      "text": "Phạm vi dịch vụ bốc xếp đoạn dài là dưới 50m tính từ đuôi xe hoặc hông xe nếu không bao gồm lên tầng lầu hoặc tầng lầu có hỗ trợ thang máy, hoặc tầng hầm; trường hợp có phát sinh lên 1 tầng lầu hoặc tầng lầu có hỗ trợ thang máy, hoặc tầng hầm thì phạm vi là dưới 20m tính từ đuôi xe hoặc hông xe."
+    },
+    {
+      "tag": "li",
+      "text": "Phụ xe là người theo xe, lơ xe của tài xế hoặc người tài xế thuê cho bất kỳ công việc phát sinh nào của tài xế."
+    },
+    {
+      "tag": "li",
+      "text": "Đối tác tài xế có nghĩa vụ xem xét hàng hóa sau khi tiếp nhận hàng hóa trên xe. Nếu hàng hóa hư hỏng, tài xế cần thông tin cho khách hàng đồng thời có bằng chứng tình trạng hàng hóa tiếp nhận (hình ảnh, video, xác nhận từ phía khách,...) và tài xế có quyền từ chối nếu không có cam kết và cảm thấy rủi ro khi vận chuyến. Đối tác sẽ chịu mọi trách nhiệm nếu bị khiếu nại lúc bàn giao hàng hóa hư hỏng cho khách trong trường hợp không có bằng chứng hư hàng từ đầu hoặc xác nhận từ khách tại điểm tiếp nhận hàng hóa."
+    },
+    {
+      "tag": "li",
+      "text": "Phí bốc xếp tính trên lượng hàng của dịch vụ được đặt nên đối tác có nghĩa vụ bốc xếp đúng cho các chiều được đặt kể cả nhiều điểm dừng. Ví dụ: Khách đặt dịch vụ 2 tấn giao 5 điểm dừng và có đặt dịch vụ bốc xếp đoạn ngắn ở chiều xuống hàng, đối tác có nghĩa vụ bốc xếp đủ 2 tấn hàng xuống 5 điểm như yêu cầu của khách."
+    },
+    {
+      "tag": "li",
+      "text": "Với các mặt hàng yêu cầu kỹ thuật cao hoặc cần công cụ dụng cụ đặc thù trong sắp xếp hàng hóa. Đối tác thương lượng cùng khách để tránh thiệt hại lớn về mặt tài sản."
+    },
+    {
+      "tag": "li",
+      "text": "Đối tác tài xế có quyền thương lượng với khách về chi phí khi phát sinh yêu cầu không thuộc bảng giá dịch vụ đi kèm của Ahamove."
+    },
+    {
+      "tag": "p",
+      "text": "NGHĨA VỤ CỦA KHÁCH HÀNG"
+    },
+    {
+      "tag": "li",
+      "text": "Hướng dẫn vị trí dừng xe hoặc đậu xe phù hợp, không gây ảnh hưởng cho phương tiện và không vi phạm luật giao thông đường bộ."
+    },
+    {
+      "tag": "li",
+      "text": "Khách hàng hướng dẫn tài xế phương thức sắp xếp hàng hóa phù hợp đối với các mặt hàng giá trị cao, các mặt hàng cần kỹ thuật sắp xếp đặc thù để đảm bảo hàng hóa không hư hỏng, thiệt hại và không gây ảnh hưởng phương tiện vận chuyển trong quá trình giao nhận."
+    },
+    {
+      "tag": "li",
+      "text": "Đối với các mặt hàng cần công cụ, dụng cụ phù hợp để sắp xếp hàng hóa, khách hàng cần tự chuẩn bị và hướng dẫn tài xế làm đúng kỹ thuật. Ahamove khuyến khích đối tác cùng hỗ trợ tài xế cho các mặt hàng cần kỹ thuật đặc thù để giảm thiểu tối đa việc hư hỏng hàng hóa trước, trong và sau khi vận chuyển."
+    },
+    {
+      "tag": "li",
+      "text": "Ahamove không quy định bắt buộc tài xế phải có các trang thiết bị chuyên dụng (áo phản quang, giày bảo hộ, chêm bánh xe,...), khách hàng vui lòng tự chuẩn bị hoặc trao đổi phát sinh riêng với tài xế."
+    },
+    {
+      "tag": "li",
+      "text": "Bảng giá vận chuyển và bốc xếp của Ahamove không bao gồm các chi phí kỹ thuật ( đóng gói, tháo lắp tủ, máy lạnh, thiết bị điện, máy móc, ...) và không bắt buộc tài xế có các công cụ dụng cụ kỹ thuật (tua vít, khoan, cưa,...), quý khách vui lòng tự tháo lắp các trang thiết bị hoặc trao đổi riêng với tài xế."
+    },
+    {
+      "tag": "li",
+      "text": "Ahamove không đảm bảo 100% đều có các công cụ hỗ trợ như xe đẩy, xe nâng, ... Khách hàng cần lưu ý trao đổi trước với tài xế."
+    },
+    {
+      "tag": "li",
+      "text": "Với bất kỳ yêu cầu phát sinh nào không thuộc bảng giá dịch vụ đi kèm, khách hàng vui lòng trao đổi và thương lượng với tài xế."
+    },
+    {
+      "tag": "p",
+      "text": "Nếu cần hỗ trợ về các vấn đề khác, Quý Đối tác vui lòng yêu cầu trợ giúp tại mục Thêm > Trợ giúp > Trò chuyện ngay trên ứng dụng Tài xế Aha."
+    }
+  ],
+  "full_markdown": "# THÔNG TIN VỀ DỊCH VỤ BỐC XẾP AHAMOVE\n\nNhằm tạo điều kiện hoạt động thuận lợi và chuyên nghiệp dành cho Đối tác tài xế và Khách hàng trong quá trình trải nghiệm dịch vụ, Ahamove cập nhật nội dung và quy định chở hàng bằng xe máy của Dịch vụ Bốc xếp như sau:\n\n## Mục 1 | Đơn hàng không chọn dịch vụ bốc xếp\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg\n(2) Kích thước 3 chiều mỗi kiện hàng không có 1 chiều nào trên 120cm\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa lên hoặc (và) xuống thùng xe cũng như sắp xếp hàng hóa trên thùng xe.\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 3, mục 5, mục 7)\n\n#### b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 0.5m\n\nHàng hóa tiếp nhận và bàn giao trong thùng xe tại vị trí đuôi xe hoặc (và) hông xe.\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe.\n- Khách tự di chuyển, bàn giao và nhận hàng hóa trong thùng xe tại vị trí đuôi xe.\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tiếp nhận hoặc (và) bàn giao hàng hóa trong thùng xe, tại vị trí đuôi xe.\n- Sắp xếp hàng hóa trong thùng xe\n\n## Mục 2 | Bốc xếp tại đuôi xe (1 chiều):\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg\n(2) Kích thước 3 chiều không có 1 chiều nào trên 120 cm.\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa lên hoặc (và) xuống thùng xe cũng như sắp xếp hàng hóa trên thùng xe.\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 3)\n\n#### b. Phạm vi hỗ trợ tính từ đuôi xe: 0.5m\n\nHàng hóa tiếp nhận và bàn giao tại đuôi xe hoặc (và) hông xe.\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe.\n- Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí đất liền ngay đuôi xe hoặc hông xe\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tài xế hoặc phụ xe của tài xế tiếp nhận hàng hóa từ dưới đất lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe xuống đất\n- Sắp xếp hàng hóa trong thùng xe\n\n## Mục 3 | Bốc xếp đuôi xe có phụ xe (1 chiều)\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 60 Kg\n(2) Tổng lượng hàng không vượt quá kích thước thùng xe\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế và phụ xe trong việc bốc xếp hàng hóa lên hoặc (và) xuống thùng xe cũng như sắp xếp hàng hóa trên thùng xe.\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế và phụ xe, phía tài xế có quyền thương lượng cùng khách để có phương án thống nhất về bốc xếp.\n\n#### b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 0.5m\n\nHàng hóa tiếp nhận và bàn giao tại đuôi xe và (hoặc) hông xe.\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe\n- Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí đất liền ngay đuôi xe hoặc hông xe.\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tài xế và phụ xe của tài xế tiếp nhận hàng hóa từ dưới đất lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe xuống đất\n- Sắp xếp hàng hóa trong thùng xe\n\n## Mục 4 | Bốc xếp cách đuôi xe 20m (1 chiều)\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg\n(2) Kích thước 3 chiều không có 1 chiều nào trên 120 cm.\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe.\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 5)\n\n#### b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 20m\n\nTính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng.\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe.\n- Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tài xế hoặc phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định.\n- Sắp xếp hàng hóa trong thùng xe\n\n## Mục 5 | Bốc xếp cách đuôi xe 20m có phụ xe (1 chiều)\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 60 Kg\n(2) Tổng lượng hàng không vượt quá kích thước thùng xe\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế và phụ xe trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế và phụ xe, phía tài xế có quyền thương lượng cùng khách để có phương án thống nhất về bốc xếp\n\n#### b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 20m\n\nTính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng.\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe\n- Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tài xế và phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định\n- Sắp xếp hàng hóa trong thùng xe\n\n## Mục 6 | Bốc xếp cách đuôi xe 20m lên 1 lầu (1 chiều)\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg\n(2) Kích thước 3 chiều không có 1 chiều nào trên 120 cm.\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe.\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 5)\n\n#### b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 20m\n\nTính từ đuôi xe đến vị trí chỉ định (tiếp nhận hoặc (và) bàn giao hàng) của khách hàng mà phải lên lầu hoặc xuống hầm (chỉ lên bằng thang máy hoặc 1 lầu thang bộ).\nTính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng mà phải lên lầu hoặc xuống hầm (chỉ lên bằng thang máy hoặc tối đa 1 lầu thang bộ\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe.\n- Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tài xế hoặc phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định.\n- Sắp xếp hàng hóa trong thùng xe\n\n## Mục 7 | Bốc xếp 20m có phụ xe và lên 1 lầu (1 chiều):\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 60 Kg\n(2) Tổng lượng hàng không vượt quá kích thước thùng xe\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế và phụ xe trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế và phụ xe, phía tài xế có quyền thương lượng cùng khách để có phương án thống nhất về bốc xếp\n\n#### b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 20m\n\nTính từ đuôi xe đến vị trí chỉ định (tiếp nhận hoặc (và) bàn giao hàng) của khách hàng mà phải lên lầu hoặc xuống hầm (chỉ lên bằng thang máy hoặc 1 lầu thang bộ).\nTính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng mà phải lên lầu hoặc xuống hầm (chỉ lên bằng thang máy hoặc tối đa 1 lầu thang bộ.\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe\n- Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tài xế và phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định\n- Sắp xếp hàng hóa trong thùng xe\n\n## Mục 8 | Bốc xếp cách đuôi xe 50m (1 chiều)\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 30 Kg\n(2) Kích thước 3 chiều không có 1 chiều nào trên 120 cm\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế thì khách hàng vui lòng chọn dịch vụ Bốc xếp có thêm người hỗ trợ (mục 7)\n\n#### b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 50m\n\nTính từ đuôi xe đến vị trí chỉ định (tiếp nhận hoặc (và) bàn giao hàng) của khách hàng.\nTính từ đuôi xe đến vị trí tiếp nhận hoặc bàn giao theo chỉ định của khách hàng.\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe\n- Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tài xế hoặc phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định.\n- Sắp xếp hàng hóa trong thùng xe\n\n## Mục 9 | Bốc xếp cách đuôi xe 50m có phụ xe (1 chiều)\n\n#### a. Điều kiện hàng hóa:\n\nKhi hàng hóa thỏa mãn cả 2 điều kiện sau:\n(1) Khối lượng mỗi kiện hàng hoá dưới 60 Kg\n(2) Tổng lượng hàng không vượt quá kích thước thùng xe\nLƯU Ý THÊM VỀ LOẠI HÌNH BỐC XẾP\n- Trường hợp hàng hóa vượt quá bất kỳ điều kiện hàng hóa nào, khách hàng có trách nhiệm hỗ trợ cùng tài xế và phụ xe trong việc bốc xếp hàng hóa từ điểm chỉ định lên thùng xe hoặc (và) từ trong thùng xe đến điểm chỉ định cũng như sắp xếp hàng hóa trên thùng xe\n- Trường hợp hàng hóa vượt điều kiện và khách không có khả năng hỗ trợ cùng tài xế và phụ xe, phía tài xế có quyền thương lượng cùng khách để có phương án thống nhất về bốc xếp\n\n#### b. Khoảng cách tối đa từ vị trí lấy hàng đến phương tiện: 50m\n\nTính từ đuôi xe đến vị trí chỉ định (tiếp nhận hoặc (và) bàn giao hàng) của khách hàng\n\n#### c. Trách nhiệm của khách hàng:\n\n- Hướng dẫn vị trí dừng xe hoặc đậu xe\n- Khách tự di chuyển, bàn giao và nhận hàng hóa tại vị trí chỉ định cách đuôi xe hoặc hông xe trong khoảng quy định của dịch vụ\n\n#### d. Trách nhiệm của Đối tác tài xế:\n\n- Tài xế và phụ xe của tài xế tiếp nhận hàng hóa từ vị trí chỉ định lên thùng xe hoặc (và) bàn giao hàng hóa từ thùng xe đến vị trí chỉ định.\n- Sắp xếp hàng hóa trong thùng xe\n\n## THAM KHẢO THÊM\n\nCác lưu ý liên quan đến dịch vụ Bốc xếp của dịch vụ 4 bánh:\nQUY ĐỊNH CHUNG VỀ HÀNG HOÁ\n- Tổng kích thước tất cả hàng hóa không vượt kích thước lòng thùng tối đa của dịch vụ\n- Tổng khối lượng tất cả hàng hóa không vượt khối lượng chuyên chở tối đa của dịch vụ\n- Trường hợp tổng hàng hóa có khối lượng hoặc kích thước vượt kích thước tối đa của loại dịch vụ, khách hàng cần đặt lại dịch vụ phù hợp\nNGHĨA VỤ CỦA TÀI XẾ KHI THỰC HIỆN BỐC XẾP\n- Đối với những đơn hàng không vi phạm Điều kiện hàng hóa tại mục 1. Không bao gồm bốc xếp của dịch vụ Van 500kg, Tải 500kg, Bán Tải, Ba gác, đối tác tài xế có nghĩa vụ bốc xếp hàng hóa tại vị trí đuôi xe lên thùng xe và từ thùng xe xuống đuôi xe cũng như sắp xếp hàng hóa trong thùng xe cho khách dù phía Khách hàng không đặt bốc xếp.\n- Đối tác tài xế có quyền cho phụ xe làm thay thế công việc bốc xếp, miễn là đảm bảo chất lượng công việc.\n- Việc sắp xếp hàng hóa trong thùng xe cần đảm bảo không gây hư hỏng hàng hóa cho khách hàng và không gây ảnh hưởng về mặt tài sản xe của đối tác tài xế. Phương thức sắp xếp hàng hóa đến từ sự đồng thuận của cả tài xế và khách hàng. Trường hợp không có sự đồng nhất trong phương thức sắp xếp hàng hóa, tài xế có quyền từ chối đơn hàng để tránh thiệt hại không đáng có.\n- Việc sắp xếp hàng hóa cần có cam kết giữa 2 phía tài xế và khách hàng (giấy tờ, ghi âm, quay, chụp,...) để đảm bảo bằng chứng khi có khiếu nại từ bất kỳ phía nào.\n- Phạm vi các dịch vụ bốc xếp đoạn ngắn là dưới 20m tính từ đuôi xe hoặc hông xe, không bao gồm lên tầng lầu hoặc tầng lầu có hỗ trợ thang máy, hoặc tầng hầm.\n- Phạm vi dịch vụ bốc xếp đoạn dài là dưới 50m tính từ đuôi xe hoặc hông xe nếu không bao gồm lên tầng lầu hoặc tầng lầu có hỗ trợ thang máy, hoặc tầng hầm; trường hợp có phát sinh lên 1 tầng lầu hoặc tầng lầu có hỗ trợ thang máy, hoặc tầng hầm thì phạm vi là dưới 20m tính từ đuôi xe hoặc hông xe.\n- Phụ xe là người theo xe, lơ xe của tài xế hoặc người tài xế thuê cho bất kỳ công việc phát sinh nào của tài xế.\n- Đối tác tài xế có nghĩa vụ xem xét hàng hóa sau khi tiếp nhận hàng hóa trên xe. Nếu hàng hóa hư hỏng, tài xế cần thông tin cho khách hàng đồng thời có bằng chứng tình trạng hàng hóa tiếp nhận (hình ảnh, video, xác nhận từ phía khách,...) và tài xế có quyền từ chối nếu không có cam kết và cảm thấy rủi ro khi vận chuyến. Đối tác sẽ chịu mọi trách nhiệm nếu bị khiếu nại lúc bàn giao hàng hóa hư hỏng cho khách trong trường hợp không có bằng chứng hư hàng từ đầu hoặc xác nhận từ khách tại điểm tiếp nhận hàng hóa.\n- Phí bốc xếp tính trên lượng hàng của dịch vụ được đặt nên đối tác có nghĩa vụ bốc xếp đúng cho các chiều được đặt kể cả nhiều điểm dừng. Ví dụ: Khách đặt dịch vụ 2 tấn giao 5 điểm dừng và có đặt dịch vụ bốc xếp đoạn ngắn ở chiều xuống hàng, đối tác có nghĩa vụ bốc xếp đủ 2 tấn hàng xuống 5 điểm như yêu cầu của khách.\n- Với các mặt hàng yêu cầu kỹ thuật cao hoặc cần công cụ dụng cụ đặc thù trong sắp xếp hàng hóa. Đối tác thương lượng cùng khách để tránh thiệt hại lớn về mặt tài sản.\n- Đối tác tài xế có quyền thương lượng với khách về chi phí khi phát sinh yêu cầu không thuộc bảng giá dịch vụ đi kèm của Ahamove.\nNGHĨA VỤ CỦA KHÁCH HÀNG\n- Hướng dẫn vị trí dừng xe hoặc đậu xe phù hợp, không gây ảnh hưởng cho phương tiện và không vi phạm luật giao thông đường bộ.\n- Khách hàng hướng dẫn tài xế phương thức sắp xếp hàng hóa phù hợp đối với các mặt hàng giá trị cao, các mặt hàng cần kỹ thuật sắp xếp đặc thù để đảm bảo hàng hóa không hư hỏng, thiệt hại và không gây ảnh hưởng phương tiện vận chuyển trong quá trình giao nhận.\n- Đối với các mặt hàng cần công cụ, dụng cụ phù hợp để sắp xếp hàng hóa, khách hàng cần tự chuẩn bị và hướng dẫn tài xế làm đúng kỹ thuật. Ahamove khuyến khích đối tác cùng hỗ trợ tài xế cho các mặt hàng cần kỹ thuật đặc thù để giảm thiểu tối đa việc hư hỏng hàng hóa trước, trong và sau khi vận chuyển.\n- Ahamove không quy định bắt buộc tài xế phải có các trang thiết bị chuyên dụng (áo phản quang, giày bảo hộ, chêm bánh xe,...), khách hàng vui lòng tự chuẩn bị hoặc trao đổi phát sinh riêng với tài xế.\n- Bảng giá vận chuyển và bốc xếp của Ahamove không bao gồm các chi phí kỹ thuật ( đóng gói, tháo lắp tủ, máy lạnh, thiết bị điện, máy móc, ...) và không bắt buộc tài xế có các công cụ dụng cụ kỹ thuật (tua vít, khoan, cưa,...), quý khách vui lòng tự tháo lắp các trang thiết bị hoặc trao đổi riêng với tài xế.\n- Ahamove không đảm bảo 100% đều có các công cụ hỗ trợ như xe đẩy, xe nâng, ... Khách hàng cần lưu ý trao đổi trước với tài xế.\n- Với bất kỳ yêu cầu phát sinh nào không thuộc bảng giá dịch vụ đi kèm, khách hàng vui lòng trao đổi và thương lượng với tài xế.\nNếu cần hỗ trợ về các vấn đề khác, Quý Đối tác vui lòng yêu cầu trợ giúp tại mục Thêm > Trợ giúp > Trò chuyện ngay trên ứng dụng Tài xế Aha."
+}

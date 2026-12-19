@@ -1,0 +1,542 @@
+[
+  {
+    "record_id": "INC-001",
+    "order_code": "ORD-2026-0001",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0001: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 30 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-002",
+    "order_code": "ORD-2026-0002",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0002: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 2 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-003",
+    "order_code": "ORD-2026-0003",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0003: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-004",
+    "order_code": "ORD-2026-0004",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0004: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10230, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-005",
+    "order_code": "ORD-2026-0005",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0005: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 34 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-006",
+    "order_code": "ORD-2026-0006",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0006: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 3 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-007",
+    "order_code": "ORD-2026-0007",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0007: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-008",
+    "order_code": "ORD-2026-0008",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0008: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10270, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-009",
+    "order_code": "ORD-2026-0009",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0009: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 38 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-010",
+    "order_code": "ORD-2026-0001",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0001: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 1 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-011",
+    "order_code": "ORD-2026-0002",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0002: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-012",
+    "order_code": "ORD-2026-0003",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0003: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10310, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-013",
+    "order_code": "ORD-2026-0004",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0004: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 42 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-014",
+    "order_code": "ORD-2026-0005",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0005: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 2 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-015",
+    "order_code": "ORD-2026-0006",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0006: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-016",
+    "order_code": "ORD-2026-0007",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0007: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10350, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-017",
+    "order_code": "ORD-2026-0008",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0008: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 46 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-018",
+    "order_code": "ORD-2026-0009",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0009: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 3 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-019",
+    "order_code": "ORD-2026-0001",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0001: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-020",
+    "order_code": "ORD-2026-0002",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0002: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10390, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-021",
+    "order_code": "ORD-2026-0003",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0003: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 50 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-022",
+    "order_code": "ORD-2026-0004",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0004: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 1 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-023",
+    "order_code": "ORD-2026-0005",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0005: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-024",
+    "order_code": "ORD-2026-0006",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0006: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10430, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-025",
+    "order_code": "ORD-2026-0007",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0007: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 54 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-026",
+    "order_code": "ORD-2026-0008",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0008: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 2 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-027",
+    "order_code": "ORD-2026-0009",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0009: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-028",
+    "order_code": "ORD-2026-0001",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0001: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10470, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-029",
+    "order_code": "ORD-2026-0002",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0002: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 58 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-030",
+    "order_code": "ORD-2026-0003",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0003: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 3 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-031",
+    "order_code": "ORD-2026-0004",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0004: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-032",
+    "order_code": "ORD-2026-0005",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0005: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10510, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-033",
+    "order_code": "ORD-2026-0006",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0006: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 62 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-034",
+    "order_code": "ORD-2026-0007",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0007: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 1 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-035",
+    "order_code": "ORD-2026-0008",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0008: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-036",
+    "order_code": "ORD-2026-0009",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0009: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10550, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-037",
+    "order_code": "ORD-2026-0001",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0001: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 66 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-038",
+    "order_code": "ORD-2026-0002",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0002: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 2 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-039",
+    "order_code": "ORD-2026-0003",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0003: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-040",
+    "order_code": "ORD-2026-0004",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0004: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10590, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-041",
+    "order_code": "ORD-2026-0005",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0005: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 70 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-042",
+    "order_code": "ORD-2026-0006",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0006: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 3 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-043",
+    "order_code": "ORD-2026-0007",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0007: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-044",
+    "order_code": "ORD-2026-0008",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0008: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10630, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-045",
+    "order_code": "ORD-2026-0009",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0009: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 74 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-046",
+    "order_code": "ORD-2026-0001",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0001: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 1 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-047",
+    "order_code": "ORD-2026-0002",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0002: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-048",
+    "order_code": "ORD-2026-0003",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0003: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10670, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-049",
+    "order_code": "ORD-2026-0004",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0004: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 78 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-050",
+    "order_code": "ORD-2026-0005",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0005: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 2 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-051",
+    "order_code": "ORD-2026-0006",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0006: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-052",
+    "order_code": "ORD-2026-0007",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0007: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10710, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-053",
+    "order_code": "ORD-2026-0008",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0008: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 82 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-054",
+    "order_code": "ORD-2026-0009",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0009: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 3 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-055",
+    "order_code": "ORD-2026-0001",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0001: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-056",
+    "order_code": "ORD-2026-0002",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0002: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10750, xe báo đèn kiểm tra."
+  },
+  {
+    "record_id": "INC-057",
+    "order_code": "ORD-2026-0003",
+    "service_type": "TRANSPORT",
+    "true_cluster": "TRAFFIC_AND_LATE_PICKUP",
+    "urgency": "HIGH",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0003: Xe đến lấy/giao trễ giờ cam kết do tắc đường cửa ngõ và chờ cầu cảng. Tại KCN Thăng Long ghi nhận chậm 86 phút, cần xác minh đối chiếu POD."
+  },
+  {
+    "record_id": "INC-058",
+    "order_code": "ORD-2026-0004",
+    "service_type": "WAREHOUSE",
+    "true_cluster": "CARGO_SHORTAGE_OR_DAMAGE",
+    "urgency": "CRITICAL",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0004: Thiếu hụt số lượng kiện/thùng hoặc rách bao bì khi bàn giao tại kho. Kiểm đếm thực tế thiếu 1 thùng so với phiếu dự kiến, đề nghị WHS rà lại."
+  },
+  {
+    "record_id": "INC-059",
+    "order_code": "ORD-2026-0005",
+    "service_type": "PAYMENTS",
+    "true_cluster": "BILLING_AND_SURCHARGE_DISPUTE",
+    "urgency": "NORMAL",
+    "kind": "INCIDENT",
+    "text_vi": "Hồ sơ ORD-2026-0005: Khách khiếu nại chênh lệch phụ phí chờ bốc xếp và thời hạn thanh toán công nợ. Khách yêu cầu làm rõ khoản phụ phí 400000 VND trên hóa đơn."
+  },
+  {
+    "record_id": "INC-060",
+    "order_code": "ORD-2026-0006",
+    "service_type": "RENTAL",
+    "true_cluster": "VEHICLE_HANDOVER_CONDITION",
+    "urgency": "HIGH",
+    "kind": "COMPLAINT",
+    "text_vi": "Hồ sơ ORD-2026-0006: Xe thuê tự lái báo lỗi đèn cảnh báo, điều hòa cabin hoặc chênh lệch số km bàn giao. Biên bản nhận xe tại Long Biên ghi nhận km đầu 10790, xe báo đèn kiểm tra."
+  }
+]

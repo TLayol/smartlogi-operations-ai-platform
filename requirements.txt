@@ -1,0 +1,14 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+sqlalchemy>=2.0.30
+pydantic>=2.9.0
+python-multipart>=0.0.9
+bleach>=6.1.0
+reportlab>=4.2.0
+python-dotenv>=1.0.0
+tzdata>=2024.1
+pytest>=8.3.0
+httpx>=0.27.0
+# Staging / Production PostgreSQL + Migrations
+alembic>=1.13.0
+psycopg2-binary>=2.9.9

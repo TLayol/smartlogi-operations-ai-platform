@@ -1,0 +1,542 @@
+{
+  "id": "sec_warehouse_pricing",
+  "provider": "SEC Warehouse",
+  "domain_group": "WAREHOUSE",
+  "srs_mapping": [
+    "GUIDE-PUB-001",
+    "POL-WHS-001",
+    "POL-SAL-001"
+  ],
+  "source_url": "https://sec-warehouse.vn/bang-gia-cho-thue-kho",
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "title": "Bảng Giá Dịch Vụ Cho Thuê Kho Tp.HCM và Hà Nội 2026",
+  "block_count": 131,
+  "char_count": 9557,
+  "structured_blocks": [
+    {
+      "tag": "h1",
+      "text": "Bảng Giá Cho Thuê Kho Mới Nhất 2026"
+    },
+    {
+      "tag": "p",
+      "text": "You are here:"
+    },
+    {
+      "tag": "li",
+      "text": "Home"
+    },
+    {
+      "tag": "li",
+      "text": "Bảng Giá Cho Thuê Kho…"
+    },
+    {
+      "tag": "p",
+      "text": "SEC Warehouse sở hữu hệ thống kho hàng hơn 50.000 m ² hiện đại ở trung tâm TP.HCM và thủ đô Hà Nội, Đà Nẵng, giao thông thuận tiện, xe container vào tận nơi, an ninh bảo vệ 24/24. Chúng tôi cung cấp dịch vụ cho thuê kho lưu trữ đa dạng mặt hàng theo nhu cầu của bạn: Lưu máy móc, hàng thực phẩm, hàng may mặc, hàng tiêu dùng, đồ nội thất, sản phẩm thương mại, lưu hồ sơ tài liệu, lưu đồ gia đình,…"
+    },
+    {
+      "tag": "p",
+      "text": "SEC Warehouse mang đến cho bạn dịch vụ lưu trữ hàng hóa an toàn, chuyên nghiệp với hệ thống kho giá cạnh tranh hợp lý, hiện đại bậc nhất Việt Nam!"
+    },
+    {
+      "tag": "p",
+      "text": "Dưới đây là Bảng giá cho thuê kho của SEC Warehouse . Mọi thắc mắc liên quan tới báo giá thuê kho, bạn vui lòng liên hệ vớ i hotline 0901 86 87 86 để được giải đáp và báo giá chi tiết!"
+    },
+    {
+      "tag": "h2",
+      "text": "1/ Bảng giá cho thuê kho chung (kho phân phối)"
+    },
+    {
+      "tag": "p",
+      "text": "Bảng giá lưu trữ, chứa hàng hóa tại kho chung. Kho được thiết kế với các kệ để hàng với kích thước tiêu chuẩn khác nhau để phù hợp với từng loại hàng hóa."
+    },
+    {
+      "tag": "tr",
+      "text": "Loại dịch vụ | Đơn giá | Ghi chú"
+    },
+    {
+      "tag": "tr",
+      "text": "Kho chung"
+    },
+    {
+      "tag": "p",
+      "text": "(Kho phân phối)"
+    },
+    {
+      "tag": "p",
+      "text": "65.000 – 130.000 VNĐ/m³/ tháng"
+    },
+    {
+      "tag": "li",
+      "text": "Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực"
+    },
+    {
+      "tag": "li",
+      "text": "Hàng hóa được sắp xếp trên ô kệ"
+    },
+    {
+      "tag": "li",
+      "text": "Kích thước ô kệ 2.6m x 1.2m x 1.5m"
+    },
+    {
+      "tag": "li",
+      "text": "Mỗi ô kệ tiêu chuẩn là 4.5m³"
+    },
+    {
+      "tag": "li",
+      "text": "Mỗi Pallet bằng 2.25m³"
+    },
+    {
+      "tag": "li",
+      "text": "Trọng tải ô kệ không quá 2 tấn"
+    },
+    {
+      "tag": "h2",
+      "text": "2/ Bảng giá cho thuê kho mát"
+    },
+    {
+      "tag": "p",
+      "text": "Bảng báo giá cho thuê kho mát tại SEC Warehouse , với nhiệt độ kho mát luôn được duy trì từ 18-25 º C . Phù hợp đối với khách hàng có nhu cầu lưu trữ hàng hóa có yêu cầu đặc biệt về nhiệt độ của kho lưu trữ như: dược phẩm, thiết bị y tế, thực phẩm chức năng, linh kiện điện tử,… Đối với mặt hàng có yêu cầu nhiệt độ thấp hơn, vui lòng liên hệ SEC Warehouse để được tư vấn báo giá phí lưu trữ phù hợp."
+    },
+    {
+      "tag": "tr",
+      "text": "Loại dịch vụ | Đơn giá | Ghi chú"
+    },
+    {
+      "tag": "p",
+      "text": "Kho mát"
+    },
+    {
+      "tag": "p",
+      "text": "(Nhiệt độ từ 18 – 25ºC)"
+    },
+    {
+      "tag": "p",
+      "text": "180.000 – 250.000 VNĐ/m³/ tháng"
+    },
+    {
+      "tag": "li",
+      "text": "Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực"
+    },
+    {
+      "tag": "li",
+      "text": "Hàng hóa được sắp xếp trên ô kệ"
+    },
+    {
+      "tag": "li",
+      "text": "Kích thước ô kệ 2.6m x 1.2m x 1.5m"
+    },
+    {
+      "tag": "li",
+      "text": "Mỗi ô kệ tiêu chuẩn là 4.5m³"
+    },
+    {
+      "tag": "li",
+      "text": "Mỗi Pallet bằng 2.25m³"
+    },
+    {
+      "tag": "li",
+      "text": "Trọng tải ô kệ không quá 2 tấn"
+    },
+    {
+      "tag": "h2",
+      "text": "3/ Bảng giá cho thuê kho tự quản"
+    },
+    {
+      "tag": "p",
+      "text": "Kho kiên cố, sạch sẽ, sẵn sàng đưa vào khai thác. Khách hàng tự quản lý bằng chìa khóa riêng, chủ động quy hoạch, bố trí bên trong kho theo mong muốn của mình. Có đa dạng diện tích để khách hàng chọn lựa. Dưới đây là bảng giá kho tự quản cụ thể:"
+    },
+    {
+      "tag": "tr",
+      "text": "STT | Diện tích kho tự quản | Đơn giá (m 2 /tháng) | Ghi chú"
+    },
+    {
+      "tag": "tr",
+      "text": "1 | 100 – 300 m² | 120.000 – 150.000 VNĐ | Báo giá sẽ có chênh lệch tùy thuộc vào KHU VỰC, VỊ TRÍ, THỜI ĐIỂM và TIÊU CHUẨN của kho tự quản"
+    },
+    {
+      "tag": "tr",
+      "text": "2 | 300 – 1.000 m² | 100.000 – 130.000 VNĐ"
+    },
+    {
+      "tag": "tr",
+      "text": "3 | Trên 1.000 m² | 90.000 – 120.000 VNĐ"
+    },
+    {
+      "tag": "h2",
+      "text": "4/ Bảng giá cho thuê kho mini tự quản"
+    },
+    {
+      "tag": "p",
+      "text": "Kho mini tự quản có cửa riêng độc lập, được ngăn ra trong quần thể kho chung. Các kho có chiều cao từ 2.5m, vách ngăn kiên cố. khách hàng có chìa khóa riêng tự quản lý, đảm bảo tính riêng tư, bảo mật. SEC Warehouse hỗ trợ điện, nước và xe nâng hạ nếu khách hàng có nhu cầu."
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý: Báo giá sẽ có chênh lệch tùy thuộc vào khu vực, diện tích, thời gian thuê và vị trí của kho."
+    },
+    {
+      "tag": "tr",
+      "text": "STT | Diện tích kho mini tự quản | Giá thuê/tháng | Ghi chú"
+    },
+    {
+      "tag": "tr",
+      "text": "1 | 7 m 2 | 700.000 – 1.540.000 VNĐ"
+    },
+    {
+      "tag": "li",
+      "text": "Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực"
+    },
+    {
+      "tag": "li",
+      "text": "Các kho có chiều cao 2.5m – 2.7m"
+    },
+    {
+      "tag": "li",
+      "text": "Kho mini có cửa cuốn riêng độc lập, được ngăn ra trong quần thể kho chung"
+    },
+    {
+      "tag": "li",
+      "text": "Kho đã xử lý côn trùng, mối mọt"
+    },
+    {
+      "tag": "li",
+      "text": "Bảo hiểm kho đầy đủ"
+    },
+    {
+      "tag": "li",
+      "text": "Bảo vệ vòng ngoài, hệ thống camera an ninh 24/24"
+    },
+    {
+      "tag": "tr",
+      "text": "2 | 10 m 2 | 1.000.000 – 2.500.000 VNĐ"
+    },
+    {
+      "tag": "tr",
+      "text": "3 | 16 m 2 | 1.600.000 – 3.840.000 VNĐ"
+    },
+    {
+      "tag": "tr",
+      "text": "4 | 24 m 2 | 2.400.000 – 5.640.000 VNĐ"
+    },
+    {
+      "tag": "tr",
+      "text": "5 | 32 m 2 | 3.200.000 – 6.080.000 VNĐ"
+    },
+    {
+      "tag": "tr",
+      "text": "6 | Trên 50 m 2 | 70.000 – 190.000 VNĐ/m²"
+    },
+    {
+      "tag": "h2",
+      "text": "5/ Bảng giá cho thuê kho lạnh"
+    },
+    {
+      "tag": "p",
+      "text": "Bảng báo giá cho thuê kho mát tại SEC Warehouse , với nhiệt độ kho lạnh luôn được duy trì ở các mức nhiệt độ từ – 10ºC đến 10ºC . Phù hợp đối với khách hàng có nhu cầu lưu trữ hàng hóa có yêu cầu đặc biệt về nhiệt độ của kho lưu trữ như: thực phẩm đông lạnh, thủy hải sản tươi sống, trái cây,…"
+    },
+    {
+      "tag": "tr",
+      "text": "Nhiệt độ sử dụng | Đơn vị tính | Đơn giá (VNĐ) | Ghi chú"
+    },
+    {
+      "tag": "tr",
+      "text": "Từ 0 đến 10ºC | khối (m ³ )/ tấn | Liên hệ nhận báo giá | Lưu kho tối thiểu 15 ngày"
+    },
+    {
+      "tag": "tr",
+      "text": "Từ -10ºC đến 0ºC | khối (m ³ )/ tấn | Liên hệ nhận báo giá | Lưu kho tối thiểu 15 ngày"
+    },
+    {
+      "tag": "h2",
+      "text": "6/ Bảng giá cho thuê kho lưu trữ cất giữ hồ sơ, tài liệu"
+    },
+    {
+      "tag": "p",
+      "text": "Bảng giá dịch vụ lưu trữ và quản lý hồ sơ tài liệu cho khách hàng công ty, doanh nghiệp. Khách hàng có thể sử dụng thùng có sẵn hoặc đặt thùng của SEC Warehouse , chúng tôi khuyến khích nên sử dụng thùng kích thước 50cmx 40cmx30cm để phù hợp với kệ lưu trữ hồ sơ. Đối với khách hàng lưu trữ hồ sơ nhiều và dài hạn vui lòng liên hệ với chúng tôi để được báo giá lưu trữ hơ sơ tốt nhất."
+    },
+    {
+      "tag": "tr",
+      "text": "STT | Loại dịch vụ | Đơn giá (VNĐ) | Ghi chú"
+    },
+    {
+      "tag": "tr",
+      "text": "1. | Thuê kho lưu hồ sơ"
+    },
+    {
+      "tag": "p",
+      "text": "65.000 – 130.000 VNĐ/m³/ tháng"
+    },
+    {
+      "tag": "tr",
+      "text": "Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực"
+    },
+    {
+      "tag": "tr",
+      "text": "2. | Cung cấp thùng đựng hồ sơ | 20.000 VNĐ/ thùng | Kích thước thùng 60cmx40cmx35cm"
+    },
+    {
+      "tag": "tr",
+      "text": "3. | Trích lục hồ sơ | Miễn phí | Hỗ trợ trích lục hồ sơ miễn phí theo mã thùng đã đánh đấu trước khi đưa vào lưu trữ."
+    },
+    {
+      "tag": "h2",
+      "text": "7/ Bảng giá các dịch vụ tiện ích đi kèm:"
+    },
+    {
+      "tag": "p",
+      "text": "Bảng giá các dịch vụ đi kèm như kệ kho, phí bốc xếp hàng hàng hóa tại kho hàng. Tùy thuộc vào từng nhu cầu sử dụng của khách hàng trong quá trình lưu trữ hàng hóa tại kho."
+    },
+    {
+      "tag": "tr",
+      "text": "Loại dịch vụ | Đơn giá | Ghi chú"
+    },
+    {
+      "tag": "tr",
+      "text": "PHÍ BỐC XẾP HÀNG HÓA"
+    },
+    {
+      "tag": "tr",
+      "text": "Nhập/xuất hàng lẻ (xe tải) | 50.000 VNĐ/m³"
+    },
+    {
+      "tag": "li",
+      "text": "Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực"
+    },
+    {
+      "tag": "li",
+      "text": "Phí bốc xếp hàng hóa lúc nhập và xuất được tính gộp 1 lần tại thời điểm nhập hàng"
+    },
+    {
+      "tag": "tr",
+      "text": "Nhập/xuất hàng cont 20 feet | 1.200.000 VNĐ/cont"
+    },
+    {
+      "tag": "tr",
+      "text": "Nhập/xuất hàng cont 40 feet | 2.400.000 VNĐ/cont"
+    },
+    {
+      "tag": "tr",
+      "text": "PHÍ QUẢN LÝ HÀNG HÓA"
+    },
+    {
+      "tag": "tr",
+      "text": "Quản lý hàng hóa | Thỏa thuận | Tùy tần suất nhập/xuất và yêu cầu của khách hàng"
+    },
+    {
+      "tag": "tr",
+      "text": "CHI PHÍ KHÁC"
+    },
+    {
+      "tag": "tr",
+      "text": "Quấn màng PE/lần/pallet | Miễn phí | Đã bao gồm chi phí vật tư PE"
+    },
+    {
+      "tag": "tr",
+      "text": "Thuê pallet | 10.000 – 20.000đ/pallet (*) | * Áp dụng Kho Mini và Kho Giá Rẻ * Kho phân phối (kho chung) Miễn Phí"
+    },
+    {
+      "tag": "p",
+      "text": "Ngoài dịch vụ cho thuê kho giá rẻ, SEC Warehouse còn có dịch vụ vận chuyển hàng hóa bằng xe tải . Báo giá ưu đãi đặc biệt lên đến 40% dành cho khách hàng thuê kho. Tùy khối lượng hàng hóa và quãng đường vận chuyển mà chi phí sẽ khác nhau. Để được báo giá thuê xe cụ thể, liên hệ ngay với hotline 0901 868 786"
+    },
+    {
+      "tag": "h2",
+      "text": "Ghi chú:"
+    },
+    {
+      "tag": "li",
+      "text": "Các báo giá trên chưa bao gồm thuế GTGT"
+    },
+    {
+      "tag": "li",
+      "text": "Phí thuê kho đã bao gồm phí Bảo hiểm kho xưởng."
+    },
+    {
+      "tag": "li",
+      "text": "Phí lưu kho được tính tại thời điểm xuất hàng và tồn kho cuối tháng."
+    },
+    {
+      "tag": "li",
+      "text": "Công nợ được tính từ ngày 1 cho đến ngày cuối cùng của tháng."
+    },
+    {
+      "tag": "li",
+      "text": "Số m3 (hàng xuất/hàng tồn kho cuối tháng) có thời gian lưu kho nhỏ hơn hoặc bằng 15 ngày: Tính phí lưu kho nửa tháng."
+    },
+    {
+      "tag": "li",
+      "text": "Số m3 (hàng xuất/hàng tồn kho cuối tháng) có thời gian lưu kho lớn hơn 15 ngày: Tính phí lưu kho một tháng."
+    },
+    {
+      "tag": "li",
+      "text": "Số m3 hàng hóa xuất kho được tính theo phương pháp FIFO (nhập trước, xuất trước)."
+    },
+    {
+      "tag": "li",
+      "text": "Phí bốc xếp đã nêu ở trên chỉ áp dụng giờ làm việc hành chính: 8h00-17h00, từ thứ 2 đến thứ 7."
+    },
+    {
+      "tag": "li",
+      "text": "Phí bốc xếp ngoài giờ hành chính được tính như sau:"
+    },
+    {
+      "tag": "p",
+      "text": "+ Ngày thường : 150% phí bốc xếp. (Từ 17h01 đến 22h00)"
+    },
+    {
+      "tag": "p",
+      "text": "+ Ngày chủ nhật : 200% phí bốc xếp. (Từ 08h01 đến 22h00)"
+    },
+    {
+      "tag": "p",
+      "text": "+ Ngày nghỉ lễ : 300% phí bốc xếp. (Từ 08h01 đến 17h00)"
+    },
+    {
+      "tag": "li",
+      "text": "Phí lưu kho, phí bốc xếp và các phí liên quan khác sẽ được quyết toán mỗi tháng"
+    },
+    {
+      "tag": "h2",
+      "text": "Các tiện ích tại kho hàng Saigon Express"
+    },
+    {
+      "tag": "li",
+      "text": "Vị trí kho gần trung tâm thành phố, xe Container, xe tải có thể ra vào tận kho 24/7, không bị cấm tải."
+    },
+    {
+      "tag": "li",
+      "text": "Miễn phí xe ra vào cổng. Bảo vệ túc trực 24/24, hệ thống Camera an ninh hiện đại."
+    },
+    {
+      "tag": "li",
+      "text": "Trang bị xe điện nâng, hạ hàng hóa."
+    },
+    {
+      "tag": "li",
+      "text": "Cung cấp đa dạng các tiện ích đi kèm khác tùy theo nhu cầu của khách hàng như: kiểm đếm, phân loại hàng hóa theo yêu cầu, dán nhãn, đóng gói,…"
+    },
+    {
+      "tag": "li",
+      "text": "Quản lý và cập nhật chi tiết tồn kho theo thời gian thực cho khách hàng."
+    },
+    {
+      "tag": "li",
+      "text": "Hệ thống PCCC tự động đạt chuẩn an toàn."
+    },
+    {
+      "tag": "li",
+      "text": "Nhà kho đạt tiêu chuẩn 5S, có đội ngũ vệ sinh thường xuyên."
+    },
+    {
+      "tag": "li",
+      "text": "Có biện pháp phòng ngừa, xử lý mối mọt, côn trùng định kỳ hàng tháng."
+    },
+    {
+      "tag": "li",
+      "text": "Chính sách bảo hiểm kho đảm bảo quyền lợi của khách hàng."
+    },
+    {
+      "tag": "h2",
+      "text": "Danh sách các cụm kho của Saigon Express trên toàn quốc"
+    },
+    {
+      "tag": "p",
+      "text": "Hiện tại, Saigon Express đang khai thác hệ thống kho bãi quy mô lớn với hơn 20 cụm kho phân bổ đều khắp các khu vực quận huyện của TP.HCM, Hà Nội và Đà Nẵng. Tổng sức chứa ước tính lên đến 350.000m³ nên có thể đáp ứng tối đa mọi nhu cầu lưu trữ hàng hóa của doanh nghiệp, dù ít hay nhiều."
+    },
+    {
+      "tag": "p",
+      "text": "Tại TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Trụ sở 121 Hoàng Quốc Việt, Phường Phú Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Đường 17 KCX Tân Thuận, Phường Tân Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Đường 22A KCX Tân Thuận, Phường Tân Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Đường 12 KCX Tân Thuận, Phường Tân Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Đường số 7, Khu Thương Mại Nam KCX Tân Thuận, Phường Tân Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Số 04 Đào Trí, Phường Phú Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Số 30 Đào Trí, Phường Phú Thuận, TP. HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Số 34 Đào Trí, Phường Phú Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "30/1 Nguyễn Văn Quỳ, Phường Phú Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "116 Nguyễn Văn Quỳ, Phường Phú Thuận, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "408 Quốc lộ 22, Khu Phố 5, Phường Trung Mỹ Tây, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Đường M12, KCN Tân Bình, Phường Bình Hưng Hòa, TP.HCM"
+    },
+    {
+      "tag": "li",
+      "text": "Đường CN11, KCN Tân Bình, Phường Bình Hưng Hòa, TP.HCM"
+    },
+    {
+      "tag": "p",
+      "text": "Tại Hà Nội"
+    },
+    {
+      "tag": "li",
+      "text": "Số 2 Phố Thanh Lâm, Cụm CN Vừa & Nhỏ Từ Liêm, Phường Xuân Phương, Hà Nội"
+    },
+    {
+      "tag": "li",
+      "text": "Kho CN6, Lô 1- CN6 Cụm CN vừa và nhỏ Từ Liêm, Phường Xuân Phương, Hà Nội"
+    },
+    {
+      "tag": "li",
+      "text": "Kho CN8, Lô 1- CN8 Cụm CN vừa và nhỏ Từ Liêm, Phường Xuân Phương, Hà Nội."
+    },
+    {
+      "tag": "li",
+      "text": "938 Bạch Đằng, Phường Hồng Hà, Hà Nội"
+    },
+    {
+      "tag": "li",
+      "text": "984 Bạch Đằng, Phường Lĩnh Nam, Hà Nội"
+    },
+    {
+      "tag": "li",
+      "text": "974 Bạch Đằng , Phường Lĩnh Nam, Hà Nội"
+    },
+    {
+      "tag": "p",
+      "text": "Tại Đà Nẵng"
+    },
+    {
+      "tag": "li",
+      "text": "Lô 39, đường số 2, Khu công nghiệp Đà Nẵng, Phường An Hải, TP.Đà Nẵng"
+    },
+    {
+      "tag": "p",
+      "text": "Để dễ dàng hình dung mô hình lưu trữ hàng hóa của chúng tôi, bạn tham khảo thêm: HÌNH ẢNH KHO HÀNG THỰC TẾ CỦA SEC WAREHOUSE !"
+    }
+  ],
+  "full_markdown": "# Bảng Giá Cho Thuê Kho Mới Nhất 2026\n\nYou are here:\n- Home\n- Bảng Giá Cho Thuê Kho…\nSEC Warehouse sở hữu hệ thống kho hàng hơn 50.000 m ² hiện đại ở trung tâm TP.HCM và thủ đô Hà Nội, Đà Nẵng, giao thông thuận tiện, xe container vào tận nơi, an ninh bảo vệ 24/24. Chúng tôi cung cấp dịch vụ cho thuê kho lưu trữ đa dạng mặt hàng theo nhu cầu của bạn: Lưu máy móc, hàng thực phẩm, hàng may mặc, hàng tiêu dùng, đồ nội thất, sản phẩm thương mại, lưu hồ sơ tài liệu, lưu đồ gia đình,…\nSEC Warehouse mang đến cho bạn dịch vụ lưu trữ hàng hóa an toàn, chuyên nghiệp với hệ thống kho giá cạnh tranh hợp lý, hiện đại bậc nhất Việt Nam!\nDưới đây là Bảng giá cho thuê kho của SEC Warehouse . Mọi thắc mắc liên quan tới báo giá thuê kho, bạn vui lòng liên hệ vớ i hotline 0901 86 87 86 để được giải đáp và báo giá chi tiết!\n\n## 1/ Bảng giá cho thuê kho chung (kho phân phối)\n\nBảng giá lưu trữ, chứa hàng hóa tại kho chung. Kho được thiết kế với các kệ để hàng với kích thước tiêu chuẩn khác nhau để phù hợp với từng loại hàng hóa.\n| Loại dịch vụ | Đơn giá | Ghi chú |\n| Kho chung |\n(Kho phân phối)\n65.000 – 130.000 VNĐ/m³/ tháng\n- Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực\n- Hàng hóa được sắp xếp trên ô kệ\n- Kích thước ô kệ 2.6m x 1.2m x 1.5m\n- Mỗi ô kệ tiêu chuẩn là 4.5m³\n- Mỗi Pallet bằng 2.25m³\n- Trọng tải ô kệ không quá 2 tấn\n\n## 2/ Bảng giá cho thuê kho mát\n\nBảng báo giá cho thuê kho mát tại SEC Warehouse , với nhiệt độ kho mát luôn được duy trì từ 18-25 º C . Phù hợp đối với khách hàng có nhu cầu lưu trữ hàng hóa có yêu cầu đặc biệt về nhiệt độ của kho lưu trữ như: dược phẩm, thiết bị y tế, thực phẩm chức năng, linh kiện điện tử,… Đối với mặt hàng có yêu cầu nhiệt độ thấp hơn, vui lòng liên hệ SEC Warehouse để được tư vấn báo giá phí lưu trữ phù hợp.\n| Loại dịch vụ | Đơn giá | Ghi chú |\nKho mát\n(Nhiệt độ từ 18 – 25ºC)\n180.000 – 250.000 VNĐ/m³/ tháng\n- Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực\n- Hàng hóa được sắp xếp trên ô kệ\n- Kích thước ô kệ 2.6m x 1.2m x 1.5m\n- Mỗi ô kệ tiêu chuẩn là 4.5m³\n- Mỗi Pallet bằng 2.25m³\n- Trọng tải ô kệ không quá 2 tấn\n\n## 3/ Bảng giá cho thuê kho tự quản\n\nKho kiên cố, sạch sẽ, sẵn sàng đưa vào khai thác. Khách hàng tự quản lý bằng chìa khóa riêng, chủ động quy hoạch, bố trí bên trong kho theo mong muốn của mình. Có đa dạng diện tích để khách hàng chọn lựa. Dưới đây là bảng giá kho tự quản cụ thể:\n| STT | Diện tích kho tự quản | Đơn giá (m 2 /tháng) | Ghi chú |\n| 1 | 100 – 300 m² | 120.000 – 150.000 VNĐ | Báo giá sẽ có chênh lệch tùy thuộc vào KHU VỰC, VỊ TRÍ, THỜI ĐIỂM và TIÊU CHUẨN của kho tự quản |\n| 2 | 300 – 1.000 m² | 100.000 – 130.000 VNĐ |\n| 3 | Trên 1.000 m² | 90.000 – 120.000 VNĐ |\n\n## 4/ Bảng giá cho thuê kho mini tự quản\n\nKho mini tự quản có cửa riêng độc lập, được ngăn ra trong quần thể kho chung. Các kho có chiều cao từ 2.5m, vách ngăn kiên cố. khách hàng có chìa khóa riêng tự quản lý, đảm bảo tính riêng tư, bảo mật. SEC Warehouse hỗ trợ điện, nước và xe nâng hạ nếu khách hàng có nhu cầu.\nLưu ý: Báo giá sẽ có chênh lệch tùy thuộc vào khu vực, diện tích, thời gian thuê và vị trí của kho.\n| STT | Diện tích kho mini tự quản | Giá thuê/tháng | Ghi chú |\n| 1 | 7 m 2 | 700.000 – 1.540.000 VNĐ |\n- Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực\n- Các kho có chiều cao 2.5m – 2.7m\n- Kho mini có cửa cuốn riêng độc lập, được ngăn ra trong quần thể kho chung\n- Kho đã xử lý côn trùng, mối mọt\n- Bảo hiểm kho đầy đủ\n- Bảo vệ vòng ngoài, hệ thống camera an ninh 24/24\n| 2 | 10 m 2 | 1.000.000 – 2.500.000 VNĐ |\n| 3 | 16 m 2 | 1.600.000 – 3.840.000 VNĐ |\n| 4 | 24 m 2 | 2.400.000 – 5.640.000 VNĐ |\n| 5 | 32 m 2 | 3.200.000 – 6.080.000 VNĐ |\n| 6 | Trên 50 m 2 | 70.000 – 190.000 VNĐ/m² |\n\n## 5/ Bảng giá cho thuê kho lạnh\n\nBảng báo giá cho thuê kho mát tại SEC Warehouse , với nhiệt độ kho lạnh luôn được duy trì ở các mức nhiệt độ từ – 10ºC đến 10ºC . Phù hợp đối với khách hàng có nhu cầu lưu trữ hàng hóa có yêu cầu đặc biệt về nhiệt độ của kho lưu trữ như: thực phẩm đông lạnh, thủy hải sản tươi sống, trái cây,…\n| Nhiệt độ sử dụng | Đơn vị tính | Đơn giá (VNĐ) | Ghi chú |\n| Từ 0 đến 10ºC | khối (m ³ )/ tấn | Liên hệ nhận báo giá | Lưu kho tối thiểu 15 ngày |\n| Từ -10ºC đến 0ºC | khối (m ³ )/ tấn | Liên hệ nhận báo giá | Lưu kho tối thiểu 15 ngày |\n\n## 6/ Bảng giá cho thuê kho lưu trữ cất giữ hồ sơ, tài liệu\n\nBảng giá dịch vụ lưu trữ và quản lý hồ sơ tài liệu cho khách hàng công ty, doanh nghiệp. Khách hàng có thể sử dụng thùng có sẵn hoặc đặt thùng của SEC Warehouse , chúng tôi khuyến khích nên sử dụng thùng kích thước 50cmx 40cmx30cm để phù hợp với kệ lưu trữ hồ sơ. Đối với khách hàng lưu trữ hồ sơ nhiều và dài hạn vui lòng liên hệ với chúng tôi để được báo giá lưu trữ hơ sơ tốt nhất.\n| STT | Loại dịch vụ | Đơn giá (VNĐ) | Ghi chú |\n| 1. | Thuê kho lưu hồ sơ |\n65.000 – 130.000 VNĐ/m³/ tháng\n| Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực |\n| 2. | Cung cấp thùng đựng hồ sơ | 20.000 VNĐ/ thùng | Kích thước thùng 60cmx40cmx35cm |\n| 3. | Trích lục hồ sơ | Miễn phí | Hỗ trợ trích lục hồ sơ miễn phí theo mã thùng đã đánh đấu trước khi đưa vào lưu trữ. |\n\n## 7/ Bảng giá các dịch vụ tiện ích đi kèm:\n\nBảng giá các dịch vụ đi kèm như kệ kho, phí bốc xếp hàng hàng hóa tại kho hàng. Tùy thuộc vào từng nhu cầu sử dụng của khách hàng trong quá trình lưu trữ hàng hóa tại kho.\n| Loại dịch vụ | Đơn giá | Ghi chú |\n| PHÍ BỐC XẾP HÀNG HÓA |\n| Nhập/xuất hàng lẻ (xe tải) | 50.000 VNĐ/m³ |\n- Báo giá sẽ có chênh lệch tùy thuộc vào từng khu vực\n- Phí bốc xếp hàng hóa lúc nhập và xuất được tính gộp 1 lần tại thời điểm nhập hàng\n| Nhập/xuất hàng cont 20 feet | 1.200.000 VNĐ/cont |\n| Nhập/xuất hàng cont 40 feet | 2.400.000 VNĐ/cont |\n| PHÍ QUẢN LÝ HÀNG HÓA |\n| Quản lý hàng hóa | Thỏa thuận | Tùy tần suất nhập/xuất và yêu cầu của khách hàng |\n| CHI PHÍ KHÁC |\n| Quấn màng PE/lần/pallet | Miễn phí | Đã bao gồm chi phí vật tư PE |\n| Thuê pallet | 10.000 – 20.000đ/pallet (*) | * Áp dụng Kho Mini và Kho Giá Rẻ * Kho phân phối (kho chung) Miễn Phí |\nNgoài dịch vụ cho thuê kho giá rẻ, SEC Warehouse còn có dịch vụ vận chuyển hàng hóa bằng xe tải . Báo giá ưu đãi đặc biệt lên đến 40% dành cho khách hàng thuê kho. Tùy khối lượng hàng hóa và quãng đường vận chuyển mà chi phí sẽ khác nhau. Để được báo giá thuê xe cụ thể, liên hệ ngay với hotline 0901 868 786\n\n## Ghi chú:\n\n- Các báo giá trên chưa bao gồm thuế GTGT\n- Phí thuê kho đã bao gồm phí Bảo hiểm kho xưởng.\n- Phí lưu kho được tính tại thời điểm xuất hàng và tồn kho cuối tháng.\n- Công nợ được tính từ ngày 1 cho đến ngày cuối cùng của tháng.\n- Số m3 (hàng xuất/hàng tồn kho cuối tháng) có thời gian lưu kho nhỏ hơn hoặc bằng 15 ngày: Tính phí lưu kho nửa tháng.\n- Số m3 (hàng xuất/hàng tồn kho cuối tháng) có thời gian lưu kho lớn hơn 15 ngày: Tính phí lưu kho một tháng.\n- Số m3 hàng hóa xuất kho được tính theo phương pháp FIFO (nhập trước, xuất trước).\n- Phí bốc xếp đã nêu ở trên chỉ áp dụng giờ làm việc hành chính: 8h00-17h00, từ thứ 2 đến thứ 7.\n- Phí bốc xếp ngoài giờ hành chính được tính như sau:\n+ Ngày thường : 150% phí bốc xếp. (Từ 17h01 đến 22h00)\n+ Ngày chủ nhật : 200% phí bốc xếp. (Từ 08h01 đến 22h00)\n+ Ngày nghỉ lễ : 300% phí bốc xếp. (Từ 08h01 đến 17h00)\n- Phí lưu kho, phí bốc xếp và các phí liên quan khác sẽ được quyết toán mỗi tháng\n\n## Các tiện ích tại kho hàng Saigon Express\n\n- Vị trí kho gần trung tâm thành phố, xe Container, xe tải có thể ra vào tận kho 24/7, không bị cấm tải.\n- Miễn phí xe ra vào cổng. Bảo vệ túc trực 24/24, hệ thống Camera an ninh hiện đại.\n- Trang bị xe điện nâng, hạ hàng hóa.\n- Cung cấp đa dạng các tiện ích đi kèm khác tùy theo nhu cầu của khách hàng như: kiểm đếm, phân loại hàng hóa theo yêu cầu, dán nhãn, đóng gói,…\n- Quản lý và cập nhật chi tiết tồn kho theo thời gian thực cho khách hàng.\n- Hệ thống PCCC tự động đạt chuẩn an toàn.\n- Nhà kho đạt tiêu chuẩn 5S, có đội ngũ vệ sinh thường xuyên.\n- Có biện pháp phòng ngừa, xử lý mối mọt, côn trùng định kỳ hàng tháng.\n- Chính sách bảo hiểm kho đảm bảo quyền lợi của khách hàng.\n\n## Danh sách các cụm kho của Saigon Express trên toàn quốc\n\nHiện tại, Saigon Express đang khai thác hệ thống kho bãi quy mô lớn với hơn 20 cụm kho phân bổ đều khắp các khu vực quận huyện của TP.HCM, Hà Nội và Đà Nẵng. Tổng sức chứa ước tính lên đến 350.000m³ nên có thể đáp ứng tối đa mọi nhu cầu lưu trữ hàng hóa của doanh nghiệp, dù ít hay nhiều.\nTại TP.HCM\n- Trụ sở 121 Hoàng Quốc Việt, Phường Phú Thuận, TP.HCM\n- Đường 17 KCX Tân Thuận, Phường Tân Thuận, TP.HCM\n- Đường 22A KCX Tân Thuận, Phường Tân Thuận, TP.HCM\n- Đường 12 KCX Tân Thuận, Phường Tân Thuận, TP.HCM\n- Đường số 7, Khu Thương Mại Nam KCX Tân Thuận, Phường Tân Thuận, TP.HCM\n- Số 04 Đào Trí, Phường Phú Thuận, TP.HCM\n- Số 30 Đào Trí, Phường Phú Thuận, TP. HCM\n- Số 34 Đào Trí, Phường Phú Thuận, TP.HCM\n- 30/1 Nguyễn Văn Quỳ, Phường Phú Thuận, TP.HCM\n- 116 Nguyễn Văn Quỳ, Phường Phú Thuận, TP.HCM\n- 408 Quốc lộ 22, Khu Phố 5, Phường Trung Mỹ Tây, TP.HCM\n- Đường M12, KCN Tân Bình, Phường Bình Hưng Hòa, TP.HCM\n- Đường CN11, KCN Tân Bình, Phường Bình Hưng Hòa, TP.HCM\nTại Hà Nội\n- Số 2 Phố Thanh Lâm, Cụm CN Vừa & Nhỏ Từ Liêm, Phường Xuân Phương, Hà Nội\n- Kho CN6, Lô 1- CN6 Cụm CN vừa và nhỏ Từ Liêm, Phường Xuân Phương, Hà Nội\n- Kho CN8, Lô 1- CN8 Cụm CN vừa và nhỏ Từ Liêm, Phường Xuân Phương, Hà Nội.\n- 938 Bạch Đằng, Phường Hồng Hà, Hà Nội\n- 984 Bạch Đằng, Phường Lĩnh Nam, Hà Nội\n- 974 Bạch Đằng , Phường Lĩnh Nam, Hà Nội\nTại Đà Nẵng\n- Lô 39, đường số 2, Khu công nghiệp Đà Nẵng, Phường An Hải, TP.Đà Nẵng\nĐể dễ dàng hình dung mô hình lưu trữ hàng hóa của chúng tôi, bạn tham khảo thêm: HÌNH ẢNH KHO HÀNG THỰC TẾ CỦA SEC WAREHOUSE !"
+}

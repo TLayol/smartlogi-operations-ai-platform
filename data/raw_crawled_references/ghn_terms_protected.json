@@ -1,0 +1,148 @@
+{
+  "id": "ghn_terms_protected",
+  "provider": "Giao Hang Nhanh (GHN)",
+  "domain_group": "FREIGHT_AND_PRIVACY",
+  "srs_mapping": [
+    "POL-TRN-001"
+  ],
+  "source_url": "https://ghn.vn/pages/dieu-khoan-su-dung",
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "title": "Điều khoản sử dụng dịch vụ Giao Hàng Nhanh – GHN.VN Giao Hàng Nhanh",
+  "block_count": 33,
+  "char_count": 3714,
+  "structured_blocks": [
+    {
+      "tag": "li",
+      "text": "Trang chủ"
+    },
+    {
+      "tag": "li",
+      "text": "Điều khoản sử dụng"
+    },
+    {
+      "tag": "h1",
+      "text": "Điều khoản sử dụng"
+    },
+    {
+      "tag": "p",
+      "text": "Bằng việc chấp nhận sử dụng Dịch vụ của Công ty Cổ phần Dịch vụ Giao Hàng Nhanh, Khách hàng hiểu và đồng ý với chính sách về Quyền và nghĩa vụ được nêu dưới đây."
+    },
+    {
+      "tag": "h2",
+      "text": "I. THUẬT NGỮ"
+    },
+    {
+      "tag": "p",
+      "text": "“GHN” có nghĩa là Công ty Cổ phần Dịch vụ Giao Hàng Nhanh."
+    },
+    {
+      "tag": "p",
+      "text": "“Khách hàng” có nghĩa là cá nhân hoặc tổ chức sử dụng Dịch vụ của GHN."
+    },
+    {
+      "tag": "p",
+      "text": "“Bưu gửi” có nghĩa là thư, gói, kiện hàng hóa được GNH chấp nhận, vận chuyển và phát hợp pháp trong hệ thống bưu cục của GHN."
+    },
+    {
+      "tag": "p",
+      "text": "“Đơn hàng” có nghĩa là yêu cầu thực hiện Dịch vụ được Khách hàng thiết lập qua Hệ thống hoặc được viết tay dưới dạng Phiếu gửi/Phiếu yêu cầu Dịch vụ có đầy đủ thông tin về Bưu gửi."
+    },
+    {
+      "tag": "p",
+      "text": "“Dịch vụ” có nghĩa là dịch vụ liên quan việc giao nhận Bưu gửi, bao gồm: chấp nhận, vận chuyển và phát Bưu gửi bằng các phương thức khác nhau từ địa điểm do Khách hàng chỉ định đến địa điểm của người nhận."
+    },
+    {
+      "tag": "p",
+      "text": "“Hệ thống” có nghĩa là phần mềm ứng dụng được cài đặt trên thiết bị di động hoặc website mà GHN thiết lập cho việc sử dụng Dịch vụ của Khách hàng, bao gồm tạo, quản lý, theo dõi tiến độ của Đơn hàng; thanh toán cước Dịch vụ; kiểm soát, đối chiếu dữ liệu về Bưu gửi và cước Dịch vụ."
+    },
+    {
+      "tag": "h2",
+      "text": "II. QUYỀN VÀ NGHĨA VỤ CỦA KHÁCH HÀNG"
+    },
+    {
+      "tag": "h3",
+      "text": "1.Quyền của Khách hàng"
+    },
+    {
+      "tag": "li",
+      "text": "Được GHN cung cấp đầy đủ thông tin liên quan đến toàn bộ quy trình cung ứng Dịch vụ."
+    },
+    {
+      "tag": "li",
+      "text": "Được GHN đảm bảo bí mật thông tin, an toàn đối với Bưu gửi trong toàn quá trình giao hàng theo qui định của pháp luật."
+    },
+    {
+      "tag": "li",
+      "text": "Được GHN giải quyết khiếu nại, được giải quyết thỏa đáng về Dịch vụ cung ứng đã sử dụng."
+    },
+    {
+      "tag": "li",
+      "text": "Được GHN bồi thường thiệt hại tùy theo thực tế từng trường hợp."
+    },
+    {
+      "tag": "h3",
+      "text": "2. Nghĩa vụ của khách hàng"
+    },
+    {
+      "tag": "li",
+      "text": "Thực hiện đối soát cước phí dịch vụ theo đúng thời hạn quy định. Thời điểm đối soát được xác định là thời điểm kết thúc quá trình chuyển phát hoặc theo kỳ đối soát định kỳ đã thỏa thuận giữa các bên."
+    },
+    {
+      "tag": "li",
+      "text": "Không gửi Bưu gửi chưa được lưu thông trên thị trường, hàng cấm, hàng hạn chế vận chuyển/kinh doanh hoặc hàng kinh doanh có điều kiện nhưng không cung cấp được giấy phép."
+    },
+    {
+      "tag": "li",
+      "text": "Khách hàng có nghĩa vụ mở hàng và phối hợp với GHN trong việc đồng kiểm cũng như niêm phong hàng hóa khi gửi hàng. Chịu trách nhiệm trước GHN và trước pháp luật về nội dung Bưu gửi, hóa đơn, chứng từ nguồn gốc xuất xứ của Bưu gửi và chứng từ đính kèm."
+    },
+    {
+      "tag": "li",
+      "text": "Chịu trách nhiệm làm việc, giải quyết với Cơ quan có thẩm quyền khi Bưu gửi tạm giữ hoặc tịch thu."
+    },
+    {
+      "tag": "li",
+      "text": "Cung cấp đầy đủ hóa đơn, chứng từ của Bưu gửi cho GHN khi gửi Bưu gửi."
+    },
+    {
+      "tag": "li",
+      "text": "GHN sẽ được miễn trừ trách nhiệm bồi thường trong trường hợp Bưu gửi bị tạm giữ hoặc tịch thu bởi cơ quan có thẩm quyền do Bưu gửi không có hóa đơn, chứng từ hợp pháp đính kèm."
+    },
+    {
+      "tag": "li",
+      "text": "Đóng gói Bưu gửi theo đúng từng quy cách, kích thước và tính chất của từng mặt hàng, đặc biệt đối với Bửu gửi là các mặt hàng dễ vỡ."
+    },
+    {
+      "tag": "li",
+      "text": "Cung cấp đầy đủ chỉ dẫn liên quan đến Bưu gửi; thông tin liên quan đến Người gửi, Người nhận trên Bưu gửi."
+    },
+    {
+      "tag": "li",
+      "text": "Bồi thường thiệt hại thực tế cho GHN và bên thứ 3 có liên quan khi thiệt hại xảy ra có nguồn gốc từ Khách hàng/Người gửi theo quy định của pháp luật."
+    },
+    {
+      "tag": "li",
+      "text": "Chịu trách nhiệm về mọi thông tin liên quan đến Người nhận mà Khách hàng giao cho GHN. Trường hợp xảy ra sai sót về thông tin Người nhận hoặc Bưu gửi không đúng yêu cầu của Người nhận thì Khách hàng có trách nhiệm tự giải quyết với Người nhận, đồng thời Khách hàng vẫn phải thanh toán Cước phí Dịch vụ đối với Đơn hàng trên dựa trên lộ trình đã thực hiện."
+    },
+    {
+      "tag": "li",
+      "text": "Bằng chi phí của mình, chịu trách nhiệm giải quyết các vấn đề liên quan đến (i) tranh chấp về quyền sở hữu Bưu gửi, nguồn gốc Bưu gửi với bên thứ ba bất kỳ; hoặc (ii) khiếu nại của Người nhận về việc hàng hóa bị lỗi, không đúng yêu cầu."
+    },
+    {
+      "tag": "li",
+      "text": "Tra cứu đơn hàng"
+    },
+    {
+      "tag": "li",
+      "text": "Tra cứu bưu cục"
+    },
+    {
+      "tag": "li",
+      "text": "Hotline"
+    },
+    {
+      "tag": "p",
+      "text": "Đăng ký / Đăng nhập"
+    }
+  ],
+  "full_markdown": "- Trang chủ\n- Điều khoản sử dụng\n\n# Điều khoản sử dụng\n\nBằng việc chấp nhận sử dụng Dịch vụ của Công ty Cổ phần Dịch vụ Giao Hàng Nhanh, Khách hàng hiểu và đồng ý với chính sách về Quyền và nghĩa vụ được nêu dưới đây.\n\n## I. THUẬT NGỮ\n\n“GHN” có nghĩa là Công ty Cổ phần Dịch vụ Giao Hàng Nhanh.\n“Khách hàng” có nghĩa là cá nhân hoặc tổ chức sử dụng Dịch vụ của GHN.\n“Bưu gửi” có nghĩa là thư, gói, kiện hàng hóa được GNH chấp nhận, vận chuyển và phát hợp pháp trong hệ thống bưu cục của GHN.\n“Đơn hàng” có nghĩa là yêu cầu thực hiện Dịch vụ được Khách hàng thiết lập qua Hệ thống hoặc được viết tay dưới dạng Phiếu gửi/Phiếu yêu cầu Dịch vụ có đầy đủ thông tin về Bưu gửi.\n“Dịch vụ” có nghĩa là dịch vụ liên quan việc giao nhận Bưu gửi, bao gồm: chấp nhận, vận chuyển và phát Bưu gửi bằng các phương thức khác nhau từ địa điểm do Khách hàng chỉ định đến địa điểm của người nhận.\n“Hệ thống” có nghĩa là phần mềm ứng dụng được cài đặt trên thiết bị di động hoặc website mà GHN thiết lập cho việc sử dụng Dịch vụ của Khách hàng, bao gồm tạo, quản lý, theo dõi tiến độ của Đơn hàng; thanh toán cước Dịch vụ; kiểm soát, đối chiếu dữ liệu về Bưu gửi và cước Dịch vụ.\n\n## II. QUYỀN VÀ NGHĨA VỤ CỦA KHÁCH HÀNG\n\n### 1.Quyền của Khách hàng\n\n- Được GHN cung cấp đầy đủ thông tin liên quan đến toàn bộ quy trình cung ứng Dịch vụ.\n- Được GHN đảm bảo bí mật thông tin, an toàn đối với Bưu gửi trong toàn quá trình giao hàng theo qui định của pháp luật.\n- Được GHN giải quyết khiếu nại, được giải quyết thỏa đáng về Dịch vụ cung ứng đã sử dụng.\n- Được GHN bồi thường thiệt hại tùy theo thực tế từng trường hợp.\n\n### 2. Nghĩa vụ của khách hàng\n\n- Thực hiện đối soát cước phí dịch vụ theo đúng thời hạn quy định. Thời điểm đối soát được xác định là thời điểm kết thúc quá trình chuyển phát hoặc theo kỳ đối soát định kỳ đã thỏa thuận giữa các bên.\n- Không gửi Bưu gửi chưa được lưu thông trên thị trường, hàng cấm, hàng hạn chế vận chuyển/kinh doanh hoặc hàng kinh doanh có điều kiện nhưng không cung cấp được giấy phép.\n- Khách hàng có nghĩa vụ mở hàng và phối hợp với GHN trong việc đồng kiểm cũng như niêm phong hàng hóa khi gửi hàng. Chịu trách nhiệm trước GHN và trước pháp luật về nội dung Bưu gửi, hóa đơn, chứng từ nguồn gốc xuất xứ của Bưu gửi và chứng từ đính kèm.\n- Chịu trách nhiệm làm việc, giải quyết với Cơ quan có thẩm quyền khi Bưu gửi tạm giữ hoặc tịch thu.\n- Cung cấp đầy đủ hóa đơn, chứng từ của Bưu gửi cho GHN khi gửi Bưu gửi.\n- GHN sẽ được miễn trừ trách nhiệm bồi thường trong trường hợp Bưu gửi bị tạm giữ hoặc tịch thu bởi cơ quan có thẩm quyền do Bưu gửi không có hóa đơn, chứng từ hợp pháp đính kèm.\n- Đóng gói Bưu gửi theo đúng từng quy cách, kích thước và tính chất của từng mặt hàng, đặc biệt đối với Bửu gửi là các mặt hàng dễ vỡ.\n- Cung cấp đầy đủ chỉ dẫn liên quan đến Bưu gửi; thông tin liên quan đến Người gửi, Người nhận trên Bưu gửi.\n- Bồi thường thiệt hại thực tế cho GHN và bên thứ 3 có liên quan khi thiệt hại xảy ra có nguồn gốc từ Khách hàng/Người gửi theo quy định của pháp luật.\n- Chịu trách nhiệm về mọi thông tin liên quan đến Người nhận mà Khách hàng giao cho GHN. Trường hợp xảy ra sai sót về thông tin Người nhận hoặc Bưu gửi không đúng yêu cầu của Người nhận thì Khách hàng có trách nhiệm tự giải quyết với Người nhận, đồng thời Khách hàng vẫn phải thanh toán Cước phí Dịch vụ đối với Đơn hàng trên dựa trên lộ trình đã thực hiện.\n- Bằng chi phí của mình, chịu trách nhiệm giải quyết các vấn đề liên quan đến (i) tranh chấp về quyền sở hữu Bưu gửi, nguồn gốc Bưu gửi với bên thứ ba bất kỳ; hoặc (ii) khiếu nại của Người nhận về việc hàng hóa bị lỗi, không đúng yêu cầu.\n- Tra cứu đơn hàng\n- Tra cứu bưu cục\n- Hotline\nĐăng ký / Đăng nhập"
+}

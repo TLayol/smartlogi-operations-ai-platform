@@ -1,0 +1,70 @@
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-logistics}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change_me_in_prod}
+      POSTGRES_DB: ${POSTGRES_DB:-logistics_db}
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-logistics} -d ${POSTGRES_DB:-logistics_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      APP_ENV: ${APP_ENV:-staging}
+      DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER:-logistics}:${POSTGRES_PASSWORD:-change_me_in_prod}@db:5432/${POSTGRES_DB:-logistics_db}
+      SECRET_PEPPER: ${SECRET_PEPPER:-replace-in-staging-env}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://localhost:5173}
+      SEED_UAT_DATA: ${SEED_UAT_DATA:-true}
+    volumes:
+      - upload_data:/app/data/uploads
+    ports:
+      - "8000:8000"
+
+  ai_service:
+    build:
+      context: .
+      dockerfile: ai_service/Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - backend
+    environment:
+      APP_ENV: ${APP_ENV:-staging}
+      WEB_API_BASE_URL: http://backend:8000
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://localhost:5173}
+      AI_DB_PATH: /app/ai_runtime/ai_ops.db
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_API_KEYS: ${GEMINI_API_KEYS:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash-lite}
+    volumes:
+      - ai_ops_data:/app/ai_runtime
+    ports:
+      - "8001:8001"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      - backend
+      - ai_service
+    ports:
+      - "8080:80"
+
+volumes:
+  pg_data:
+  upload_data:
+  ai_ops_data:

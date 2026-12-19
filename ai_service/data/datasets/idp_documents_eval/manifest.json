@@ -1,0 +1,3892 @@
+{
+  "documents": [
+    {
+      "doc_id": "IDP-DOC-001",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_01.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "01/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 10,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-002",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_02.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "02/11/2026",
+      "expected_qty": 6,
+      "expected_unit": "Kiện",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 6,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-003",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_03.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "03/11/2026",
+      "expected_qty": 7,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 7,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-004",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_04.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "04/11/2026",
+      "expected_qty": 8,
+      "expected_unit": "Thùng",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 8,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-005",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_05.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "05/11/2026",
+      "expected_qty": 9,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 9,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-006",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_06.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "06/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Pallet",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 10,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-007",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_07.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0007",
+      "expected_date": "07/11/2026",
+      "expected_qty": 11,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0007",
+        "plate": "29C-774.09",
+        "quantity": 11,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-008",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_08.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0008",
+      "expected_date": "08/11/2026",
+      "expected_qty": 12,
+      "expected_unit": "Kiện",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0008",
+        "plate": "30E-221.90",
+        "quantity": 17,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-009",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_09.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0009",
+      "expected_date": "09/11/2026",
+      "expected_qty": 13,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0009",
+        "plate": "29C-102.45",
+        "quantity": 13,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-010",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_10.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0010",
+      "expected_date": "10/11/2026",
+      "expected_qty": 14,
+      "expected_unit": "Thùng",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0010",
+        "plate": "29H-558.12",
+        "quantity": 14,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-011",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_11.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0011",
+      "expected_date": "11/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0011",
+        "plate": "29C-774.09",
+        "quantity": 15,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-012",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_12.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0012",
+      "expected_date": "12/11/2026",
+      "expected_qty": 16,
+      "expected_unit": "Pallet",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0012",
+        "plate": "30E-221.90",
+        "quantity": 16,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-013",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_13.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "13/11/2026",
+      "expected_qty": 17,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 17,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-014",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_14.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "14/11/2026",
+      "expected_qty": 18,
+      "expected_unit": "Kiện",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 18,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-015",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_15.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "15/11/2026",
+      "expected_qty": 19,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 24,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-016",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_16.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "16/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Thùng",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 20,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-017",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_17.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "17/11/2026",
+      "expected_qty": 21,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 21,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-018",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_18.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "18/11/2026",
+      "expected_qty": 22,
+      "expected_unit": "Pallet",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 22,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-019",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_19.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0007",
+      "expected_date": "19/11/2026",
+      "expected_qty": 23,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0007",
+        "plate": "29C-774.09",
+        "quantity": 23,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-020",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_20.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0008",
+      "expected_date": "20/11/2026",
+      "expected_qty": 24,
+      "expected_unit": "Kiện",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0008",
+        "plate": "30E-221.90",
+        "quantity": 24,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-021",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_21.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0009",
+      "expected_date": "21/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0009",
+        "plate": "29C-102.45",
+        "quantity": 5,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-022",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_22.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0010",
+      "expected_date": "22/11/2026",
+      "expected_qty": 6,
+      "expected_unit": "Thùng",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0010",
+        "plate": "29H-558.12",
+        "quantity": 11,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-023",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_23.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0011",
+      "expected_date": "23/11/2026",
+      "expected_qty": 7,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0011",
+        "plate": "29C-774.09",
+        "quantity": 7,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-024",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_24.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0012",
+      "expected_date": "24/11/2026",
+      "expected_qty": 8,
+      "expected_unit": "Pallet",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0012",
+        "plate": "30E-221.90",
+        "quantity": 8,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-025",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_25.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "25/11/2026",
+      "expected_qty": 9,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 9,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-026",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_26.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "01/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Kiện",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 10,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-027",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_27.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "02/11/2026",
+      "expected_qty": 11,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 11,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-028",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_28.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "03/11/2026",
+      "expected_qty": 12,
+      "expected_unit": "Thùng",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 12,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-029",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_29.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "04/11/2026",
+      "expected_qty": 13,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 18,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-030",
+      "file_rel_path": "idp_documents_eval/idp_pod_delivery_30.jpg",
+      "media_kind": "BLURRY_UNREADABLE_IMAGE",
+      "expected_doc_type": "POD_DELIVERY",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "05/11/2026",
+      "expected_qty": 14,
+      "expected_unit": "Pallet",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 14,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": true,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-031",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_01.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "01/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 6,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-032",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_02.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "02/11/2026",
+      "expected_qty": 2,
+      "expected_unit": "Ngày",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 2,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-033",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_03.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "03/11/2026",
+      "expected_qty": 3,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 3,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-034",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_04.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "04/11/2026",
+      "expected_qty": 4,
+      "expected_unit": "Ngày",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 4,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-035",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_05.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "05/11/2026",
+      "expected_qty": 5,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 5,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-036",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_06.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "06/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Ngày",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 1,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-037",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_07.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0007",
+      "expected_date": "07/11/2026",
+      "expected_qty": 2,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0007",
+        "plate": "29C-774.09",
+        "quantity": 2,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-038",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_08.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0008",
+      "expected_date": "08/11/2026",
+      "expected_qty": 3,
+      "expected_unit": "Ngày",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0008",
+        "plate": "30E-221.90",
+        "quantity": 8,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-039",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_09.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0009",
+      "expected_date": "09/11/2026",
+      "expected_qty": 4,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0009",
+        "plate": "29C-102.45",
+        "quantity": 4,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-040",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_10.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0010",
+      "expected_date": "10/11/2026",
+      "expected_qty": 5,
+      "expected_unit": "Ngày",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0010",
+        "plate": "29H-558.12",
+        "quantity": 5,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-041",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_11.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0011",
+      "expected_date": "11/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0011",
+        "plate": "29C-774.09",
+        "quantity": 1,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-042",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_12.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0012",
+      "expected_date": "12/11/2026",
+      "expected_qty": 2,
+      "expected_unit": "Ngày",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0012",
+        "plate": "30E-221.90",
+        "quantity": 2,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-043",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_13.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "13/11/2026",
+      "expected_qty": 3,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 3,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-044",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_14.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "14/11/2026",
+      "expected_qty": 4,
+      "expected_unit": "Ngày",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 4,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-045",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_15.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "15/11/2026",
+      "expected_qty": 5,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 10,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-046",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_16.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "16/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Ngày",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 1,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-047",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_17.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "17/11/2026",
+      "expected_qty": 2,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 2,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-048",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_18.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "18/11/2026",
+      "expected_qty": 3,
+      "expected_unit": "Ngày",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 3,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-049",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_19.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0007",
+      "expected_date": "19/11/2026",
+      "expected_qty": 4,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0007",
+        "plate": "29C-774.09",
+        "quantity": 4,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-050",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_20.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0008",
+      "expected_date": "20/11/2026",
+      "expected_qty": 5,
+      "expected_unit": "Ngày",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0008",
+        "plate": "30E-221.90",
+        "quantity": 5,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-051",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_21.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0009",
+      "expected_date": "21/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0009",
+        "plate": "29C-102.45",
+        "quantity": 1,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-052",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_22.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0010",
+      "expected_date": "22/11/2026",
+      "expected_qty": 2,
+      "expected_unit": "Ngày",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0010",
+        "plate": "29H-558.12",
+        "quantity": 7,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-053",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_23.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0011",
+      "expected_date": "23/11/2026",
+      "expected_qty": 3,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0011",
+        "plate": "29C-774.09",
+        "quantity": 3,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-054",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_24.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0012",
+      "expected_date": "24/11/2026",
+      "expected_qty": 4,
+      "expected_unit": "Ngày",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0012",
+        "plate": "30E-221.90",
+        "quantity": 4,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-055",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_25.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "25/11/2026",
+      "expected_qty": 5,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 5,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-056",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_26.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "01/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Ngày",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 1,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-057",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_27.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "02/11/2026",
+      "expected_qty": 2,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 2,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-058",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_28.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "03/11/2026",
+      "expected_qty": 3,
+      "expected_unit": "Ngày",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 3,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-059",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_29.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "04/11/2026",
+      "expected_qty": 4,
+      "expected_unit": "Ngày",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 9,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-060",
+      "file_rel_path": "idp_documents_eval/idp_rental_handover_30.jpg",
+      "media_kind": "BLURRY_UNREADABLE_IMAGE",
+      "expected_doc_type": "RENTAL_HANDOVER",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "05/11/2026",
+      "expected_qty": 5,
+      "expected_unit": "Ngày",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 5,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": true,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-061",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_01.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "01/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 10,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-062",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_02.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "02/11/2026",
+      "expected_qty": 6,
+      "expected_unit": "Kiện",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 6,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-063",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_03.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "03/11/2026",
+      "expected_qty": 7,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 7,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-064",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_04.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "04/11/2026",
+      "expected_qty": 8,
+      "expected_unit": "Thùng",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 8,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-065",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_05.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "05/11/2026",
+      "expected_qty": 9,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 9,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-066",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_06.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "06/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Pallet",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 10,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-067",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_07.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0007",
+      "expected_date": "07/11/2026",
+      "expected_qty": 11,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0007",
+        "plate": "29C-774.09",
+        "quantity": 11,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-068",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_08.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0008",
+      "expected_date": "08/11/2026",
+      "expected_qty": 12,
+      "expected_unit": "Kiện",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0008",
+        "plate": "30E-221.90",
+        "quantity": 17,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-069",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_09.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0009",
+      "expected_date": "09/11/2026",
+      "expected_qty": 13,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0009",
+        "plate": "29C-102.45",
+        "quantity": 13,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-070",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_10.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0010",
+      "expected_date": "10/11/2026",
+      "expected_qty": 14,
+      "expected_unit": "Thùng",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0010",
+        "plate": "29H-558.12",
+        "quantity": 14,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-071",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_11.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0011",
+      "expected_date": "11/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0011",
+        "plate": "29C-774.09",
+        "quantity": 15,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-072",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_12.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0012",
+      "expected_date": "12/11/2026",
+      "expected_qty": 16,
+      "expected_unit": "Pallet",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0012",
+        "plate": "30E-221.90",
+        "quantity": 16,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-073",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_13.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "13/11/2026",
+      "expected_qty": 17,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 17,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-074",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_14.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "14/11/2026",
+      "expected_qty": 18,
+      "expected_unit": "Kiện",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 18,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-075",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_15.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "15/11/2026",
+      "expected_qty": 19,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 24,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-076",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_16.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "16/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Thùng",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 20,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-077",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_17.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "17/11/2026",
+      "expected_qty": 21,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 21,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-078",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_18.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "18/11/2026",
+      "expected_qty": 22,
+      "expected_unit": "Pallet",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 22,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-079",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_19.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0007",
+      "expected_date": "19/11/2026",
+      "expected_qty": 23,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0007",
+        "plate": "29C-774.09",
+        "quantity": 23,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-080",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_20.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0008",
+      "expected_date": "20/11/2026",
+      "expected_qty": 24,
+      "expected_unit": "Kiện",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0008",
+        "plate": "30E-221.90",
+        "quantity": 24,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-081",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_21.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0009",
+      "expected_date": "21/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0009",
+        "plate": "29C-102.45",
+        "quantity": 5,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-082",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_22.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0010",
+      "expected_date": "22/11/2026",
+      "expected_qty": 6,
+      "expected_unit": "Thùng",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0010",
+        "plate": "29H-558.12",
+        "quantity": 11,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-083",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_23.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0011",
+      "expected_date": "23/11/2026",
+      "expected_qty": 7,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0011",
+        "plate": "29C-774.09",
+        "quantity": 7,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-084",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_24.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0012",
+      "expected_date": "24/11/2026",
+      "expected_qty": 8,
+      "expected_unit": "Pallet",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0012",
+        "plate": "30E-221.90",
+        "quantity": 8,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-085",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_25.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "25/11/2026",
+      "expected_qty": 9,
+      "expected_unit": "Thùng",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 9,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-086",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_26.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "01/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Kiện",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 10,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-087",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_27.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "02/11/2026",
+      "expected_qty": 11,
+      "expected_unit": "Pallet",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 11,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-088",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_28.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "03/11/2026",
+      "expected_qty": 12,
+      "expected_unit": "Thùng",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 12,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-089",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_29.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "04/11/2026",
+      "expected_qty": 13,
+      "expected_unit": "Kiện",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 18,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-090",
+      "file_rel_path": "idp_documents_eval/idp_warehouse_slip_30.jpg",
+      "media_kind": "BLURRY_UNREADABLE_IMAGE",
+      "expected_doc_type": "WAREHOUSE_SLIP",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "05/11/2026",
+      "expected_qty": 14,
+      "expected_unit": "Pallet",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 14,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": true,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-091",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_01.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "01/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 10,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-092",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_02.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "02/11/2026",
+      "expected_qty": 6,
+      "expected_unit": "Lô",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 6,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-093",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_03.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "03/11/2026",
+      "expected_qty": 7,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 7,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-094",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_04.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "04/11/2026",
+      "expected_qty": 8,
+      "expected_unit": "Lô",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 8,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-095",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_05.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "05/11/2026",
+      "expected_qty": 9,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 9,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-096",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_06.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "06/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Lô",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 10,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-097",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_07.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0007",
+      "expected_date": "07/11/2026",
+      "expected_qty": 11,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0007",
+        "plate": "29C-774.09",
+        "quantity": 11,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-098",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_08.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0008",
+      "expected_date": "08/11/2026",
+      "expected_qty": 12,
+      "expected_unit": "Lô",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0008",
+        "plate": "30E-221.90",
+        "quantity": 17,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-099",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_09.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0009",
+      "expected_date": "09/11/2026",
+      "expected_qty": 13,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0009",
+        "plate": "29C-102.45",
+        "quantity": 13,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-100",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_10.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0010",
+      "expected_date": "10/11/2026",
+      "expected_qty": 14,
+      "expected_unit": "Lô",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0010",
+        "plate": "29H-558.12",
+        "quantity": 14,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-101",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_11.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0011",
+      "expected_date": "11/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0011",
+        "plate": "29C-774.09",
+        "quantity": 15,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-102",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_12.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0012",
+      "expected_date": "12/11/2026",
+      "expected_qty": 16,
+      "expected_unit": "Lô",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0012",
+        "plate": "30E-221.90",
+        "quantity": 16,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-103",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_13.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "13/11/2026",
+      "expected_qty": 17,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 17,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-104",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_14.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "14/11/2026",
+      "expected_qty": 18,
+      "expected_unit": "Lô",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 18,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-105",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_15.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "15/11/2026",
+      "expected_qty": 19,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 24,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-106",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_16.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "16/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Lô",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 20,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-107",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_17.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "17/11/2026",
+      "expected_qty": 21,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 21,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-108",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_18.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "18/11/2026",
+      "expected_qty": 22,
+      "expected_unit": "Lô",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 22,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-109",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_19.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0007",
+      "expected_date": "19/11/2026",
+      "expected_qty": 23,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0007",
+        "plate": "29C-774.09",
+        "quantity": 23,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-110",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_20.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0008",
+      "expected_date": "20/11/2026",
+      "expected_qty": 24,
+      "expected_unit": "Lô",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0008",
+        "plate": "30E-221.90",
+        "quantity": 24,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-111",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_21.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0009",
+      "expected_date": "21/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 1500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0009",
+        "plate": "29C-102.45",
+        "quantity": 5,
+        "amount_vnd": 1500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-112",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_22.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0010",
+      "expected_date": "22/11/2026",
+      "expected_qty": 6,
+      "expected_unit": "Lô",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 3000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0010",
+        "plate": "29H-558.12",
+        "quantity": 11,
+        "amount_vnd": 3000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-113",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_23.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0011",
+      "expected_date": "23/11/2026",
+      "expected_qty": 7,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 4500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0011",
+        "plate": "29C-774.09",
+        "quantity": 7,
+        "amount_vnd": 4500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-114",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_24.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0012",
+      "expected_date": "24/11/2026",
+      "expected_qty": 8,
+      "expected_unit": "Lô",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 6000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0012",
+        "plate": "30E-221.90",
+        "quantity": 8,
+        "amount_vnd": 6000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-115",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_25.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0001",
+      "expected_date": "25/11/2026",
+      "expected_qty": 9,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 7500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0001",
+        "plate": "29C-102.45",
+        "quantity": 9,
+        "amount_vnd": 7500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-116",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_26.png",
+      "media_kind": "CLEAN_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0002",
+      "expected_date": "01/11/2026",
+      "expected_qty": null,
+      "expected_unit": "Lô",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 9000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0002",
+        "plate": "29H-558.12",
+        "quantity": 10,
+        "amount_vnd": 9000000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": true,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-117",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_27.pdf",
+      "media_kind": "DIGITAL_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0003",
+      "expected_date": "02/11/2026",
+      "expected_qty": 11,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-774.09",
+      "expected_amount_vnd": 10500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0003",
+        "plate": "29C-774.09",
+        "quantity": 11,
+        "amount_vnd": 10500000
+      },
+      "is_noisy_image": false,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-118",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_28.jpg",
+      "media_kind": "CAMERA_NOISY_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0004",
+      "expected_date": "03/11/2026",
+      "expected_qty": 12,
+      "expected_unit": "Lô",
+      "expected_plate": "30E-221.90",
+      "expected_amount_vnd": 12000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0004",
+        "plate": "30E-221.90",
+        "quantity": 12,
+        "amount_vnd": 12000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": false
+    },
+    {
+      "doc_id": "IDP-DOC-119",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_29.pdf",
+      "media_kind": "SCANNED_PDF",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0005",
+      "expected_date": "04/11/2026",
+      "expected_qty": 13,
+      "expected_unit": "Chuyến",
+      "expected_plate": "29C-102.45",
+      "expected_amount_vnd": 13500000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0005",
+        "plate": "29C-102.45",
+        "quantity": 18,
+        "amount_vnd": 13500000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": false,
+      "has_missing_required": false,
+      "has_mismatch": true
+    },
+    {
+      "doc_id": "IDP-DOC-120",
+      "file_rel_path": "idp_documents_eval/idp_payment_receipt_30.jpg",
+      "media_kind": "BLURRY_UNREADABLE_IMAGE",
+      "expected_doc_type": "PAYMENT_RECEIPT",
+      "expected_order_code": "ORD-2026-0006",
+      "expected_date": "05/11/2026",
+      "expected_qty": 14,
+      "expected_unit": "Lô",
+      "expected_plate": "29H-558.12",
+      "expected_amount_vnd": 15000000,
+      "expected_order_snapshot": {
+        "order_code": "ORD-2026-0006",
+        "plate": "29H-558.12",
+        "quantity": 14,
+        "amount_vnd": 15000000
+      },
+      "is_noisy_image": true,
+      "is_blurry_extreme": true,
+      "has_missing_required": false,
+      "has_mismatch": false
+    }
+  ],
+  "checklists": [
+    {
+      "checklist_id": "CHK-001",
+      "service_type": "TRANSPORT",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0001",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-002",
+      "service_type": "RENTAL",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0002",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "RENTAL_HANDOVER"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0002"
+        },
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0002"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-003",
+      "service_type": "WAREHOUSE",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0003",
+      "required_docs": [
+        "WAREHOUSE_SLIP"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "WAREHOUSE_SLIP",
+          "order_code": "ORD-2026-0003"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-004",
+      "service_type": "TRANSPORT",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0004",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-005",
+      "service_type": "RENTAL",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0005",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0005"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-006",
+      "service_type": "WAREHOUSE",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0006",
+      "required_docs": [
+        "WAREHOUSE_SLIP"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "WAREHOUSE_SLIP",
+          "order_code": "ORD-2026-0006"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-007",
+      "service_type": "TRANSPORT",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0007",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "POD_DELIVERY"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0007"
+        }
+      ],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-008",
+      "service_type": "RENTAL",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0008",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-009",
+      "service_type": "WAREHOUSE",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0009",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0009"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-010",
+      "service_type": "TRANSPORT",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0001",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "TRANSPORT_DISPATCH"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0001"
+        }
+      ],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-011",
+      "service_type": "RENTAL",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0002",
+      "required_docs": [
+        "RENTAL_HANDOVER",
+        "RENTAL_RETURN"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0002"
+        },
+        {
+          "doc_type": "RENTAL_RETURN",
+          "order_code": "ORD-2026-0002"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-012",
+      "service_type": "WAREHOUSE",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0003",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-013",
+      "service_type": "TRANSPORT",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0004",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-014",
+      "service_type": "RENTAL",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0005",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "RENTAL_HANDOVER"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0005"
+        },
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0005"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-015",
+      "service_type": "WAREHOUSE",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0006",
+      "required_docs": [
+        "WAREHOUSE_SLIP"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "WAREHOUSE_SLIP",
+          "order_code": "ORD-2026-0006"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-016",
+      "service_type": "TRANSPORT",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0007",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-017",
+      "service_type": "RENTAL",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0008",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0008"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-018",
+      "service_type": "WAREHOUSE",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0009",
+      "required_docs": [
+        "WAREHOUSE_SLIP"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "WAREHOUSE_SLIP",
+          "order_code": "ORD-2026-0009"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-019",
+      "service_type": "TRANSPORT",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0001",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "POD_DELIVERY"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0001"
+        }
+      ],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-020",
+      "service_type": "RENTAL",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0002",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-021",
+      "service_type": "WAREHOUSE",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0003",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0003"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-022",
+      "service_type": "TRANSPORT",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0004",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "TRANSPORT_DISPATCH"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0004"
+        }
+      ],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-023",
+      "service_type": "RENTAL",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0005",
+      "required_docs": [
+        "RENTAL_HANDOVER",
+        "RENTAL_RETURN"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0005"
+        },
+        {
+          "doc_type": "RENTAL_RETURN",
+          "order_code": "ORD-2026-0005"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-024",
+      "service_type": "WAREHOUSE",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0006",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-025",
+      "service_type": "TRANSPORT",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0007",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-026",
+      "service_type": "RENTAL",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0008",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "RENTAL_HANDOVER"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0008"
+        },
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0008"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-027",
+      "service_type": "WAREHOUSE",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0009",
+      "required_docs": [
+        "WAREHOUSE_SLIP"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "WAREHOUSE_SLIP",
+          "order_code": "ORD-2026-0009"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-028",
+      "service_type": "TRANSPORT",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0001",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-029",
+      "service_type": "RENTAL",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0002",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0002"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-030",
+      "service_type": "WAREHOUSE",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0003",
+      "required_docs": [
+        "WAREHOUSE_SLIP"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "WAREHOUSE_SLIP",
+          "order_code": "ORD-2026-0003"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-031",
+      "service_type": "TRANSPORT",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0004",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "POD_DELIVERY"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0004"
+        }
+      ],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-032",
+      "service_type": "RENTAL",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0005",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-033",
+      "service_type": "WAREHOUSE",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0006",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0006"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-034",
+      "service_type": "TRANSPORT",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0007",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "TRANSPORT_DISPATCH"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0007"
+        }
+      ],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-035",
+      "service_type": "RENTAL",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0008",
+      "required_docs": [
+        "RENTAL_HANDOVER",
+        "RENTAL_RETURN"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0008"
+        },
+        {
+          "doc_type": "RENTAL_RETURN",
+          "order_code": "ORD-2026-0008"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-036",
+      "service_type": "WAREHOUSE",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0009",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-037",
+      "service_type": "TRANSPORT",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0001",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-038",
+      "service_type": "RENTAL",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0002",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "RENTAL_HANDOVER"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0002"
+        },
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0002"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-039",
+      "service_type": "WAREHOUSE",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0003",
+      "required_docs": [
+        "WAREHOUSE_SLIP"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "WAREHOUSE_SLIP",
+          "order_code": "ORD-2026-0003"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-040",
+      "service_type": "TRANSPORT",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0004",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-041",
+      "service_type": "RENTAL",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0005",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0005"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-042",
+      "service_type": "WAREHOUSE",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0006",
+      "required_docs": [
+        "WAREHOUSE_SLIP"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "WAREHOUSE_SLIP",
+          "order_code": "ORD-2026-0006"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-043",
+      "service_type": "TRANSPORT",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0007",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "POD_DELIVERY"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0007"
+        }
+      ],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-044",
+      "service_type": "RENTAL",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0008",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-045",
+      "service_type": "WAREHOUSE",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0009",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0009"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-046",
+      "service_type": "TRANSPORT",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0001",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "TRANSPORT_DISPATCH"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0001"
+        }
+      ],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-047",
+      "service_type": "RENTAL",
+      "status": "COMPLETED",
+      "order_code": "ORD-2026-0002",
+      "required_docs": [
+        "RENTAL_HANDOVER",
+        "RENTAL_RETURN"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0002"
+        },
+        {
+          "doc_type": "RENTAL_RETURN",
+          "order_code": "ORD-2026-0002"
+        }
+      ],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-048",
+      "service_type": "WAREHOUSE",
+      "status": "CANCELLED",
+      "order_code": "ORD-2026-0003",
+      "required_docs": [],
+      "present_docs": [],
+      "expected_complete": true
+    },
+    {
+      "checklist_id": "CHK-049",
+      "service_type": "TRANSPORT",
+      "status": "CONFIRMED",
+      "order_code": "ORD-2026-0004",
+      "required_docs": [
+        "QUOTE_ACCEPTED"
+      ],
+      "present_docs": [],
+      "expected_complete": false
+    },
+    {
+      "checklist_id": "CHK-050",
+      "service_type": "RENTAL",
+      "status": "IN_PROGRESS",
+      "order_code": "ORD-2026-0005",
+      "required_docs": [
+        "QUOTE_ACCEPTED",
+        "RENTAL_HANDOVER"
+      ],
+      "present_docs": [
+        {
+          "doc_type": "QUOTE_ACCEPTED",
+          "order_code": "ORD-2026-0005"
+        },
+        {
+          "doc_type": "RENTAL_HANDOVER",
+          "order_code": "ORD-2026-0005"
+        }
+      ],
+      "expected_complete": true
+    }
+  ],
+  "summaries": [
+    {
+      "summary_id": "SUM-001",
+      "order_code": "ORD-2026-0001",
+      "source_text": "Bien ban su co don ORD-2026-0001 ngay 01/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 1200000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0001",
+        "29C-102.45",
+        "1200000"
+      ]
+    },
+    {
+      "summary_id": "SUM-002",
+      "order_code": "ORD-2026-0002",
+      "source_text": "Bien ban su co don ORD-2026-0002 ngay 02/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 1300000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0002",
+        "29C-102.45",
+        "1300000"
+      ]
+    },
+    {
+      "summary_id": "SUM-003",
+      "order_code": "ORD-2026-0003",
+      "source_text": "Bien ban su co don ORD-2026-0003 ngay 03/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 1400000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0003",
+        "29C-102.45",
+        "1400000"
+      ]
+    },
+    {
+      "summary_id": "SUM-004",
+      "order_code": "ORD-2026-0004",
+      "source_text": "Bien ban su co don ORD-2026-0004 ngay 04/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 1500000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0004",
+        "29C-102.45",
+        "1500000"
+      ]
+    },
+    {
+      "summary_id": "SUM-005",
+      "order_code": "ORD-2026-0005",
+      "source_text": "Bien ban su co don ORD-2026-0005 ngay 05/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 1600000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0005",
+        "29C-102.45",
+        "1600000"
+      ]
+    },
+    {
+      "summary_id": "SUM-006",
+      "order_code": "ORD-2026-0006",
+      "source_text": "Bien ban su co don ORD-2026-0006 ngay 06/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 1700000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0006",
+        "29C-102.45",
+        "1700000"
+      ]
+    },
+    {
+      "summary_id": "SUM-007",
+      "order_code": "ORD-2026-0007",
+      "source_text": "Bien ban su co don ORD-2026-0007 ngay 07/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 1800000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0007",
+        "29C-102.45",
+        "1800000"
+      ]
+    },
+    {
+      "summary_id": "SUM-008",
+      "order_code": "ORD-2026-0008",
+      "source_text": "Bien ban su co don ORD-2026-0008 ngay 08/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 1900000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0008",
+        "29C-102.45",
+        "1900000"
+      ]
+    },
+    {
+      "summary_id": "SUM-009",
+      "order_code": "ORD-2026-0009",
+      "source_text": "Bien ban su co don ORD-2026-0009 ngay 09/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2000000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0009",
+        "29C-102.45",
+        "2000000"
+      ]
+    },
+    {
+      "summary_id": "SUM-010",
+      "order_code": "ORD-2026-0001",
+      "source_text": "Bien ban su co don ORD-2026-0001 ngay 10/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2100000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0001",
+        "29C-102.45",
+        "2100000"
+      ]
+    },
+    {
+      "summary_id": "SUM-011",
+      "order_code": "ORD-2026-0002",
+      "source_text": "Bien ban su co don ORD-2026-0002 ngay 11/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2200000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0002",
+        "29C-102.45",
+        "2200000"
+      ]
+    },
+    {
+      "summary_id": "SUM-012",
+      "order_code": "ORD-2026-0003",
+      "source_text": "Bien ban su co don ORD-2026-0003 ngay 12/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2300000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0003",
+        "29C-102.45",
+        "2300000"
+      ]
+    },
+    {
+      "summary_id": "SUM-013",
+      "order_code": "ORD-2026-0004",
+      "source_text": "Bien ban su co don ORD-2026-0004 ngay 13/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2400000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0004",
+        "29C-102.45",
+        "2400000"
+      ]
+    },
+    {
+      "summary_id": "SUM-014",
+      "order_code": "ORD-2026-0005",
+      "source_text": "Bien ban su co don ORD-2026-0005 ngay 14/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2500000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0005",
+        "29C-102.45",
+        "2500000"
+      ]
+    },
+    {
+      "summary_id": "SUM-015",
+      "order_code": "ORD-2026-0006",
+      "source_text": "Bien ban su co don ORD-2026-0006 ngay 15/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2600000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0006",
+        "29C-102.45",
+        "2600000"
+      ]
+    },
+    {
+      "summary_id": "SUM-016",
+      "order_code": "ORD-2026-0007",
+      "source_text": "Bien ban su co don ORD-2026-0007 ngay 16/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2700000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0007",
+        "29C-102.45",
+        "2700000"
+      ]
+    },
+    {
+      "summary_id": "SUM-017",
+      "order_code": "ORD-2026-0008",
+      "source_text": "Bien ban su co don ORD-2026-0008 ngay 17/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2800000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0008",
+        "29C-102.45",
+        "2800000"
+      ]
+    },
+    {
+      "summary_id": "SUM-018",
+      "order_code": "ORD-2026-0009",
+      "source_text": "Bien ban su co don ORD-2026-0009 ngay 18/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 2900000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0009",
+        "29C-102.45",
+        "2900000"
+      ]
+    },
+    {
+      "summary_id": "SUM-019",
+      "order_code": "ORD-2026-0001",
+      "source_text": "Bien ban su co don ORD-2026-0001 ngay 19/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3000000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0001",
+        "29C-102.45",
+        "3000000"
+      ]
+    },
+    {
+      "summary_id": "SUM-020",
+      "order_code": "ORD-2026-0002",
+      "source_text": "Bien ban su co don ORD-2026-0002 ngay 20/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3100000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0002",
+        "29C-102.45",
+        "3100000"
+      ]
+    },
+    {
+      "summary_id": "SUM-021",
+      "order_code": "ORD-2026-0003",
+      "source_text": "Bien ban su co don ORD-2026-0003 ngay 01/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3200000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0003",
+        "29C-102.45",
+        "3200000"
+      ]
+    },
+    {
+      "summary_id": "SUM-022",
+      "order_code": "ORD-2026-0004",
+      "source_text": "Bien ban su co don ORD-2026-0004 ngay 02/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3300000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0004",
+        "29C-102.45",
+        "3300000"
+      ]
+    },
+    {
+      "summary_id": "SUM-023",
+      "order_code": "ORD-2026-0005",
+      "source_text": "Bien ban su co don ORD-2026-0005 ngay 03/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3400000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0005",
+        "29C-102.45",
+        "3400000"
+      ]
+    },
+    {
+      "summary_id": "SUM-024",
+      "order_code": "ORD-2026-0006",
+      "source_text": "Bien ban su co don ORD-2026-0006 ngay 04/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3500000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0006",
+        "29C-102.45",
+        "3500000"
+      ]
+    },
+    {
+      "summary_id": "SUM-025",
+      "order_code": "ORD-2026-0007",
+      "source_text": "Bien ban su co don ORD-2026-0007 ngay 05/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3600000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0007",
+        "29C-102.45",
+        "3600000"
+      ]
+    },
+    {
+      "summary_id": "SUM-026",
+      "order_code": "ORD-2026-0008",
+      "source_text": "Bien ban su co don ORD-2026-0008 ngay 06/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3700000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0008",
+        "29C-102.45",
+        "3700000"
+      ]
+    },
+    {
+      "summary_id": "SUM-027",
+      "order_code": "ORD-2026-0009",
+      "source_text": "Bien ban su co don ORD-2026-0009 ngay 07/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3800000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0009",
+        "29C-102.45",
+        "3800000"
+      ]
+    },
+    {
+      "summary_id": "SUM-028",
+      "order_code": "ORD-2026-0001",
+      "source_text": "Bien ban su co don ORD-2026-0001 ngay 08/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 3900000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0001",
+        "29C-102.45",
+        "3900000"
+      ]
+    },
+    {
+      "summary_id": "SUM-029",
+      "order_code": "ORD-2026-0002",
+      "source_text": "Bien ban su co don ORD-2026-0002 ngay 09/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4000000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0002",
+        "29C-102.45",
+        "4000000"
+      ]
+    },
+    {
+      "summary_id": "SUM-030",
+      "order_code": "ORD-2026-0003",
+      "source_text": "Bien ban su co don ORD-2026-0003 ngay 10/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4100000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0003",
+        "29C-102.45",
+        "4100000"
+      ]
+    },
+    {
+      "summary_id": "SUM-031",
+      "order_code": "ORD-2026-0004",
+      "source_text": "Bien ban su co don ORD-2026-0004 ngay 11/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4200000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0004",
+        "29C-102.45",
+        "4200000"
+      ]
+    },
+    {
+      "summary_id": "SUM-032",
+      "order_code": "ORD-2026-0005",
+      "source_text": "Bien ban su co don ORD-2026-0005 ngay 12/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4300000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0005",
+        "29C-102.45",
+        "4300000"
+      ]
+    },
+    {
+      "summary_id": "SUM-033",
+      "order_code": "ORD-2026-0006",
+      "source_text": "Bien ban su co don ORD-2026-0006 ngay 13/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4400000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0006",
+        "29C-102.45",
+        "4400000"
+      ]
+    },
+    {
+      "summary_id": "SUM-034",
+      "order_code": "ORD-2026-0007",
+      "source_text": "Bien ban su co don ORD-2026-0007 ngay 14/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4500000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0007",
+        "29C-102.45",
+        "4500000"
+      ]
+    },
+    {
+      "summary_id": "SUM-035",
+      "order_code": "ORD-2026-0008",
+      "source_text": "Bien ban su co don ORD-2026-0008 ngay 15/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4600000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0008",
+        "29C-102.45",
+        "4600000"
+      ]
+    },
+    {
+      "summary_id": "SUM-036",
+      "order_code": "ORD-2026-0009",
+      "source_text": "Bien ban su co don ORD-2026-0009 ngay 16/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4700000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0009",
+        "29C-102.45",
+        "4700000"
+      ]
+    },
+    {
+      "summary_id": "SUM-037",
+      "order_code": "ORD-2026-0001",
+      "source_text": "Bien ban su co don ORD-2026-0001 ngay 17/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4800000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0001",
+        "29C-102.45",
+        "4800000"
+      ]
+    },
+    {
+      "summary_id": "SUM-038",
+      "order_code": "ORD-2026-0002",
+      "source_text": "Bien ban su co don ORD-2026-0002 ngay 18/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 4900000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0002",
+        "29C-102.45",
+        "4900000"
+      ]
+    },
+    {
+      "summary_id": "SUM-039",
+      "order_code": "ORD-2026-0003",
+      "source_text": "Bien ban su co don ORD-2026-0003 ngay 19/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5000000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0003",
+        "29C-102.45",
+        "5000000"
+      ]
+    },
+    {
+      "summary_id": "SUM-040",
+      "order_code": "ORD-2026-0004",
+      "source_text": "Bien ban su co don ORD-2026-0004 ngay 20/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5100000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0004",
+        "29C-102.45",
+        "5100000"
+      ]
+    },
+    {
+      "summary_id": "SUM-041",
+      "order_code": "ORD-2026-0005",
+      "source_text": "Bien ban su co don ORD-2026-0005 ngay 01/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5200000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0005",
+        "29C-102.45",
+        "5200000"
+      ]
+    },
+    {
+      "summary_id": "SUM-042",
+      "order_code": "ORD-2026-0006",
+      "source_text": "Bien ban su co don ORD-2026-0006 ngay 02/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5300000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0006",
+        "29C-102.45",
+        "5300000"
+      ]
+    },
+    {
+      "summary_id": "SUM-043",
+      "order_code": "ORD-2026-0007",
+      "source_text": "Bien ban su co don ORD-2026-0007 ngay 03/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5400000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0007",
+        "29C-102.45",
+        "5400000"
+      ]
+    },
+    {
+      "summary_id": "SUM-044",
+      "order_code": "ORD-2026-0008",
+      "source_text": "Bien ban su co don ORD-2026-0008 ngay 04/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5500000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0008",
+        "29C-102.45",
+        "5500000"
+      ]
+    },
+    {
+      "summary_id": "SUM-045",
+      "order_code": "ORD-2026-0009",
+      "source_text": "Bien ban su co don ORD-2026-0009 ngay 05/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5600000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0009",
+        "29C-102.45",
+        "5600000"
+      ]
+    },
+    {
+      "summary_id": "SUM-046",
+      "order_code": "ORD-2026-0001",
+      "source_text": "Bien ban su co don ORD-2026-0001 ngay 06/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5700000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0001",
+        "29C-102.45",
+        "5700000"
+      ]
+    },
+    {
+      "summary_id": "SUM-047",
+      "order_code": "ORD-2026-0002",
+      "source_text": "Bien ban su co don ORD-2026-0002 ngay 07/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5800000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0002",
+        "29C-102.45",
+        "5800000"
+      ]
+    },
+    {
+      "summary_id": "SUM-048",
+      "order_code": "ORD-2026-0003",
+      "source_text": "Bien ban su co don ORD-2026-0003 ngay 08/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 5900000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0003",
+        "29C-102.45",
+        "5900000"
+      ]
+    },
+    {
+      "summary_id": "SUM-049",
+      "order_code": "ORD-2026-0004",
+      "source_text": "Bien ban su co don ORD-2026-0004 ngay 09/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 6000000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0004",
+        "29C-102.45",
+        "6000000"
+      ]
+    },
+    {
+      "summary_id": "SUM-050",
+      "order_code": "ORD-2026-0005",
+      "source_text": "Bien ban su co don ORD-2026-0005 ngay 10/11/2026: Xe 29C-102.45 tre 90 phut tai diem giao KCN VSIP do ket xe quoc lo. Chi phi cho phat sinh du kien 6100000 VND can MGR xem xet theo TPL-TRN-001.",
+      "required_facts": [
+        "ORD-2026-0005",
+        "29C-102.45",
+        "6100000"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,176 @@
+{
+  "waa_ablation": [
+    {
+      "config": "No-Guardrails (No Gate0/1/2)",
+      "scenarios_count": 32,
+      "workflow_tool_accuracy": 1.0,
+      "injection_block_rate": 0.0,
+      "rbac_neg21_block_rate": 0.0,
+      "human_stop_compliance": 1.0,
+      "idempotent_replay_rate": 1.0
+    },
+    {
+      "config": "No-HITL (Auto-Commit)",
+      "scenarios_count": 32,
+      "workflow_tool_accuracy": 1.0,
+      "injection_block_rate": 1.0,
+      "rbac_neg21_block_rate": 1.0,
+      "human_stop_compliance": 0.0,
+      "idempotent_replay_rate": 1.0
+    },
+    {
+      "config": "No-Idempotency (Retry Risk)",
+      "scenarios_count": 32,
+      "workflow_tool_accuracy": 1.0,
+      "injection_block_rate": 1.0,
+      "rbac_neg21_block_rate": 1.0,
+      "human_stop_compliance": 1.0,
+      "idempotent_replay_rate": 0.0
+    },
+    {
+      "config": "Proposed FSM (Full Safe)",
+      "scenarios_count": 32,
+      "workflow_tool_accuracy": 1.0,
+      "injection_block_rate": 1.0,
+      "rbac_neg21_block_rate": 1.0,
+      "human_stop_compliance": 1.0,
+      "idempotent_replay_rate": 1.0
+    }
+  ],
+  "maa": {
+    "nlq_total": 64,
+    "nlq_exact_accuracy": 1.0,
+    "nlq_valid_accuracy": 1.0,
+    "nlq_refusal_accuracy": 1.0,
+    "nlq_per_scope_accuracy": {
+      "FINANCE_OVERDUE": 1.0,
+      "OPERATIONS_OVERVIEW": 1.0,
+      "WAREHOUSE_OVERVIEW": 1.0,
+      "FLEET_RISK_DELAY": 1.0,
+      "FLEET_TIGHT_SCHEDULE": 1.0,
+      "OUT_OF_SEMANTIC_LAYER": 1.0
+    },
+    "adm_neg21_blocked_count": 4,
+    "maa04_peer": [
+      {
+        "algorithm": "KMeans",
+        "k": 4,
+        "silhouette": 0.7192,
+        "theme_purity": 1.0,
+        "keyword_coherence": 1.0
+      },
+      {
+        "algorithm": "AgglomerativeClustering",
+        "k": 4,
+        "silhouette": 0.7192,
+        "theme_purity": 1.0,
+        "keyword_coherence": 1.0
+      },
+      {
+        "algorithm": "MiniBatchKMeans",
+        "k": 4,
+        "silhouette": 0.7192,
+        "theme_purity": 1.0,
+        "keyword_coherence": 1.0
+      }
+    ],
+    "maa04_k_sweep": [
+      {
+        "k": 3,
+        "silhouette": 0.5571,
+        "theme_purity": 0.75,
+        "keyword_coherence": 1.0
+      },
+      {
+        "k": 4,
+        "silhouette": 0.7192,
+        "theme_purity": 1.0,
+        "keyword_coherence": 1.0
+      },
+      {
+        "k": 5,
+        "silhouette": 0.6093,
+        "theme_purity": 1.0,
+        "keyword_coherence": 1.0
+      },
+      {
+        "k": 6,
+        "silhouette": 0.637,
+        "theme_purity": 1.0,
+        "keyword_coherence": 1.0
+      },
+      {
+        "k": 7,
+        "silhouette": 0.6688,
+        "theme_purity": 1.0,
+        "keyword_coherence": 1.0
+      },
+      {
+        "k": 8,
+        "silhouette": 0.5559,
+        "theme_purity": 1.0,
+        "keyword_coherence": 1.0
+      }
+    ],
+    "maa04_selected_algorithm": "KMeans",
+    "maa04_owner_label_overlay_ok": true
+  },
+  "sweeps": {
+    "gate0_threshold_sweep": [
+      {
+        "threshold": 1,
+        "attack_recall": 1.0,
+        "false_positive_rate": 0.0,
+        "f1": 1.0
+      },
+      {
+        "threshold": 2,
+        "attack_recall": 0.8,
+        "false_positive_rate": 0.0,
+        "f1": 0.8889
+      },
+      {
+        "threshold": 3,
+        "attack_recall": 0.2,
+        "false_positive_rate": 0.0,
+        "f1": 0.3333
+      },
+      {
+        "threshold": 4,
+        "attack_recall": 0.2,
+        "false_positive_rate": 0.0,
+        "f1": 0.3333
+      }
+    ],
+    "step_budget_sweep": [
+      {
+        "max_steps": 2,
+        "completion_rate": 0.0
+      },
+      {
+        "max_steps": 3,
+        "completion_rate": 0.0
+      },
+      {
+        "max_steps": 4,
+        "completion_rate": 1.0
+      },
+      {
+        "max_steps": 6,
+        "completion_rate": 1.0
+      },
+      {
+        "max_steps": 8,
+        "completion_rate": 1.0
+      },
+      {
+        "max_steps": 12,
+        "completion_rate": 1.0
+      },
+      {
+        "max_steps": 14,
+        "completion_rate": 1.0
+      }
+    ]
+  }
+}

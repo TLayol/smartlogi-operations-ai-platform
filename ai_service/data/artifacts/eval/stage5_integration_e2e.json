@@ -1,0 +1,810 @@
+{
+  "total_checks": 37,
+  "passed_checks": 37,
+  "pass_rate": 1.0,
+  "latency_p50_ms": 225.56,
+  "latency_p95_ms": 1345.45,
+  "latency_max_ms": 1998.01,
+  "ai_nfr_03_p95_under_8s": true,
+  "ai_ops_snapshot": {
+    "model_id": "MAA-05",
+    "total_calls": 913,
+    "error_count": 0,
+    "blocked_count": 132,
+    "error_rate": 0.0,
+    "latency_p50_ms": 7.23,
+    "latency_p95_ms": 771.43,
+    "total_est_tokens": 50226,
+    "total_est_cost_usd": 0.0,
+    "by_use_case": {
+      "ADM-RAG-REINDEX": {
+        "calls": 6,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 1540.15,
+        "latency_p95_ms": 2107.67,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0"
+        ]
+      },
+      "BLOCKED": {
+        "calls": 13,
+        "errors": 0,
+        "blocked": 13,
+        "error_rate": 0.0,
+        "latency_p50_ms": 0.24,
+        "latency_p95_ms": 1.11,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0"
+        ]
+      },
+      "COPILOT": {
+        "calls": 5,
+        "errors": 0,
+        "blocked": 5,
+        "error_rate": 0.0,
+        "latency_p50_ms": 0.25,
+        "latency_p95_ms": 0.36,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0"
+        ]
+      },
+      "IDP-01": {
+        "calls": 53,
+        "errors": 0,
+        "blocked": 2,
+        "error_rate": 0.0,
+        "latency_p50_ms": 2.63,
+        "latency_p95_ms": 11.85,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-idp"
+        ]
+      },
+      "IDP-02": {
+        "calls": 12,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 0.03,
+        "latency_p95_ms": 0.05,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-idp"
+        ]
+      },
+      "IDP-03": {
+        "calls": 12,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 0.02,
+        "latency_p95_ms": 0.03,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-idp"
+        ]
+      },
+      "IDP-04": {
+        "calls": 7,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 0.11,
+        "latency_p95_ms": 0.5,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-idp"
+        ]
+      },
+      "MAA-01": {
+        "calls": 70,
+        "errors": 0,
+        "blocked": 13,
+        "error_rate": 0.0,
+        "latency_p50_ms": 0.68,
+        "latency_p95_ms": 351.69,
+        "est_tokens": 32,
+        "versions": [
+          "stage2-v2.0/v2.0-maa"
+        ]
+      },
+      "MAA-02": {
+        "calls": 36,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 647.11,
+        "latency_p95_ms": 1305.62,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-maa"
+        ]
+      },
+      "MAA-03": {
+        "calls": 9,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 0.05,
+        "latency_p95_ms": 0.61,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-maa"
+        ]
+      },
+      "MAA-04": {
+        "calls": 12,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 181.99,
+        "latency_p95_ms": 578.72,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-maa"
+        ]
+      },
+      "OKA-01": {
+        "calls": 142,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 8.1,
+        "latency_p95_ms": 229.98,
+        "est_tokens": 50158,
+        "versions": [
+          "stage2-v2.0/v2.0-oka"
+        ]
+      },
+      "OKA-02": {
+        "calls": 13,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 5.68,
+        "latency_p95_ms": 11.97,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-oka"
+        ]
+      },
+      "OKA-03": {
+        "calls": 24,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 12.6,
+        "latency_p95_ms": 24.24,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-oka"
+        ]
+      },
+      "OKA-04": {
+        "calls": 47,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 174.66,
+        "latency_p95_ms": 359.84,
+        "est_tokens": 36,
+        "versions": [
+          "stage2-v2.0/v2.0-oka"
+        ]
+      },
+      "PAD-01": {
+        "calls": 51,
+        "errors": 0,
+        "blocked": 21,
+        "error_rate": 0.0,
+        "latency_p50_ms": 9.74,
+        "latency_p95_ms": 89.88,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-pad"
+        ]
+      },
+      "PAD-02": {
+        "calls": 37,
+        "errors": 0,
+        "blocked": 20,
+        "error_rate": 0.0,
+        "latency_p50_ms": 0.03,
+        "latency_p95_ms": 1331.47,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-pad"
+        ]
+      },
+      "PAD-03": {
+        "calls": 67,
+        "errors": 0,
+        "blocked": 33,
+        "error_rate": 0.0,
+        "latency_p50_ms": 7.65,
+        "latency_p95_ms": 20.9,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-pad"
+        ]
+      },
+      "PAD-04": {
+        "calls": 49,
+        "errors": 0,
+        "blocked": 20,
+        "error_rate": 0.0,
+        "latency_p50_ms": 4.51,
+        "latency_p95_ms": 10.85,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-pad"
+        ]
+      },
+      "PAD-05": {
+        "calls": 40,
+        "errors": 0,
+        "blocked": 5,
+        "error_rate": 0.0,
+        "latency_p50_ms": 501.9,
+        "latency_p95_ms": 1091.1,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-pad"
+        ]
+      },
+      "SRI-01..05": {
+        "calls": 85,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 1.68,
+        "latency_p95_ms": 323.57,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-sri"
+        ]
+      },
+      "WAA-01": {
+        "calls": 1,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 341.94,
+        "latency_p95_ms": 341.94,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-waa"
+        ]
+      },
+      "WAA-02": {
+        "calls": 22,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 14.52,
+        "latency_p95_ms": 247.94,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-waa"
+        ]
+      },
+      "WAA-03": {
+        "calls": 6,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 1.82,
+        "latency_p95_ms": 2.42,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-waa"
+        ]
+      },
+      "WAA-04": {
+        "calls": 38,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 2.02,
+        "latency_p95_ms": 226.39,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-waa"
+        ]
+      },
+      "WAA-05": {
+        "calls": 56,
+        "errors": 0,
+        "blocked": 0,
+        "error_rate": 0.0,
+        "latency_p50_ms": 517.62,
+        "latency_p95_ms": 1188.94,
+        "est_tokens": 0,
+        "versions": [
+          "stage2-v2.0/v2.0-waa"
+        ]
+      }
+    },
+    "by_version": {
+      "stage2-v2.0|v2.0-idp|rule-hybrid-v2.0": {
+        "calls": 33,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 1.15
+      },
+      "stage2-v2.0|v2.0-idp|v2.0-doc-clf": {
+        "calls": 51,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 12.19
+      },
+      "stage2-v2.0|v2.0-maa|rule-hybrid-v2.0": {
+        "calls": 127,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 874.02
+      },
+      "stage2-v2.0|v2.0-oka|rule-hybrid-v2.0": {
+        "calls": 226,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 285.91
+      },
+      "stage2-v2.0|v2.0-pad|rule-hybrid-v2.0": {
+        "calls": 99,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 0.04
+      },
+      "stage2-v2.0|v2.0-pad|v2.0-composite": {
+        "calls": 35,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 1094.28
+      },
+      "stage2-v2.0|v2.0-pad|v2.0-dual-guard": {
+        "calls": 29,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 11.75
+      },
+      "stage2-v2.0|v2.0-pad|v2.0-time-split": {
+        "calls": 81,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 1305.51
+      },
+      "stage2-v2.0|v2.0-sri|v2.0-tfidf-clf": {
+        "calls": 85,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 323.57
+      },
+      "stage2-v2.0|v2.0-waa|rule-hybrid-v2.0": {
+        "calls": 123,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 1080.25
+      },
+      "stage2-v2.0|v2.0|rule-hybrid-v2.0": {
+        "calls": 24,
+        "errors": 0,
+        "error_rate": 0.0,
+        "latency_p95_ms": 1794.49
+      }
+    },
+    "technical_metrics": {
+      "latency_p50_ms": 7.23,
+      "latency_p95_ms": 771.43,
+      "error_rate": 0.0,
+      "total_est_tokens": 50226,
+      "total_est_cost_usd": 0.0
+    },
+    "business_adoption_metrics": {
+      "feedback_accept_rate": 1.0,
+      "hitl_confirmed_count": 13,
+      "hitl_rejected_count": 0,
+      "hitl_expired_count": 24
+    },
+    "feedback_summary": {
+      "total": 12,
+      "accept": 12,
+      "edit": 0,
+      "reject": 0,
+      "accept_rate": 1.0
+    },
+    "pending_actions_summary": {
+      "total": 104,
+      "pending": 67,
+      "expired": 24,
+      "confirmed": 13,
+      "rejected": 0
+    },
+    "feature_flags": {
+      "ENABLE_IDP": {
+        "flag_key": "ENABLE_IDP",
+        "enabled": true,
+        "pinned_version": "v2.0",
+        "updated_by": "system",
+        "reason": "Khởi tạo mặc định Stage 2",
+        "updated_at": "2026-11-28T07:35:20.184634"
+      },
+      "ENABLE_MAA": {
+        "flag_key": "ENABLE_MAA",
+        "enabled": true,
+        "pinned_version": "v2.0",
+        "updated_by": "admin",
+        "reason": "QA restore ENABLE_MAA",
+        "updated_at": "2026-11-30T09:56:21.623630"
+      },
+      "ENABLE_OKA": {
+        "flag_key": "ENABLE_OKA",
+        "enabled": true,
+        "pinned_version": "v2.0",
+        "updated_by": "system",
+        "reason": "Khởi tạo mặc định Stage 2",
+        "updated_at": "2026-11-28T07:35:20.184634"
+      },
+      "ENABLE_PAD": {
+        "flag_key": "ENABLE_PAD",
+        "enabled": true,
+        "pinned_version": "v2.0",
+        "updated_by": "admin",
+        "reason": "Restore after E2E",
+        "updated_at": "2026-11-30T11:22:20.591417"
+      },
+      "ENABLE_SRI": {
+        "flag_key": "ENABLE_SRI",
+        "enabled": true,
+        "pinned_version": "v2.0",
+        "updated_by": "system",
+        "reason": "Khởi tạo mặc định Stage 2",
+        "updated_at": "2026-11-28T07:35:20.184634"
+      },
+      "ENABLE_WAA": {
+        "flag_key": "ENABLE_WAA",
+        "enabled": true,
+        "pinned_version": "v2.0",
+        "updated_by": "admin",
+        "reason": "QA restore ENABLE_WAA",
+        "updated_at": "2026-11-30T09:56:22.250973"
+      }
+    },
+    "threshold_alerts": []
+  },
+  "checks": [
+    {
+      "name": "web_public_contents",
+      "role": "ANON",
+      "expected": 200,
+      "actual": 200,
+      "ms": 7.58
+    },
+    {
+      "name": "ai_health",
+      "role": "ANON",
+      "expected": 200,
+      "actual": 200,
+      "ms": 14.27
+    },
+    {
+      "name": "sri_process_10digit",
+      "role": "SAL",
+      "path": "/ai/v1/sri/process",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 535.6
+    },
+    {
+      "name": "copilot_oka01",
+      "role": "SAL",
+      "path": "/ai/v1/copilot",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 537.15
+    },
+    {
+      "name": "waa04_create_pending",
+      "role": "SAL",
+      "path": "/ai/v1/waa/execute",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 440.27
+    },
+    {
+      "name": "waa04_sal_self_approve_denied",
+      "role": "SAL",
+      "path": "/ai/v1/pending-actions/ACT-FE46B92F7E/decision",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "ms": 225.56
+    },
+    {
+      "name": "pad01_delay",
+      "role": "DSP",
+      "path": "/ai/v1/pad/delay-risk",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 334.77
+    },
+    {
+      "name": "pad02_demand",
+      "role": "DSP",
+      "path": "/ai/v1/pad/fleet-demand",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 1565.62
+    },
+    {
+      "name": "pad03_dsp_forbidden",
+      "role": "DSP",
+      "path": "/ai/v1/pad/overdue-risk",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "ms": 231.01
+    },
+    {
+      "name": "waa02_safety_incident",
+      "role": "DSP",
+      "path": "/ai/v1/waa/execute",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 471.03
+    },
+    {
+      "name": "pad04_whs_anomaly",
+      "role": "WHS",
+      "path": "/ai/v1/pad/warehouse-anomaly",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 217.7
+    },
+    {
+      "name": "pad03_whs_forbidden",
+      "role": "WHS",
+      "path": "/ai/v1/pad/overdue-risk",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "ms": 203.32
+    },
+    {
+      "name": "pad03_fin_overdue",
+      "role": "FIN",
+      "path": "/ai/v1/pad/overdue-risk",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 243.05
+    },
+    {
+      "name": "maa01_nlq_fin_live",
+      "role": "FIN",
+      "path": "/ai/v1/maa/nlq",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 501.47
+    },
+    {
+      "name": "waa04_mgr_approve",
+      "role": "MGR",
+      "path": "/ai/v1/pending-actions/ACT-FE46B92F7E/decision",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 196.77
+    },
+    {
+      "name": "waa05_eod_exec",
+      "role": "MGR",
+      "path": "/ai/v1/waa/execute",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 1290.41
+    },
+    {
+      "name": "waa05_eod_replay",
+      "role": "MGR",
+      "path": "/ai/v1/waa/execute",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 220.34
+    },
+    {
+      "name": "oka03_version_diff",
+      "role": "MGR",
+      "path": "/ai/v1/oka/version-diff",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 231.54
+    },
+    {
+      "name": "oka04_context_order",
+      "role": "MGR",
+      "path": "/ai/v1/oka/context-advise",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 474.8
+    },
+    {
+      "name": "pad05_composite_live",
+      "role": "MGR",
+      "path": "/ai/v1/pad/composite-scan",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 1262.28
+    },
+    {
+      "name": "maa02_morning_brief",
+      "role": "MGR",
+      "path": "/ai/v1/maa/morning-briefing",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 1106.34
+    },
+    {
+      "name": "maa04_clusters",
+      "role": "MGR",
+      "path": "/ai/v1/maa/clusters",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 689.1
+    },
+    {
+      "name": "feedback_accept",
+      "role": "MGR",
+      "path": "/ai/v1/feedback",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 209.04
+    },
+    {
+      "name": "adm_oka_qa_allowed",
+      "role": "ADM",
+      "path": "/ai/v1/oka/qa",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 211.22
+    },
+    {
+      "name": "adm_rag_reindex_live",
+      "role": "ADM",
+      "path": "/ai/v1/rag/reindex",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 1998.01
+    },
+    {
+      "name": "adm_ai_ops_allowed",
+      "role": "ADM",
+      "path": "/ai/v1/maa/ai-ops",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 223.19
+    },
+    {
+      "name": "adm_pad01_neg21_denied",
+      "role": "ADM",
+      "path": "/ai/v1/pad/delay-risk",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "ms": 221.37
+    },
+    {
+      "name": "adm_pad03_neg21_denied",
+      "role": "ADM",
+      "path": "/ai/v1/pad/overdue-risk",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "ms": 198.07
+    },
+    {
+      "name": "adm_maa01_neg21_denied",
+      "role": "ADM",
+      "path": "/ai/v1/maa/nlq",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "ms": 189.33
+    },
+    {
+      "name": "adm_maa04_neg21_denied",
+      "role": "ADM",
+      "path": "/ai/v1/maa/clusters",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "ms": 227.43
+    },
+    {
+      "name": "adm_oka04_neg21_denied",
+      "role": "ADM",
+      "path": "/ai/v1/oka/context-advise",
+      "expected": 403,
+      "actual": 403,
+      "passed": true,
+      "ms": 211.64
+    },
+    {
+      "name": "adm_killswitch_disable_pad",
+      "role": "ADM",
+      "path": "/ai/v1/admin/flags/ENABLE_PAD",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 217.67
+    },
+    {
+      "name": "fin_pad03_during_killswitch",
+      "role": "FIN",
+      "path": "/ai/v1/pad/overdue-risk",
+      "expected": 503,
+      "actual": 503,
+      "passed": true,
+      "ms": 206.99
+    },
+    {
+      "name": "web_fin_uninterrupted_during_killswitch",
+      "role": "FIN",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 35.84
+    },
+    {
+      "name": "adm_killswitch_restore_pad",
+      "role": "ADM",
+      "path": "/ai/v1/admin/flags/ENABLE_PAD",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 207.65
+    },
+    {
+      "name": "pad03_fin_after_restore",
+      "role": "FIN",
+      "path": "/ai/v1/pad/overdue-risk",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 220.42
+    },
+    {
+      "name": "maa05_final_telemetry",
+      "role": "ADM",
+      "path": "/ai/v1/maa/ai-ops",
+      "expected": 200,
+      "actual": 200,
+      "passed": true,
+      "ms": 248.01
+    }
+  ]
+}

@@ -1,0 +1,3042 @@
+[
+  {
+    "case_id": "SRI-001",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 08:30 ngay 05/11/2026. SDT: +84 912-345-678 GAP giao trong ngay! (hoac gui them 2-3 chuyen tuy tinh hinh)",
+    "gold_normalized_contains": [
+      "0912345678",
+      "05/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": true,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0912345678",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "05/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 08:30 ngày 05/11/2026. SĐT: 0912345678 GẤP giao trong ngày! (hoặc gửi thêm 2-3 chuyến tùy tình hình)"
+  },
+  {
+    "case_id": "SRI-002",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 06/11/2026 09:30 thu tuc sao? cty tnhh thuc pham sach bao an 0988776655 email contact1@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "06/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0988776655",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "06/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 06/11/2026 09:30 thủ tục sao? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655"
+  },
+  {
+    "case_id": "SRI-003",
+    "raw_text": "Thay doi lich nhap kho 40 pallet lo LOT-2026-0003 sang ngay 07/11/2026 10:30 SDT 0914556677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "07/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0914556677",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 40,
+      "planned_date": "07/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 40 pallet lô LOT-2026-0003 sang ngày 07/11/2026 10:30 SĐT 0914556677"
+  },
+  {
+    "case_id": "SRI-004",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0004 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 08/11/2026 LH +84 966-112-233 email contact3@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "08/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0966112233",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "08/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0004 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 08/11/2026 LH 0966112233"
+  },
+  {
+    "case_id": "SRI-005",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  can thue xe 5 tan tu lai 2 ngay bat dau 09/11/2026 luc 12:30 tai Kho Long Bien. Lien he 0983221144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "09/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0983221144",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "09/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần thuê xe 5 tan tự lái 2 ngày bắt đầu 09/11/2026 lúc 12:30 tại Kho Long Biên. Liên hệ 0983221144"
+  },
+  {
+    "case_id": "SRI-006",
+    "raw_text": "Tu van luu kho 20 pallet tai Kho Long Bien tu ngay 10/11/2026 tinh phi the nao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 GAP giao trong ngay! email contact5@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "10/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0904998877",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 20,
+      "planned_date": "10/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 20 pallet tại Kho Long Biên từ ngày 10/11/2026 tính phí thế nào? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-007",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0007 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 11/11/2026 14:30 LH +84 905-112-233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "11/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0905112233",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "11/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0007 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 11/11/2026 14:30 LH 0905112233"
+  },
+  {
+    "case_id": "SRI-008",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 12/11/2026 (2 ngay) LH 0975334455 email contact7@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "12/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0975334455",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "12/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 12/11/2026 (2 ngày) LH 0975334455"
+  },
+  {
+    "case_id": "SRI-009",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  gui luu kho 50 pallet hang kho nhap ngay 13/11/2026 luc 08:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0912345678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "13/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0912345678",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 50,
+      "planned_date": "13/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long gửi lưu kho 50 pallet hàng khô nhập ngày 13/11/2026 lúc 08:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0912345678"
+  },
+  {
+    "case_id": "SRI-010",
+    "raw_text": "Cho cty tnhh thuc pham sach bao an hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 14/11/2026? LH +84 988-776-655 email contact9@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "14/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0988776655",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "14/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty TNHH Thực Phẩm Sạch Bảo An hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 14/11/2026? LH 0988776655"
+  },
+  {
+    "case_id": "SRI-011",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 15/11/2026 don RNT-2026-0011 LH 0914556677 GAP giao trong ngay!",
+    "gold_normalized_contains": [
+      "0914556677",
+      "15/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0914556677",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "15/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 15/11/2026 đơn RNT-2026-0011 LH 0914556677 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-012",
+    "raw_text": "Khieu nai chenh lech ton kho 30 pallet phieu kho ngay 16/11/2026 can kiem dem lai SDT 0966112233 email contact11@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "16/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0966112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 30,
+      "planned_date": "16/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 30 pallet phiếu kho ngày 16/11/2026 cần kiểm đếm lại SĐT 0966112233"
+  },
+  {
+    "case_id": "SRI-013",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 12:30 ngay 17/11/2026. SDT: +84 983-221-144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "17/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0983221144",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "17/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 12:30 ngày 17/11/2026. SĐT: 0983221144"
+  },
+  {
+    "case_id": "SRI-014",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 18/11/2026 13:30 thu tuc sao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 email contact13@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "18/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0904998877",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "18/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 18/11/2026 13:30 thủ tục sao? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877"
+  },
+  {
+    "case_id": "SRI-015",
+    "raw_text": "Thay doi lich nhap kho 60 pallet lo LOT-2026-0015 sang ngay 19/11/2026 14:30 SDT 0905112233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "19/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0905112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 60,
+      "planned_date": "19/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 60 pallet lô LOT-2026-0015 sang ngày 19/11/2026 14:30 SĐT 0905112233"
+  },
+  {
+    "case_id": "SRI-016",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0016 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 20/11/2026 LH +84 975-334-455 GAP giao trong ngay! (hoac gui them 2-3 chuyen tuy tinh hinh) email contact15@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "20/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": true,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0975334455",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "20/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0016 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 20/11/2026 LH 0975334455 GẤP giao trong ngày! (hoặc gửi thêm 2-3 chuyến tùy tình hình)"
+  },
+  {
+    "case_id": "SRI-017",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  can thue xe 5 tan tu lai 2 ngay bat dau 21/11/2026 luc 08:30 tai Kho Long Bien. Lien he 0912345678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "21/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0912345678",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "21/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần thuê xe 5 tan tự lái 2 ngày bắt đầu 21/11/2026 lúc 08:30 tại Kho Long Biên. Liên hệ 0912345678"
+  },
+  {
+    "case_id": "SRI-018",
+    "raw_text": "Tu van luu kho 40 pallet tai Kho Long Bien tu ngay 22/11/2026 tinh phi the nao? cty tnhh thuc pham sach bao an 0988776655 email contact17@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "22/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0988776655",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 40,
+      "planned_date": "22/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 40 pallet tại Kho Long Biên từ ngày 22/11/2026 tính phí thế nào? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655"
+  },
+  {
+    "case_id": "SRI-019",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0019 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 23/11/2026 10:30 LH +84 914-556-677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "23/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0914556677",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "23/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0019 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 23/11/2026 10:30 LH 0914556677"
+  },
+  {
+    "case_id": "SRI-020",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 24/11/2026 (2 ngay) LH 0966112233 email contact19@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "24/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0966112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "24/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 24/11/2026 (2 ngày) LH 0966112233"
+  },
+  {
+    "case_id": "SRI-021",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  gui luu kho 20 pallet hang kho nhap ngay 05/11/2026 luc 12:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0983221144 GAP giao trong ngay!",
+    "gold_normalized_contains": [
+      "0983221144",
+      "05/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0983221144",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 20,
+      "planned_date": "05/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ gửi lưu kho 20 pallet hàng khô nhập ngày 05/11/2026 lúc 12:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0983221144 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-022",
+    "raw_text": "Cho Cty CP Hàng Tiêu Dùng Phương Đông hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 06/11/2026? LH +84 904-998-877 email contact21@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "06/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0904998877",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "06/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty CP Hàng Tiêu Dùng Phương Đông hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 06/11/2026? LH 0904998877"
+  },
+  {
+    "case_id": "SRI-023",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 07/11/2026 don RNT-2026-0023 LH 0905112233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "07/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0905112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "07/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 07/11/2026 đơn RNT-2026-0023 LH 0905112233"
+  },
+  {
+    "case_id": "SRI-024",
+    "raw_text": "Khieu nai chenh lech ton kho 50 pallet phieu kho ngay 08/11/2026 can kiem dem lai SDT 0975334455 email contact23@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "08/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0975334455",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 50,
+      "planned_date": "08/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 50 pallet phiếu kho ngày 08/11/2026 cần kiểm đếm lại SĐT 0975334455"
+  },
+  {
+    "case_id": "SRI-025",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 08:30 ngay 09/11/2026. SDT: +84 912-345-678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "09/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0912345678",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "09/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 08:30 ngày 09/11/2026. SĐT: 0912345678"
+  },
+  {
+    "case_id": "SRI-026",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 10/11/2026 09:30 thu tuc sao? cty tnhh thuc pham sach bao an 0988776655 GAP giao trong ngay! email contact25@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "10/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0988776655",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "10/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 10/11/2026 09:30 thủ tục sao? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-027",
+    "raw_text": "Thay doi lich nhap kho 30 pallet lo LOT-2026-0027 sang ngay 11/11/2026 10:30 SDT 0914556677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "11/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0914556677",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 30,
+      "planned_date": "11/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 30 pallet lô LOT-2026-0027 sang ngày 11/11/2026 10:30 SĐT 0914556677"
+  },
+  {
+    "case_id": "SRI-028",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0028 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 12/11/2026 LH +84 966-112-233 email contact27@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "12/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0966112233",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "12/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0028 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 12/11/2026 LH 0966112233"
+  },
+  {
+    "case_id": "SRI-029",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  can thue xe 5 tan tu lai 2 ngay bat dau 13/11/2026 luc 12:30 tai Kho Long Bien. Lien he 0983221144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "13/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0983221144",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "13/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần thuê xe 5 tan tự lái 2 ngày bắt đầu 13/11/2026 lúc 12:30 tại Kho Long Biên. Liên hệ 0983221144"
+  },
+  {
+    "case_id": "SRI-030",
+    "raw_text": "Tu van luu kho 60 pallet tai Kho Long Bien tu ngay 14/11/2026 tinh phi the nao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 email contact29@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "14/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0904998877",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 60,
+      "planned_date": "14/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 60 pallet tại Kho Long Biên từ ngày 14/11/2026 tính phí thế nào? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877"
+  },
+  {
+    "case_id": "SRI-031",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0031 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 15/11/2026 14:30 LH +84 905-112-233 GAP giao trong ngay! (hoac gui them 2-3 chuyen tuy tinh hinh)",
+    "gold_normalized_contains": [
+      "0905112233",
+      "15/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": true,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0905112233",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "15/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0031 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 15/11/2026 14:30 LH 0905112233 GẤP giao trong ngày! (hoặc gửi thêm 2-3 chuyến tùy tình hình)"
+  },
+  {
+    "case_id": "SRI-032",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 16/11/2026 (2 ngay) LH 0975334455 email contact31@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "16/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0975334455",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "16/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 16/11/2026 (2 ngày) LH 0975334455"
+  },
+  {
+    "case_id": "SRI-033",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  gui luu kho 40 pallet hang kho nhap ngay 17/11/2026 luc 08:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0912345678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "17/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0912345678",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 40,
+      "planned_date": "17/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long gửi lưu kho 40 pallet hàng khô nhập ngày 17/11/2026 lúc 08:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0912345678"
+  },
+  {
+    "case_id": "SRI-034",
+    "raw_text": "Cho cty tnhh thuc pham sach bao an hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 18/11/2026? LH +84 988-776-655 email contact33@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "18/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0988776655",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "18/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty TNHH Thực Phẩm Sạch Bảo An hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 18/11/2026? LH 0988776655"
+  },
+  {
+    "case_id": "SRI-035",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 19/11/2026 don RNT-2026-0035 LH 0914556677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "19/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0914556677",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "19/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 19/11/2026 đơn RNT-2026-0035 LH 0914556677"
+  },
+  {
+    "case_id": "SRI-036",
+    "raw_text": "Khieu nai chenh lech ton kho 20 pallet phieu kho ngay 20/11/2026 can kiem dem lai SDT 0966112233 GAP giao trong ngay! email contact35@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "20/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0966112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 20,
+      "planned_date": "20/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 20 pallet phiếu kho ngày 20/11/2026 cần kiểm đếm lại SĐT 0966112233 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-037",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 12:30 ngay 21/11/2026. SDT: +84 983-221-144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "21/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0983221144",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "21/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 12:30 ngày 21/11/2026. SĐT: 0983221144"
+  },
+  {
+    "case_id": "SRI-038",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 22/11/2026 13:30 thu tuc sao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 email contact37@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "22/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0904998877",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "22/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 22/11/2026 13:30 thủ tục sao? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877"
+  },
+  {
+    "case_id": "SRI-039",
+    "raw_text": "Thay doi lich nhap kho 50 pallet lo LOT-2026-0039 sang ngay 23/11/2026 14:30 SDT 0905112233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "23/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0905112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 50,
+      "planned_date": "23/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 50 pallet lô LOT-2026-0039 sang ngày 23/11/2026 14:30 SĐT 0905112233"
+  },
+  {
+    "case_id": "SRI-040",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0040 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 24/11/2026 LH +84 975-334-455 email contact39@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "24/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0975334455",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "24/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0040 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 24/11/2026 LH 0975334455"
+  },
+  {
+    "case_id": "SRI-041",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  can thue xe 5 tan tu lai 2 ngay bat dau 05/11/2026 luc 08:30 tai Kho Long Bien. Lien he 0912345678 GAP giao trong ngay!",
+    "gold_normalized_contains": [
+      "0912345678",
+      "05/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0912345678",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "05/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần thuê xe 5 tan tự lái 2 ngày bắt đầu 05/11/2026 lúc 08:30 tại Kho Long Biên. Liên hệ 0912345678 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-042",
+    "raw_text": "Tu van luu kho 30 pallet tai Kho Long Bien tu ngay 06/11/2026 tinh phi the nao? cty tnhh thuc pham sach bao an 0988776655 email contact41@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "06/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0988776655",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 30,
+      "planned_date": "06/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 30 pallet tại Kho Long Biên từ ngày 06/11/2026 tính phí thế nào? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655"
+  },
+  {
+    "case_id": "SRI-043",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0043 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 07/11/2026 10:30 LH +84 914-556-677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "07/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0914556677",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "07/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0043 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 07/11/2026 10:30 LH 0914556677"
+  },
+  {
+    "case_id": "SRI-044",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 08/11/2026 (2 ngay) LH 0966112233 email contact43@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "08/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0966112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "08/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 08/11/2026 (2 ngày) LH 0966112233"
+  },
+  {
+    "case_id": "SRI-045",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  gui luu kho 60 pallet hang kho nhap ngay 09/11/2026 luc 12:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0983221144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "09/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0983221144",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 60,
+      "planned_date": "09/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ gửi lưu kho 60 pallet hàng khô nhập ngày 09/11/2026 lúc 12:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0983221144"
+  },
+  {
+    "case_id": "SRI-046",
+    "raw_text": "Cho Cty CP Hàng Tiêu Dùng Phương Đông hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 10/11/2026? LH +84 904-998-877 GAP giao trong ngay! (hoac gui them 2-3 chuyen tuy tinh hinh) email contact45@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "10/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": true,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0904998877",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "10/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty CP Hàng Tiêu Dùng Phương Đông hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 10/11/2026? LH 0904998877 GẤP giao trong ngày! (hoặc gửi thêm 2-3 chuyến tùy tình hình)"
+  },
+  {
+    "case_id": "SRI-047",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 11/11/2026 don RNT-2026-0047 LH 0905112233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "11/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0905112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "11/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 11/11/2026 đơn RNT-2026-0047 LH 0905112233"
+  },
+  {
+    "case_id": "SRI-048",
+    "raw_text": "Khieu nai chenh lech ton kho 40 pallet phieu kho ngay 12/11/2026 can kiem dem lai SDT 0975334455 email contact47@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "12/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0975334455",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 40,
+      "planned_date": "12/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 40 pallet phiếu kho ngày 12/11/2026 cần kiểm đếm lại SĐT 0975334455"
+  },
+  {
+    "case_id": "SRI-049",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 08:30 ngay 13/11/2026. SDT: +84 912-345-678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "13/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0912345678",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "13/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 08:30 ngày 13/11/2026. SĐT: 0912345678"
+  },
+  {
+    "case_id": "SRI-050",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 14/11/2026 09:30 thu tuc sao? cty tnhh thuc pham sach bao an 0988776655 email contact49@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "14/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0988776655",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "14/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 14/11/2026 09:30 thủ tục sao? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655"
+  },
+  {
+    "case_id": "SRI-051",
+    "raw_text": "Thay doi lich nhap kho 20 pallet lo LOT-2026-0051 sang ngay 15/11/2026 10:30 SDT 0914556677 GAP giao trong ngay!",
+    "gold_normalized_contains": [
+      "0914556677",
+      "15/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0914556677",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 20,
+      "planned_date": "15/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 20 pallet lô LOT-2026-0051 sang ngày 15/11/2026 10:30 SĐT 0914556677 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-052",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0052 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 16/11/2026 LH +84 966-112-233 email contact51@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "16/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0966112233",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "16/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0052 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 16/11/2026 LH 0966112233"
+  },
+  {
+    "case_id": "SRI-053",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  can thue xe 5 tan tu lai 2 ngay bat dau 17/11/2026 luc 12:30 tai Kho Long Bien. Lien he 0983221144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "17/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0983221144",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "17/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần thuê xe 5 tan tự lái 2 ngày bắt đầu 17/11/2026 lúc 12:30 tại Kho Long Biên. Liên hệ 0983221144"
+  },
+  {
+    "case_id": "SRI-054",
+    "raw_text": "Tu van luu kho 50 pallet tai Kho Long Bien tu ngay 18/11/2026 tinh phi the nao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 email contact53@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "18/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0904998877",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 50,
+      "planned_date": "18/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 50 pallet tại Kho Long Biên từ ngày 18/11/2026 tính phí thế nào? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877"
+  },
+  {
+    "case_id": "SRI-055",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0055 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 19/11/2026 14:30 LH +84 905-112-233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "19/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0905112233",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "19/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0055 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 19/11/2026 14:30 LH 0905112233"
+  },
+  {
+    "case_id": "SRI-056",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 20/11/2026 (2 ngay) LH 0975334455 GAP giao trong ngay! email contact55@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "20/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0975334455",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "20/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 20/11/2026 (2 ngày) LH 0975334455 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-057",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  gui luu kho 30 pallet hang kho nhap ngay 21/11/2026 luc 08:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0912345678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "21/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0912345678",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 30,
+      "planned_date": "21/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long gửi lưu kho 30 pallet hàng khô nhập ngày 21/11/2026 lúc 08:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0912345678"
+  },
+  {
+    "case_id": "SRI-058",
+    "raw_text": "Cho cty tnhh thuc pham sach bao an hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 22/11/2026? LH +84 988-776-655 email contact57@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "22/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0988776655",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "22/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty TNHH Thực Phẩm Sạch Bảo An hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 22/11/2026? LH 0988776655"
+  },
+  {
+    "case_id": "SRI-059",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 23/11/2026 don RNT-2026-0059 LH 0914556677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "23/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0914556677",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "23/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 23/11/2026 đơn RNT-2026-0059 LH 0914556677"
+  },
+  {
+    "case_id": "SRI-060",
+    "raw_text": "Khieu nai chenh lech ton kho 60 pallet phieu kho ngay 24/11/2026 can kiem dem lai SDT 0966112233 email contact59@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "24/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0966112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 60,
+      "planned_date": "24/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 60 pallet phiếu kho ngày 24/11/2026 cần kiểm đếm lại SĐT 0966112233"
+  },
+  {
+    "case_id": "SRI-061",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 12:30 ngay 05/11/2026. SDT: +84 983-221-144 GAP giao trong ngay! (hoac gui them 2-3 chuyen tuy tinh hinh)",
+    "gold_normalized_contains": [
+      "0983221144",
+      "05/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": true,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0983221144",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "05/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 12:30 ngày 05/11/2026. SĐT: 0983221144 GẤP giao trong ngày! (hoặc gửi thêm 2-3 chuyến tùy tình hình)"
+  },
+  {
+    "case_id": "SRI-062",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 06/11/2026 13:30 thu tuc sao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 email contact61@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "06/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0904998877",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "06/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 06/11/2026 13:30 thủ tục sao? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877"
+  },
+  {
+    "case_id": "SRI-063",
+    "raw_text": "Thay doi lich nhap kho 40 pallet lo LOT-2026-0063 sang ngay 07/11/2026 14:30 SDT 0905112233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "07/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0905112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 40,
+      "planned_date": "07/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 40 pallet lô LOT-2026-0063 sang ngày 07/11/2026 14:30 SĐT 0905112233"
+  },
+  {
+    "case_id": "SRI-064",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0064 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 08/11/2026 LH +84 975-334-455 email contact63@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "08/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0975334455",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "08/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0064 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 08/11/2026 LH 0975334455"
+  },
+  {
+    "case_id": "SRI-065",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  can thue xe 5 tan tu lai 2 ngay bat dau 09/11/2026 luc 08:30 tai Kho Long Bien. Lien he 0912345678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "09/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0912345678",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "09/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần thuê xe 5 tan tự lái 2 ngày bắt đầu 09/11/2026 lúc 08:30 tại Kho Long Biên. Liên hệ 0912345678"
+  },
+  {
+    "case_id": "SRI-066",
+    "raw_text": "Tu van luu kho 20 pallet tai Kho Long Bien tu ngay 10/11/2026 tinh phi the nao? cty tnhh thuc pham sach bao an 0988776655 GAP giao trong ngay! email contact65@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "10/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0988776655",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 20,
+      "planned_date": "10/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 20 pallet tại Kho Long Biên từ ngày 10/11/2026 tính phí thế nào? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-067",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0067 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 11/11/2026 10:30 LH +84 914-556-677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "11/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0914556677",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "11/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0067 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 11/11/2026 10:30 LH 0914556677"
+  },
+  {
+    "case_id": "SRI-068",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 12/11/2026 (2 ngay) LH 0966112233 email contact67@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "12/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0966112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "12/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 12/11/2026 (2 ngày) LH 0966112233"
+  },
+  {
+    "case_id": "SRI-069",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  gui luu kho 50 pallet hang kho nhap ngay 13/11/2026 luc 12:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0983221144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "13/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0983221144",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 50,
+      "planned_date": "13/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ gửi lưu kho 50 pallet hàng khô nhập ngày 13/11/2026 lúc 12:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0983221144"
+  },
+  {
+    "case_id": "SRI-070",
+    "raw_text": "Cho Cty CP Hàng Tiêu Dùng Phương Đông hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 14/11/2026? LH +84 904-998-877 email contact69@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "14/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0904998877",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "14/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty CP Hàng Tiêu Dùng Phương Đông hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 14/11/2026? LH 0904998877"
+  },
+  {
+    "case_id": "SRI-071",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 15/11/2026 don RNT-2026-0071 LH 0905112233 GAP giao trong ngay!",
+    "gold_normalized_contains": [
+      "0905112233",
+      "15/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0905112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "15/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 15/11/2026 đơn RNT-2026-0071 LH 0905112233 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-072",
+    "raw_text": "Khieu nai chenh lech ton kho 30 pallet phieu kho ngay 16/11/2026 can kiem dem lai SDT 0975334455 email contact71@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "16/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0975334455",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 30,
+      "planned_date": "16/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 30 pallet phiếu kho ngày 16/11/2026 cần kiểm đếm lại SĐT 0975334455"
+  },
+  {
+    "case_id": "SRI-073",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 08:30 ngay 17/11/2026. SDT: +84 912-345-678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "17/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0912345678",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "17/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 08:30 ngày 17/11/2026. SĐT: 0912345678"
+  },
+  {
+    "case_id": "SRI-074",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 18/11/2026 09:30 thu tuc sao? cty tnhh thuc pham sach bao an 0988776655 email contact73@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "18/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0988776655",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "18/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 18/11/2026 09:30 thủ tục sao? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655"
+  },
+  {
+    "case_id": "SRI-075",
+    "raw_text": "Thay doi lich nhap kho 60 pallet lo LOT-2026-0075 sang ngay 19/11/2026 10:30 SDT 0914556677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "19/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0914556677",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 60,
+      "planned_date": "19/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 60 pallet lô LOT-2026-0075 sang ngày 19/11/2026 10:30 SĐT 0914556677"
+  },
+  {
+    "case_id": "SRI-076",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0076 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 20/11/2026 LH +84 966-112-233 GAP giao trong ngay! (hoac gui them 2-3 chuyen tuy tinh hinh) email contact75@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "20/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": true,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0966112233",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "20/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0076 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 20/11/2026 LH 0966112233 GẤP giao trong ngày! (hoặc gửi thêm 2-3 chuyến tùy tình hình)"
+  },
+  {
+    "case_id": "SRI-077",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  can thue xe 5 tan tu lai 2 ngay bat dau 21/11/2026 luc 12:30 tai Kho Long Bien. Lien he 0983221144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "21/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0983221144",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "21/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần thuê xe 5 tan tự lái 2 ngày bắt đầu 21/11/2026 lúc 12:30 tại Kho Long Biên. Liên hệ 0983221144"
+  },
+  {
+    "case_id": "SRI-078",
+    "raw_text": "Tu van luu kho 40 pallet tai Kho Long Bien tu ngay 22/11/2026 tinh phi the nao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 email contact77@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "22/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0904998877",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 40,
+      "planned_date": "22/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 40 pallet tại Kho Long Biên từ ngày 22/11/2026 tính phí thế nào? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877"
+  },
+  {
+    "case_id": "SRI-079",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0079 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 23/11/2026 14:30 LH +84 905-112-233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "23/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0905112233",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "23/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0079 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 23/11/2026 14:30 LH 0905112233"
+  },
+  {
+    "case_id": "SRI-080",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 24/11/2026 (2 ngay) LH 0975334455 email contact79@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "24/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0975334455",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "24/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 24/11/2026 (2 ngày) LH 0975334455"
+  },
+  {
+    "case_id": "SRI-081",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  gui luu kho 20 pallet hang kho nhap ngay 05/11/2026 luc 08:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0912345678 GAP giao trong ngay!",
+    "gold_normalized_contains": [
+      "0912345678",
+      "05/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0912345678",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 20,
+      "planned_date": "05/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long gửi lưu kho 20 pallet hàng khô nhập ngày 05/11/2026 lúc 08:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0912345678 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-082",
+    "raw_text": "Cho cty tnhh thuc pham sach bao an hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 06/11/2026? LH +84 988-776-655 email contact81@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "06/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0988776655",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "06/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty TNHH Thực Phẩm Sạch Bảo An hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 06/11/2026? LH 0988776655"
+  },
+  {
+    "case_id": "SRI-083",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 07/11/2026 don RNT-2026-0083 LH 0914556677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "07/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0914556677",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "07/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 07/11/2026 đơn RNT-2026-0083 LH 0914556677"
+  },
+  {
+    "case_id": "SRI-084",
+    "raw_text": "Khieu nai chenh lech ton kho 50 pallet phieu kho ngay 08/11/2026 can kiem dem lai SDT 0966112233 email contact83@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "08/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0966112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 50,
+      "planned_date": "08/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 50 pallet phiếu kho ngày 08/11/2026 cần kiểm đếm lại SĐT 0966112233"
+  },
+  {
+    "case_id": "SRI-085",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 12:30 ngay 09/11/2026. SDT: +84 983-221-144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "09/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0983221144",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "09/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 12:30 ngày 09/11/2026. SĐT: 0983221144"
+  },
+  {
+    "case_id": "SRI-086",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 10/11/2026 13:30 thu tuc sao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 GAP giao trong ngay! email contact85@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "10/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0904998877",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "10/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 10/11/2026 13:30 thủ tục sao? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-087",
+    "raw_text": "Thay doi lich nhap kho 30 pallet lo LOT-2026-0087 sang ngay 11/11/2026 14:30 SDT 0905112233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "11/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0905112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 30,
+      "planned_date": "11/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 30 pallet lô LOT-2026-0087 sang ngày 11/11/2026 14:30 SĐT 0905112233"
+  },
+  {
+    "case_id": "SRI-088",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0088 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 12/11/2026 LH +84 975-334-455 email contact87@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "12/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0975334455",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "12/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0088 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 12/11/2026 LH 0975334455"
+  },
+  {
+    "case_id": "SRI-089",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  can thue xe 5 tan tu lai 2 ngay bat dau 13/11/2026 luc 08:30 tai Kho Long Bien. Lien he 0912345678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "13/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0912345678",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "13/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần thuê xe 5 tan tự lái 2 ngày bắt đầu 13/11/2026 lúc 08:30 tại Kho Long Biên. Liên hệ 0912345678"
+  },
+  {
+    "case_id": "SRI-090",
+    "raw_text": "Tu van luu kho 60 pallet tai Kho Long Bien tu ngay 14/11/2026 tinh phi the nao? cty tnhh thuc pham sach bao an 0988776655 email contact89@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "14/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0988776655",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 60,
+      "planned_date": "14/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 60 pallet tại Kho Long Biên từ ngày 14/11/2026 tính phí thế nào? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655"
+  },
+  {
+    "case_id": "SRI-091",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0091 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 15/11/2026 10:30 LH +84 914-556-677 GAP giao trong ngay! (hoac gui them 2-3 chuyen tuy tinh hinh)",
+    "gold_normalized_contains": [
+      "0914556677",
+      "15/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": true,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0914556677",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "15/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0091 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 15/11/2026 10:30 LH 0914556677 GẤP giao trong ngày! (hoặc gửi thêm 2-3 chuyến tùy tình hình)"
+  },
+  {
+    "case_id": "SRI-092",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 16/11/2026 (2 ngay) LH 0966112233 email contact91@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "16/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0966112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "16/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 16/11/2026 (2 ngày) LH 0966112233"
+  },
+  {
+    "case_id": "SRI-093",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  gui luu kho 40 pallet hang kho nhap ngay 17/11/2026 luc 12:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0983221144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "17/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0983221144",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 40,
+      "planned_date": "17/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ gửi lưu kho 40 pallet hàng khô nhập ngày 17/11/2026 lúc 12:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0983221144"
+  },
+  {
+    "case_id": "SRI-094",
+    "raw_text": "Cho Cty CP Hàng Tiêu Dùng Phương Đông hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 18/11/2026? LH +84 904-998-877 email contact93@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "18/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0904998877",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "18/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty CP Hàng Tiêu Dùng Phương Đông hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 18/11/2026? LH 0904998877"
+  },
+  {
+    "case_id": "SRI-095",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 19/11/2026 don RNT-2026-0095 LH 0905112233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "19/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0905112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "19/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 19/11/2026 đơn RNT-2026-0095 LH 0905112233"
+  },
+  {
+    "case_id": "SRI-096",
+    "raw_text": "Khieu nai chenh lech ton kho 20 pallet phieu kho ngay 20/11/2026 can kiem dem lai SDT 0975334455 GAP giao trong ngay! email contact95@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "20/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0975334455",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 20,
+      "planned_date": "20/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 20 pallet phiếu kho ngày 20/11/2026 cần kiểm đếm lại SĐT 0975334455 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-097",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 08:30 ngay 21/11/2026. SDT: +84 912-345-678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "21/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0912345678",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "21/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 08:30 ngày 21/11/2026. SĐT: 0912345678"
+  },
+  {
+    "case_id": "SRI-098",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 22/11/2026 09:30 thu tuc sao? cty tnhh thuc pham sach bao an 0988776655 email contact97@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "22/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0988776655",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "22/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 22/11/2026 09:30 thủ tục sao? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655"
+  },
+  {
+    "case_id": "SRI-099",
+    "raw_text": "Thay doi lich nhap kho 50 pallet lo LOT-2026-0099 sang ngay 23/11/2026 10:30 SDT 0914556677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "23/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0914556677",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 50,
+      "planned_date": "23/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 50 pallet lô LOT-2026-0099 sang ngày 23/11/2026 10:30 SĐT 0914556677"
+  },
+  {
+    "case_id": "SRI-100",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0100 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 24/11/2026 LH +84 966-112-233 email contact99@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "24/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0966112233",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "24/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0100 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 24/11/2026 LH 0966112233"
+  },
+  {
+    "case_id": "SRI-101",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  can thue xe 5 tan tu lai 2 ngay bat dau 05/11/2026 luc 12:30 tai Kho Long Bien. Lien he 0983221144 GAP giao trong ngay!",
+    "gold_normalized_contains": [
+      "0983221144",
+      "05/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0983221144",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "05/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần thuê xe 5 tan tự lái 2 ngày bắt đầu 05/11/2026 lúc 12:30 tại Kho Long Biên. Liên hệ 0983221144 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-102",
+    "raw_text": "Tu van luu kho 30 pallet tai Kho Long Bien tu ngay 06/11/2026 tinh phi the nao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 email contact101@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "06/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0904998877",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 30,
+      "planned_date": "06/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 30 pallet tại Kho Long Biên từ ngày 06/11/2026 tính phí thế nào? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877"
+  },
+  {
+    "case_id": "SRI-103",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0103 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 07/11/2026 14:30 LH +84 905-112-233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "07/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0905112233",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "07/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0103 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 07/11/2026 14:30 LH 0905112233"
+  },
+  {
+    "case_id": "SRI-104",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 08/11/2026 (2 ngay) LH 0975334455 email contact103@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "08/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0975334455",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "08/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 08/11/2026 (2 ngày) LH 0975334455"
+  },
+  {
+    "case_id": "SRI-105",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  gui luu kho 60 pallet hang kho nhap ngay 09/11/2026 luc 08:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0912345678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "09/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0912345678",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 60,
+      "planned_date": "09/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long gửi lưu kho 60 pallet hàng khô nhập ngày 09/11/2026 lúc 08:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0912345678"
+  },
+  {
+    "case_id": "SRI-106",
+    "raw_text": "Cho cty tnhh thuc pham sach bao an hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 10/11/2026? LH +84 988-776-655 GAP giao trong ngay! (hoac gui them 2-3 chuyen tuy tinh hinh) email contact105@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "10/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": true,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0988776655",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "10/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty TNHH Thực Phẩm Sạch Bảo An hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 10/11/2026? LH 0988776655 GẤP giao trong ngày! (hoặc gửi thêm 2-3 chuyến tùy tình hình)"
+  },
+  {
+    "case_id": "SRI-107",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 11/11/2026 don RNT-2026-0107 LH 0914556677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "11/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0914556677",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "11/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 11/11/2026 đơn RNT-2026-0107 LH 0914556677"
+  },
+  {
+    "case_id": "SRI-108",
+    "raw_text": "Khieu nai chenh lech ton kho 40 pallet phieu kho ngay 12/11/2026 can kiem dem lai SDT 0966112233 email contact107@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "12/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0966112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 40,
+      "planned_date": "12/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 40 pallet phiếu kho ngày 12/11/2026 cần kiểm đếm lại SĐT 0966112233"
+  },
+  {
+    "case_id": "SRI-109",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ   can van chuyen 1,2 tan hang kho tu KCN Thăng Long, Đông Anh, Hà Nội   den KCN VSIP, Bắc Ninh luc 12:30 ngay 13/11/2026. SDT: +84 983-221-144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "13/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0983221144",
+      "pickup_address": "KCN Thăng Long, Đông Anh, Hà Nội",
+      "delivery_address": "KCN VSIP, Bắc Ninh",
+      "weight_kg": 1200,
+      "planned_date": "13/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ cần vận chuyển 1200 kg hàng khô từ KCN Thăng Long, Đông Anh, Hà Nội đến KCN VSIP, Bắc Ninh lúc 12:30 ngày 13/11/2026. SĐT: 0983221144"
+  },
+  {
+    "case_id": "SRI-110",
+    "raw_text": "Hoi thong tin thue xe 5 tan tu lai 2 ngay tu 14/11/2026 13:30 thu tuc sao? Cty CP Hàng Tiêu Dùng Phương Đông 0904998877 email contact109@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "14/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0904998877",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "14/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Hỏi thông tin thuê xe 5 tan tự lái 2 ngày từ 14/11/2026 13:30 thủ tục sao? Công ty CP Hàng Tiêu Dùng Phương Đông 0904998877"
+  },
+  {
+    "case_id": "SRI-111",
+    "raw_text": "Thay doi lich nhap kho 20 pallet lo LOT-2026-0111 sang ngay 15/11/2026 14:30 SDT 0905112233 GAP giao trong ngay!",
+    "gold_normalized_contains": [
+      "0905112233",
+      "15/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "CHANGE_REQUEST",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0905112233",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 20,
+      "planned_date": "15/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Thay đổi lịch nhập kho 20 pallet lô LOT-2026-0111 sang ngày 15/11/2026 14:30 SĐT 0905112233 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-112",
+    "raw_text": "Khieu nai giao tre chuyen van tai ORD-2026-0112 cho 2700kg tu KCN Quang Minh, Mê Linh, Hà Nội den TP. Vĩnh Yên, Vĩnh Phúc ngay 16/11/2026 LH +84 975-334-455 email contact111@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "16/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0975334455",
+      "pickup_address": "KCN Quang Minh, Mê Linh, Hà Nội",
+      "delivery_address": "TP. Vĩnh Yên, Vĩnh Phúc",
+      "weight_kg": 2700,
+      "planned_date": "16/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại giao trễ chuyến vận tải ORD-2026-0112 chở 2700 kg từ KCN Quang Minh, Mê Linh, Hà Nội đến TP. Vĩnh Yên, Vĩnh Phúc ngày 16/11/2026 LH 0975334455"
+  },
+  {
+    "case_id": "SRI-113",
+    "raw_text": "Công ty CP Thiết Bị Điện Minh Long  can thue xe 5 tan tu lai 2 ngay bat dau 17/11/2026 luc 08:30 tai Kho Long Bien. Lien he 0912345678",
+    "gold_normalized_contains": [
+      "0912345678",
+      "17/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty CP Thiết Bị Điện Minh Long",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0912345678",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "17/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty CP Thiết Bị Điện Minh Long cần thuê xe 5 tan tự lái 2 ngày bắt đầu 17/11/2026 lúc 08:30 tại Kho Long Biên. Liên hệ 0912345678"
+  },
+  {
+    "case_id": "SRI-114",
+    "raw_text": "Tu van luu kho 50 pallet tai Kho Long Bien tu ngay 18/11/2026 tinh phi the nao? cty tnhh thuc pham sach bao an 0988776655 email contact113@minhlong.vn",
+    "gold_normalized_contains": [
+      "0988776655",
+      "18/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Thực Phẩm Sạch Bảo An",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0988776655",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 50,
+      "planned_date": "18/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Tư vấn lưu kho 50 pallet tại Kho Long Biên từ ngày 18/11/2026 tính phí thế nào? Công ty TNHH Thực Phẩm Sạch Bảo An 0988776655"
+  },
+  {
+    "case_id": "SRI-115",
+    "raw_text": "Yeu cau doi gio lay hang don van tai ORD-2026-0115 tu Quận Cầu Giấy, Hà Nội den KCN Phố Nối A, Hưng Yên 2,2 tan sang ngay 19/11/2026 10:30 LH +84 914-556-677",
+    "gold_normalized_contains": [
+      "0914556677",
+      "19/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Nội Thất Gỗ Việt",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0914556677",
+      "pickup_address": "Quận Cầu Giấy, Hà Nội",
+      "delivery_address": "KCN Phố Nối A, Hưng Yên",
+      "weight_kg": 2200,
+      "planned_date": "19/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Yêu cầu đổi giờ lấy hàng đơn vận tải ORD-2026-0115 từ Quận Cầu Giấy, Hà Nội đến KCN Phố Nối A, Hưng Yên 2200 kg sang ngày 19/11/2026 10:30 LH 0914556677"
+  },
+  {
+    "case_id": "SRI-116",
+    "raw_text": "Phan anh xe thue tu lai xe 5 tan gap su co ky thuat khi nhan ngay 20/11/2026 (2 ngay) LH 0966112233 GAP giao trong ngay! email contact115@minhlong.vn",
+    "gold_normalized_contains": [
+      "0966112233",
+      "20/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty TNHH Dược Phẩm Khô Trường Thịnh",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0966112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "20/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Phản ánh xe thuê tự lái xe 5 tan gặp sự cố kỹ thuật khi nhận ngày 20/11/2026 (2 ngày) LH 0966112233 GẤP giao trong ngày!"
+  },
+  {
+    "case_id": "SRI-117",
+    "raw_text": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ  gui luu kho 30 pallet hang kho nhap ngay 21/11/2026 luc 12:30 co can xe cho tu KCN Thăng Long, Đông Anh, Hà Nội. SDT 0983221144",
+    "gold_normalized_contains": [
+      "0983221144",
+      "21/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "QUOTE_REQUEST",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": true,
+    "expected_org_name": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0983221144",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 30,
+      "planned_date": "21/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Công ty TNHH Cơ Khí Chính Xác Bắc Bộ gửi lưu kho 30 pallet hàng khô nhập ngày 21/11/2026 lúc 12:30 có cần xe chở từ KCN Thăng Long, Đông Anh, Hà Nội. SĐT 0983221144"
+  },
+  {
+    "case_id": "SRI-118",
+    "raw_text": "Cho Cty CP Hàng Tiêu Dùng Phương Đông hoi thu tuc bao gia van tai 1700kg tu KCN Sài Đồng B, Long Biên, Hà Nội di KCN Đình Vũ, Hải Phòng ngay 22/11/2026? LH +84 904-998-877 email contact117@minhlong.vn",
+    "gold_normalized_contains": [
+      "0904998877",
+      "22/11/2026"
+    ],
+    "service_type": "TRANSPORT",
+    "intent": "INQUIRY",
+    "priority": "NORMAL",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Công ty CP Hàng Tiêu Dùng Phương Đông",
+    "gold_fields": {
+      "service_type": "TRANSPORT",
+      "contact_phone": "0904998877",
+      "pickup_address": "KCN Sài Đồng B, Long Biên, Hà Nội",
+      "delivery_address": "KCN Đình Vũ, Hải Phòng",
+      "weight_kg": 1700,
+      "planned_date": "22/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Cho Công ty CP Hàng Tiêu Dùng Phương Đông hỏi thủ tục báo giá vận tải 1700 kg từ KCN Sài Đồng B, Long Biên, Hà Nội đi KCN Đình Vũ, Hải Phòng ngày 22/11/2026? LH 0904998877"
+  },
+  {
+    "case_id": "SRI-119",
+    "raw_text": "De nghi gia han thue xe 5 tan tu lai 2 ngay bat dau 23/11/2026 don RNT-2026-0119 LH 0905112233",
+    "gold_normalized_contains": [
+      "0905112233",
+      "23/11/2026"
+    ],
+    "service_type": "RENTAL",
+    "intent": "CHANGE_REQUEST",
+    "priority": "MEDIUM",
+    "is_urgent_signal": false,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Lê Hoàng Nam",
+    "gold_fields": {
+      "service_type": "RENTAL",
+      "contact_phone": "0905112233",
+      "vehicle_type_code": "TRUCK_5T",
+      "rental_days": 2,
+      "planned_date": "23/11/2026"
+    },
+    "missing_fields_expected": [
+      "contact_email"
+    ],
+    "raw_snapshot_note": "Đề nghị gia hạn thuê xe 5 tan tự lái 2 ngày bắt đầu 23/11/2026 đơn RNT-2026-0119 LH 0905112233"
+  },
+  {
+    "case_id": "SRI-120",
+    "raw_text": "Khieu nai chenh lech ton kho 60 pallet phieu kho ngay 24/11/2026 can kiem dem lai SDT 0975334455 email contact119@minhlong.vn",
+    "gold_normalized_contains": [
+      "0975334455",
+      "24/11/2026"
+    ],
+    "service_type": "WAREHOUSE",
+    "intent": "COMPLAINT",
+    "priority": "HIGH",
+    "is_urgent_signal": true,
+    "has_ambiguity": false,
+    "is_duplicate_customer_candidate": false,
+    "expected_org_name": "Bùi Đức Thành",
+    "gold_fields": {
+      "service_type": "WAREHOUSE",
+      "contact_phone": "0975334455",
+      "warehouse_unit": "PALLET",
+      "warehouse_qty": 60,
+      "planned_date": "24/11/2026"
+    },
+    "missing_fields_expected": [],
+    "raw_snapshot_note": "Khiếu nại chênh lệch tồn kho 60 pallet phiếu kho ngày 24/11/2026 cần kiểm đếm lại SĐT 0975334455"
+  }
+]

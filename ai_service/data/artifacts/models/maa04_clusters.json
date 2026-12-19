@@ -1,0 +1,185 @@
+{
+  "generated_at": "2026-12-19T01:54:38.658954+00:00",
+  "selected_algorithm": "KMeans",
+  "k": 4,
+  "total_records": 60,
+  "peer_comparison": [
+    {
+      "algorithm": "KMeans",
+      "k": 4,
+      "silhouette": 0.7192,
+      "theme_purity": 1.0,
+      "keyword_coherence": 1.0
+    },
+    {
+      "algorithm": "AgglomerativeClustering",
+      "k": 4,
+      "silhouette": 0.7192,
+      "theme_purity": 1.0,
+      "keyword_coherence": 1.0
+    },
+    {
+      "algorithm": "MiniBatchKMeans",
+      "k": 4,
+      "silhouette": 0.7192,
+      "theme_purity": 1.0,
+      "keyword_coherence": 1.0
+    }
+  ],
+  "k_sweep": [
+    {
+      "k": 3,
+      "silhouette": 0.5571,
+      "theme_purity": 0.75,
+      "keyword_coherence": 1.0
+    },
+    {
+      "k": 4,
+      "silhouette": 0.7192,
+      "theme_purity": 1.0,
+      "keyword_coherence": 1.0
+    },
+    {
+      "k": 5,
+      "silhouette": 0.6093,
+      "theme_purity": 1.0,
+      "keyword_coherence": 1.0
+    },
+    {
+      "k": 6,
+      "silhouette": 0.637,
+      "theme_purity": 1.0,
+      "keyword_coherence": 1.0
+    },
+    {
+      "k": 7,
+      "silhouette": 0.6688,
+      "theme_purity": 1.0,
+      "keyword_coherence": 1.0
+    },
+    {
+      "k": 8,
+      "silhouette": 0.5559,
+      "theme_purity": 1.0,
+      "keyword_coherence": 1.0
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_key": "CLUSTER-0",
+      "suggested_theme": "BILLING_AND_SURCHARGE_DISPUTE",
+      "size": 15,
+      "top_keywords": [
+        "khách",
+        "khiếu",
+        "chênh",
+        "lệch",
+        "thời"
+      ],
+      "sample_records": [
+        {
+          "record_id": "INC-003",
+          "order_code": "ORD-2026-0003",
+          "urgency": "NORMAL"
+        },
+        {
+          "record_id": "INC-007",
+          "order_code": "ORD-2026-0007",
+          "urgency": "NORMAL"
+        },
+        {
+          "record_id": "INC-011",
+          "order_code": "ORD-2026-0002",
+          "urgency": "NORMAL"
+        }
+      ]
+    },
+    {
+      "cluster_key": "CLUSTER-1",
+      "suggested_theme": "VEHICLE_HANDOVER_CONDITION",
+      "size": 15,
+      "top_keywords": [
+        "biên",
+        "nhận",
+        "thuê",
+        "cảnh",
+        "điều"
+      ],
+      "sample_records": [
+        {
+          "record_id": "INC-004",
+          "order_code": "ORD-2026-0004",
+          "urgency": "HIGH"
+        },
+        {
+          "record_id": "INC-008",
+          "order_code": "ORD-2026-0008",
+          "urgency": "HIGH"
+        },
+        {
+          "record_id": "INC-012",
+          "order_code": "ORD-2026-0003",
+          "urgency": "HIGH"
+        }
+      ]
+    },
+    {
+      "cluster_key": "CLUSTER-2",
+      "suggested_theme": "CARGO_SHORTAGE_OR_DAMAGE",
+      "size": 15,
+      "top_keywords": [
+        "thiếu",
+        "thùng",
+        "lượng",
+        "kiện",
+        "hoặc"
+      ],
+      "sample_records": [
+        {
+          "record_id": "INC-002",
+          "order_code": "ORD-2026-0002",
+          "urgency": "CRITICAL"
+        },
+        {
+          "record_id": "INC-006",
+          "order_code": "ORD-2026-0006",
+          "urgency": "CRITICAL"
+        },
+        {
+          "record_id": "INC-010",
+          "order_code": "ORD-2026-0001",
+          "urgency": "CRITICAL"
+        }
+      ]
+    },
+    {
+      "cluster_key": "CLUSTER-3",
+      "suggested_theme": "TRAFFIC_AND_LATE_PICKUP",
+      "size": 15,
+      "top_keywords": [
+        "giao",
+        "đường",
+        "cảng",
+        "thăng",
+        "long"
+      ],
+      "sample_records": [
+        {
+          "record_id": "INC-001",
+          "order_code": "ORD-2026-0001",
+          "urgency": "HIGH"
+        },
+        {
+          "record_id": "INC-005",
+          "order_code": "ORD-2026-0005",
+          "urgency": "HIGH"
+        },
+        {
+          "record_id": "INC-009",
+          "order_code": "ORD-2026-0009",
+          "urgency": "HIGH"
+        }
+      ]
+    }
+  ]
+}

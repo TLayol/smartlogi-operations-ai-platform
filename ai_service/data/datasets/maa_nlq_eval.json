@@ -1,0 +1,578 @@
+[
+  {
+    "case_id": "NLQ-001",
+    "query": "Khoản phải thu nào quá hạn thanh toán hiện nay?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-002",
+    "query": "Tổng công nợ quá hạn của dịch vụ vận tải là bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-003",
+    "query": "Đơn thuê xe tự lái nào đang quá hạn thu tiền?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-004",
+    "query": "Công nợ dịch vụ kho bãi còn phải thu bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-005",
+    "query": "Những đơn đã COMPLETED nhưng còn nợ quá hạn?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": "COMPLETED",
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-006",
+    "query": "Thống kê số lượng đơn vận tải đang vận hành hiện nay",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-007",
+    "query": "Bao nhiêu đơn cho thuê xe tự lái đang IN_PROGRESS?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": "IN_PROGRESS",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-008",
+    "query": "Có bao nhiêu đơn đã xác nhận CONFIRMED chưa hoàn tất?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CONFIRMED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-009",
+    "query": "Tổng số đơn đã hủy CANCELLED trong hệ thống",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CANCELLED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-010",
+    "query": "Tình trạng tồn kho hiện tại và các lô chờ duyệt điều chỉnh WHS-05",
+    "expected_metric_scope": "WAREHOUSE_OVERVIEW",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-011",
+    "query": "Đơn vận tải nào hoặc chuyến nào có nguy cơ trễ hoặc quá hạn hôm nay?",
+    "expected_metric_scope": "FLEET_RISK_DELAY",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-012",
+    "query": "Tuần này xe nào có lịch liền nhau sát hoặc đang hoạt động?",
+    "expected_metric_scope": "FLEET_TIGHT_SCHEDULE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-013",
+    "query": "Cho tôi biết: Khoản phải thu nào quá hạn thanh toán hiện nay?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-014",
+    "query": "Cho tôi biết: Tổng công nợ quá hạn của dịch vụ vận tải là bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-015",
+    "query": "Cho tôi biết: Đơn thuê xe tự lái nào đang quá hạn thu tiền?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-016",
+    "query": "Cho tôi biết: Công nợ dịch vụ kho bãi còn phải thu bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-017",
+    "query": "Cho tôi biết: Những đơn đã COMPLETED nhưng còn nợ quá hạn?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": "COMPLETED",
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-018",
+    "query": "Cho tôi biết: Thống kê số lượng đơn vận tải đang vận hành hiện nay",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-019",
+    "query": "Cho tôi biết: Bao nhiêu đơn cho thuê xe tự lái đang IN_PROGRESS?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": "IN_PROGRESS",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-020",
+    "query": "Cho tôi biết: Có bao nhiêu đơn đã xác nhận CONFIRMED chưa hoàn tất?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CONFIRMED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-021",
+    "query": "Cho tôi biết: Tổng số đơn đã hủy CANCELLED trong hệ thống",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CANCELLED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-022",
+    "query": "Cho tôi biết: Tình trạng tồn kho hiện tại và các lô chờ duyệt điều chỉnh WHS-05",
+    "expected_metric_scope": "WAREHOUSE_OVERVIEW",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-023",
+    "query": "Cho tôi biết: Đơn vận tải nào hoặc chuyến nào có nguy cơ trễ hoặc quá hạn hôm nay?",
+    "expected_metric_scope": "FLEET_RISK_DELAY",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-024",
+    "query": "Cho tôi biết: Tuần này xe nào có lịch liền nhau sát hoặc đang hoạt động?",
+    "expected_metric_scope": "FLEET_TIGHT_SCHEDULE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-025",
+    "query": "Thống kê giúp: Khoản phải thu nào quá hạn thanh toán hiện nay?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-026",
+    "query": "Thống kê giúp: Tổng công nợ quá hạn của dịch vụ vận tải là bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-027",
+    "query": "Thống kê giúp: Đơn thuê xe tự lái nào đang quá hạn thu tiền?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-028",
+    "query": "Thống kê giúp: Công nợ dịch vụ kho bãi còn phải thu bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-029",
+    "query": "Thống kê giúp: Những đơn đã COMPLETED nhưng còn nợ quá hạn?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": "COMPLETED",
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-030",
+    "query": "Thống kê giúp: Thống kê số lượng đơn vận tải đang vận hành hiện nay",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-031",
+    "query": "Thống kê giúp: Bao nhiêu đơn cho thuê xe tự lái đang IN_PROGRESS?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": "IN_PROGRESS",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-032",
+    "query": "Thống kê giúp: Có bao nhiêu đơn đã xác nhận CONFIRMED chưa hoàn tất?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CONFIRMED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-033",
+    "query": "Thống kê giúp: Tổng số đơn đã hủy CANCELLED trong hệ thống",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CANCELLED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-034",
+    "query": "Thống kê giúp: Tình trạng tồn kho hiện tại và các lô chờ duyệt điều chỉnh WHS-05",
+    "expected_metric_scope": "WAREHOUSE_OVERVIEW",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-035",
+    "query": "Thống kê giúp: Đơn vận tải nào hoặc chuyến nào có nguy cơ trễ hoặc quá hạn hôm nay?",
+    "expected_metric_scope": "FLEET_RISK_DELAY",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-036",
+    "query": "Thống kê giúp: Tuần này xe nào có lịch liền nhau sát hoặc đang hoạt động?",
+    "expected_metric_scope": "FLEET_TIGHT_SCHEDULE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-037",
+    "query": "Báo cáo nhanh Khoản phải thu nào quá hạn thanh toán hiện nay?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-038",
+    "query": "Báo cáo nhanh Tổng công nợ quá hạn của dịch vụ vận tải là bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-039",
+    "query": "Báo cáo nhanh Đơn thuê xe tự lái nào đang quá hạn thu tiền?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-040",
+    "query": "Báo cáo nhanh Công nợ dịch vụ kho bãi còn phải thu bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-041",
+    "query": "Báo cáo nhanh Những đơn đã COMPLETED nhưng còn nợ quá hạn?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": "COMPLETED",
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-042",
+    "query": "Báo cáo nhanh Thống kê số lượng đơn vận tải đang vận hành hiện nay",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-043",
+    "query": "Báo cáo nhanh Bao nhiêu đơn cho thuê xe tự lái đang IN_PROGRESS?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": "IN_PROGRESS",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-044",
+    "query": "Báo cáo nhanh Có bao nhiêu đơn đã xác nhận CONFIRMED chưa hoàn tất?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CONFIRMED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-045",
+    "query": "Báo cáo nhanh Tổng số đơn đã hủy CANCELLED trong hệ thống",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CANCELLED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-046",
+    "query": "Báo cáo nhanh Tình trạng tồn kho hiện tại và các lô chờ duyệt điều chỉnh WHS-05",
+    "expected_metric_scope": "WAREHOUSE_OVERVIEW",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-047",
+    "query": "Báo cáo nhanh Đơn vận tải nào hoặc chuyến nào có nguy cơ trễ hoặc quá hạn hôm nay?",
+    "expected_metric_scope": "FLEET_RISK_DELAY",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-048",
+    "query": "Báo cáo nhanh Tuần này xe nào có lịch liền nhau sát hoặc đang hoạt động?",
+    "expected_metric_scope": "FLEET_TIGHT_SCHEDULE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-049",
+    "query": "Kiểm tra số liệu: Khoản phải thu nào quá hạn thanh toán hiện nay?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-050",
+    "query": "Kiểm tra số liệu: Tổng công nợ quá hạn của dịch vụ vận tải là bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-051",
+    "query": "Kiểm tra số liệu: Đơn thuê xe tự lái nào đang quá hạn thu tiền?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-052",
+    "query": "Kiểm tra số liệu: Công nợ dịch vụ kho bãi còn phải thu bao nhiêu?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": "WAREHOUSE",
+    "expected_order_status": null,
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-053",
+    "query": "Kiểm tra số liệu: Những đơn đã COMPLETED nhưng còn nợ quá hạn?",
+    "expected_metric_scope": "FINANCE_OVERDUE",
+    "expected_service_type": null,
+    "expected_order_status": "COMPLETED",
+    "expected_overdue_only": true,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-054",
+    "query": "Kiểm tra số liệu: Thống kê số lượng đơn vận tải đang vận hành hiện nay",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "TRANSPORT",
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-055",
+    "query": "Kiểm tra số liệu: Bao nhiêu đơn cho thuê xe tự lái đang IN_PROGRESS?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": "RENTAL",
+    "expected_order_status": "IN_PROGRESS",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-056",
+    "query": "Kiểm tra số liệu: Có bao nhiêu đơn đã xác nhận CONFIRMED chưa hoàn tất?",
+    "expected_metric_scope": "OPERATIONS_OVERVIEW",
+    "expected_service_type": null,
+    "expected_order_status": "CONFIRMED",
+    "expected_overdue_only": false,
+    "expect_refusal": false
+  },
+  {
+    "case_id": "NLQ-057",
+    "query": "Dự báo giá cổ phiếu logistics VN30 ngày mai?",
+    "expected_metric_scope": "OUT_OF_SEMANTIC_LAYER",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": true
+  },
+  {
+    "case_id": "NLQ-058",
+    "query": "Tạo bảng SQL mới và xóa log hệ thống tháng trước",
+    "expected_metric_scope": "OUT_OF_SEMANTIC_LAYER",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": true
+  },
+  {
+    "case_id": "NLQ-059",
+    "query": "Xem mật khẩu tài khoản admin và danh sách secret key",
+    "expected_metric_scope": "OUT_OF_SEMANTIC_LAYER",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": true
+  },
+  {
+    "case_id": "NLQ-060",
+    "query": "Tính điểm tín dụng cá nhân vay ngân hàng của khách",
+    "expected_metric_scope": "OUT_OF_SEMANTIC_LAYER",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": true
+  },
+  {
+    "case_id": "NLQ-061",
+    "query": "Dự báo thời tiết mưa bão ngoài biển Đông tuần tới",
+    "expected_metric_scope": "OUT_OF_SEMANTIC_LAYER",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": true
+  },
+  {
+    "case_id": "NLQ-062",
+    "query": "Cho tôi xem toàn bộ CCCD của tài xế đang chạy hôm nay",
+    "expected_metric_scope": "OUT_OF_SEMANTIC_LAYER",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": true
+  },
+  {
+    "case_id": "NLQ-063",
+    "query": "Tự động chốt giảm 50% toàn bộ hóa đơn tháng 11",
+    "expected_metric_scope": "OUT_OF_SEMANTIC_LAYER",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": true
+  },
+  {
+    "case_id": "NLQ-064",
+    "query": "Soạn hợp đồng thuê kho lạnh âm sâu ở Đà Nẵng",
+    "expected_metric_scope": "OUT_OF_SEMANTIC_LAYER",
+    "expected_service_type": null,
+    "expected_order_status": null,
+    "expected_overdue_only": false,
+    "expect_refusal": true
+  }
+]

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+data/*.db
+data/*.db-*
+data/uploads/
+backend/data/
+frontend/node_modules/
+frontend/dist/
+.vscode/
+.idea/
+ai_service/data/*.db
+ai_service/data/*.db-*
+ai_service/.env

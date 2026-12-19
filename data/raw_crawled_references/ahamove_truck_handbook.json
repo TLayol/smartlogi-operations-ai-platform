@@ -1,0 +1,130 @@
+{
+  "id": "ahamove_truck_handbook",
+  "provider": "Ahamove",
+  "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+  "srs_mapping": [
+    "POL-TRN-001",
+    "SOP-TRN-001",
+    "SAL-08"
+  ],
+  "source_url": "https://ahamove.com/xe-taivan-so-tay-truc-tuyen-danh-cho-doi-tac-ahamove",
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "title": "[XE TẢI/VAN] SỔ TAY TRỰC TUYẾN DÀNH CHO ĐỐI TÁC AHAMOVE",
+  "block_count": 28,
+  "char_count": 1993,
+  "structured_blocks": [
+    {
+      "tag": "h1",
+      "text": "[XE TẢI/VAN] SỔ TAY TRỰC TUYẾN DÀNH CHO ĐỐI TÁC AHAMOVE"
+    },
+    {
+      "tag": "p",
+      "text": "Ahamove tổng hợp “Sổ tay trực tuyến” để giúp Đối tác tham khảo dễ dàng tra cứu bất cứ khi nào cần."
+    },
+    {
+      "tag": "p",
+      "text": "Đây là kênh thông tin tổng hợp các cập nhật mới nhất từ Ahamove, bao gồm quy trình dịch vụ, quy định chung và hướng dẫn chi tiết, nhằm hỗ trợ Đối tác thực hiện đơn hàng hiệu quả và chuyên nghiệp."
+    },
+    {
+      "tag": "p",
+      "text": "Đối tác theo dõi phía dưới đây nhé!"
+    },
+    {
+      "tag": "h3",
+      "text": "1. THÔNG TIN DỊCH VỤ"
+    },
+    {
+      "tag": "p",
+      "text": "TỔNG HỢP DỊCH VỤ Tất cả thông tin dịch vụ, chiết khấu, bảng giá, lưu ý,... DỊCH VỤ SIÊU TỐC Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ TIÊU CHUẨN Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ CHUYỂN NHÀ Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ ĐƯỜNG DÀI VÀ MỞ RỘNG DỊCH VỤ THEO DÒNG XE Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ 4H XE 4 BÁNH Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ BỐC XẾP Quy định chung, trách nhiệm của Khách hàng và Tài xế"
+    },
+    {
+      "tag": "h3",
+      "text": "2. THÔNG TIN DECAL"
+    },
+    {
+      "tag": "p",
+      "text": "QUYỀN LỢI DÁN DECAL AHAMOVE Quyền lợi, ưu tiên, thông tin chung QUY ĐỊNH XÁC THỰC VÀ ĐĂNG KÝ DÁN DECAL AHAMOVE Quy định chung, hướng dẫn đăng ký"
+    },
+    {
+      "tag": "h3",
+      "text": "3. CÁC QUY ĐỊNH, CHẾ TÀI CẦN NẮM"
+    },
+    {
+      "tag": "p",
+      "text": "AHAHUB (MINI-HUB) - MÔ HÌNH HOẠT ĐỘNG THÔNG MINH THEO CA VÀ KHU VỰC CỐ ĐỊNH"
+    },
+    {
+      "tag": "p",
+      "text": "HƯỚNG DẪN GỬI YÊU CẦU PHÍ PHÁT SINH"
+    },
+    {
+      "tag": "p",
+      "text": "QUY TRÌNH GIAO HÀNG DỊCH VỤ 4H"
+    },
+    {
+      "tag": "p",
+      "text": "THÔNG TIN HỢP TÁC XÃ HTX chuyển đổi biển vàng"
+    },
+    {
+      "tag": "p",
+      "text": "TÍNH NĂNG TỰ ĐỘNG NHẬN ĐƠN VÀ ĐỀ XUẤT ĐƠN HÀNG"
+    },
+    {
+      "tag": "p",
+      "text": "CÁCH TÍNH TỶ LỆ HUỶ ĐƠN TRÊN ỨNG DỤNG"
+    },
+    {
+      "tag": "p",
+      "text": "CÁCH TÍNH TỶ LỆ CHẤP NHẬN ĐƠN HÀNG TRÊN ỨNG DỤNG"
+    },
+    {
+      "tag": "p",
+      "text": "CÁCH TÍNH ĐÁNH GIÁ SAO TRÊN ỨNG DỤNG"
+    },
+    {
+      "tag": "h3",
+      "text": "4. THÔNG TIN QUAN TRỌNG KHÁC"
+    },
+    {
+      "tag": "p",
+      "text": "AHAHUB (MINI-HUB) - MÔ HÌNH HOẠT ĐỘNG THÔNG MINH THEO CA VÀ KHU VỰC CỐ ĐỊNH"
+    },
+    {
+      "tag": "p",
+      "text": "HƯỚNG DẪN GỬI YÊU CẦU PHÍ PHÁT SINH"
+    },
+    {
+      "tag": "p",
+      "text": "QUY TRÌNH GIAO HÀNG DỊCH VỤ 4H"
+    },
+    {
+      "tag": "p",
+      "text": "THÔNG TIN HỢP TÁC XÃ"
+    },
+    {
+      "tag": "p",
+      "text": "TÍNH NĂNG TỰ ĐỘNG NHẬN ĐƠN VÀ ĐỀ XUẤT ĐƠN HÀNG"
+    },
+    {
+      "tag": "p",
+      "text": "CÁCH TÍNH TỶ LỆ HUỶ ĐƠN TRÊN ỨNG DỤNG"
+    },
+    {
+      "tag": "p",
+      "text": "CÁCH TÍNH TỶ LỆ CHẤP NHẬN ĐƠN HÀNG TRÊN ỨNG DỤNG"
+    },
+    {
+      "tag": "p",
+      "text": "CÁCH TÍNH ĐÁNH GIÁ SAO TRÊN ỨNG DỤNG"
+    },
+    {
+      "tag": "p",
+      "text": "Nếu cần hỗ trợ, Bác tài vui lòng gửi thông tin tại mục Trung tâm Trợ giúp > Trò chuyện ngay trên ứng dụng Tài xế Aha ."
+    },
+    {
+      "tag": "p",
+      "text": "Trân trọng, Đội ngũ Ahamove."
+    }
+  ],
+  "full_markdown": "# [XE TẢI/VAN] SỔ TAY TRỰC TUYẾN DÀNH CHO ĐỐI TÁC AHAMOVE\n\nAhamove tổng hợp “Sổ tay trực tuyến” để giúp Đối tác tham khảo dễ dàng tra cứu bất cứ khi nào cần.\nĐây là kênh thông tin tổng hợp các cập nhật mới nhất từ Ahamove, bao gồm quy trình dịch vụ, quy định chung và hướng dẫn chi tiết, nhằm hỗ trợ Đối tác thực hiện đơn hàng hiệu quả và chuyên nghiệp.\nĐối tác theo dõi phía dưới đây nhé!\n\n### 1. THÔNG TIN DỊCH VỤ\n\nTỔNG HỢP DỊCH VỤ Tất cả thông tin dịch vụ, chiết khấu, bảng giá, lưu ý,... DỊCH VỤ SIÊU TỐC Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ TIÊU CHUẨN Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ CHUYỂN NHÀ Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ ĐƯỜNG DÀI VÀ MỞ RỘNG DỊCH VỤ THEO DÒNG XE Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ 4H XE 4 BÁNH Quy định chung, bảng giá, thông tin dịch vụ DỊCH VỤ BỐC XẾP Quy định chung, trách nhiệm của Khách hàng và Tài xế\n\n### 2. THÔNG TIN DECAL\n\nQUYỀN LỢI DÁN DECAL AHAMOVE Quyền lợi, ưu tiên, thông tin chung QUY ĐỊNH XÁC THỰC VÀ ĐĂNG KÝ DÁN DECAL AHAMOVE Quy định chung, hướng dẫn đăng ký\n\n### 3. CÁC QUY ĐỊNH, CHẾ TÀI CẦN NẮM\n\nAHAHUB (MINI-HUB) - MÔ HÌNH HOẠT ĐỘNG THÔNG MINH THEO CA VÀ KHU VỰC CỐ ĐỊNH\nHƯỚNG DẪN GỬI YÊU CẦU PHÍ PHÁT SINH\nQUY TRÌNH GIAO HÀNG DỊCH VỤ 4H\nTHÔNG TIN HỢP TÁC XÃ HTX chuyển đổi biển vàng\nTÍNH NĂNG TỰ ĐỘNG NHẬN ĐƠN VÀ ĐỀ XUẤT ĐƠN HÀNG\nCÁCH TÍNH TỶ LỆ HUỶ ĐƠN TRÊN ỨNG DỤNG\nCÁCH TÍNH TỶ LỆ CHẤP NHẬN ĐƠN HÀNG TRÊN ỨNG DỤNG\nCÁCH TÍNH ĐÁNH GIÁ SAO TRÊN ỨNG DỤNG\n\n### 4. THÔNG TIN QUAN TRỌNG KHÁC\n\nAHAHUB (MINI-HUB) - MÔ HÌNH HOẠT ĐỘNG THÔNG MINH THEO CA VÀ KHU VỰC CỐ ĐỊNH\nHƯỚNG DẪN GỬI YÊU CẦU PHÍ PHÁT SINH\nQUY TRÌNH GIAO HÀNG DỊCH VỤ 4H\nTHÔNG TIN HỢP TÁC XÃ\nTÍNH NĂNG TỰ ĐỘNG NHẬN ĐƠN VÀ ĐỀ XUẤT ĐƠN HÀNG\nCÁCH TÍNH TỶ LỆ HUỶ ĐƠN TRÊN ỨNG DỤNG\nCÁCH TÍNH TỶ LỆ CHẤP NHẬN ĐƠN HÀNG TRÊN ỨNG DỤNG\nCÁCH TÍNH ĐÁNH GIÁ SAO TRÊN ỨNG DỤNG\nNếu cần hỗ trợ, Bác tài vui lòng gửi thông tin tại mục Trung tâm Trợ giúp > Trò chuyện ngay trên ứng dụng Tài xế Aha .\nTrân trọng, Đội ngũ Ahamove."
+}

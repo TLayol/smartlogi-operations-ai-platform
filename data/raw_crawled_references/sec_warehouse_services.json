@@ -1,0 +1,150 @@
+{
+  "id": "sec_warehouse_services",
+  "provider": "SEC Warehouse",
+  "domain_group": "WAREHOUSE",
+  "srs_mapping": [
+    "POL-WHS-001",
+    "SOP-WHS-001",
+    "GUIDE-PUB-001"
+  ],
+  "source_url": "https://sec-warehouse.vn/dich-vu-cho-thue-kho",
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "title": "Dịch Vụ Cho Thuê Kho Xưởng Uy Tín - SEC Warehouse",
+  "block_count": 33,
+  "char_count": 2457,
+  "structured_blocks": [
+    {
+      "tag": "h2",
+      "text": "DỊCH VỤ NỔI BẬT"
+    },
+    {
+      "tag": "h3",
+      "text": "Kho Phân Phối"
+    },
+    {
+      "tag": "h4",
+      "text": "Vị trí chiến lược"
+    },
+    {
+      "tag": "p",
+      "text": "Kho nằm ngay trong KCX Tân Thuận & KCN Tân Bình"
+    },
+    {
+      "tag": "h4",
+      "text": "Chính sách thuê linh hoạt:"
+    },
+    {
+      "tag": "p",
+      "text": "Dễ dàng tăng giảm số khối (m3) và thời gian thuê theo nhu cầu vận hành."
+    },
+    {
+      "tag": "h4",
+      "text": "Phù hợp nhất với:"
+    },
+    {
+      "tag": "p",
+      "text": "DN xuất nhập khẩu, DN thương mại, nhà phân phối,… XEM THÊM"
+    },
+    {
+      "tag": "h3",
+      "text": "Kho Phân Phối"
+    },
+    {
+      "tag": "h4",
+      "text": "Vị trí chiến lược"
+    },
+    {
+      "tag": "p",
+      "text": "Kho nằm ngay trong KCX Tân Thuận & KCN Tân Bình"
+    },
+    {
+      "tag": "h4",
+      "text": "Chính sách thuê linh hoạt:"
+    },
+    {
+      "tag": "p",
+      "text": "Dễ dàng tăng giảm số khối (m3) và thời gian thuê theo nhu cầu vận hành."
+    },
+    {
+      "tag": "h4",
+      "text": "Phù hợp nhất với:"
+    },
+    {
+      "tag": "p",
+      "text": "DN xuất nhập khẩu, DN thương mại, nhà phân phối,… XEM THÊM"
+    },
+    {
+      "tag": "h2",
+      "text": "Dịch Vụ Của Chúng Tôi"
+    },
+    {
+      "tag": "p",
+      "text": "Cung cấp các giải pháp cho thuê kho lưu trữ đa dạng, hiện đại và linh hoạt, phù hợp với mọi quy mô doanh nghiệp."
+    },
+    {
+      "tag": "li",
+      "text": "Kho Phân Phối"
+    },
+    {
+      "tag": "li",
+      "text": "Kho Mini"
+    },
+    {
+      "tag": "li",
+      "text": "Kho Mát"
+    },
+    {
+      "tag": "li",
+      "text": "Kho Tự Quản"
+    },
+    {
+      "tag": "h4",
+      "text": "Kho Phân Phối"
+    },
+    {
+      "tag": "h3",
+      "text": "Dịch Vụ Kho Phân Phối"
+    },
+    {
+      "tag": "p",
+      "text": "Tối ưu chi phí theo lượng hàng thực tế Xuất nhập nhanh trong vòng 15 phút Kho xây mới 100%, hạ tầng hiện đại Quản lý từ A – Z bằng Smartlog Tối ưu chi phí theo lượng hàng thực tế Xuất nhập nhanh trong vòng 15 phút Kho xây mới 100%, hạ tầng hiện đại Quản lý từ A – Z bằng Smartlog"
+    },
+    {
+      "tag": "h4",
+      "text": "Kho Mini"
+    },
+    {
+      "tag": "h3",
+      "text": "Dịch Vụ Kho Mini (Tự Quản)"
+    },
+    {
+      "tag": "p",
+      "text": "Cho thuê chỉ từ 1m2, linh hoạt tăng giảm theo nhu cầu thực tế Hệ thống bảo mật 4 lớp hiện đại Cho thuê ngắn hạn theo tháng hoặc dài hạn nhiều năm Hệ thống kho ngay trung tâm, thuận tiện truy cập 24/7 Cho thuê chỉ từ 1m2, linh hoạt tăng giảm theo nhu cầu thực tế Hệ thống bảo mật 4 lớp hiện đại Cho thuê ngắn hạn theo tháng hoặc dài hạn nhiều năm Hệ thống kho ngay trung tâm, thuận tiện truy cập 24/7"
+    },
+    {
+      "tag": "h4",
+      "text": "Kho Mát"
+    },
+    {
+      "tag": "h3",
+      "text": "Dịch Vụ Kho Mát"
+    },
+    {
+      "tag": "p",
+      "text": "Duy trì ổn định 18°C – 25°C Ngăn chặn tuyệt đối nấm mốc và biến đổi lý hóa Hệ thống điện công suất lớn, không gián đoạn nhiệt độ Đáp ứng điều kiện lưu trữ nghiêm ngặt cho hàng dược phẩm, mỹ phẩm và thực phẩm Duy trì ổn định 18°C – 25°C Ngăn chặn tuyệt đối nấm mốc và biến đổi lý hóa Hệ thống điện công suất lớn, không gián đoạn nhiệt độ Đáp ứng điều kiện lưu trữ nghiêm ngặt cho hàng dược phẩm, mỹ phẩm và thực phẩm"
+    },
+    {
+      "tag": "h4",
+      "text": "Kho Tự Quản"
+    },
+    {
+      "tag": "h3",
+      "text": "Dịch Vụ Kho Tự Quản"
+    },
+    {
+      "tag": "p",
+      "text": "Chủ động 100% trong việc sắp xếp và điều phối hàng Trần cao, sàn chịu lực, xe tải vào tận cửa kho Trục đường huyết mạch, kết nối nhanh trung tâm, đi tỉnh Đầy đủ giấy phép, tiêu chuẩn PCCC, đảm bảo vận hành Chủ động 100% trong việc sắp xếp và điều phối hàng Trần cao, sàn chịu lực, xe tải vào tận cửa kho Trục đường huyết mạch, kết nối nhanh trung tâm, đi tỉnh Đầy đủ giấy phép, tiêu chuẩn PCCC, đảm bảo vận hành"
+    }
+  ],
+  "full_markdown": "## DỊCH VỤ NỔI BẬT\n\n### Kho Phân Phối\n\n#### Vị trí chiến lược\n\nKho nằm ngay trong KCX Tân Thuận & KCN Tân Bình\n\n#### Chính sách thuê linh hoạt:\n\nDễ dàng tăng giảm số khối (m3) và thời gian thuê theo nhu cầu vận hành.\n\n#### Phù hợp nhất với:\n\nDN xuất nhập khẩu, DN thương mại, nhà phân phối,… XEM THÊM\n\n### Kho Phân Phối\n\n#### Vị trí chiến lược\n\nKho nằm ngay trong KCX Tân Thuận & KCN Tân Bình\n\n#### Chính sách thuê linh hoạt:\n\nDễ dàng tăng giảm số khối (m3) và thời gian thuê theo nhu cầu vận hành.\n\n#### Phù hợp nhất với:\n\nDN xuất nhập khẩu, DN thương mại, nhà phân phối,… XEM THÊM\n\n## Dịch Vụ Của Chúng Tôi\n\nCung cấp các giải pháp cho thuê kho lưu trữ đa dạng, hiện đại và linh hoạt, phù hợp với mọi quy mô doanh nghiệp.\n- Kho Phân Phối\n- Kho Mini\n- Kho Mát\n- Kho Tự Quản\n\n#### Kho Phân Phối\n\n### Dịch Vụ Kho Phân Phối\n\nTối ưu chi phí theo lượng hàng thực tế Xuất nhập nhanh trong vòng 15 phút Kho xây mới 100%, hạ tầng hiện đại Quản lý từ A – Z bằng Smartlog Tối ưu chi phí theo lượng hàng thực tế Xuất nhập nhanh trong vòng 15 phút Kho xây mới 100%, hạ tầng hiện đại Quản lý từ A – Z bằng Smartlog\n\n#### Kho Mini\n\n### Dịch Vụ Kho Mini (Tự Quản)\n\nCho thuê chỉ từ 1m2, linh hoạt tăng giảm theo nhu cầu thực tế Hệ thống bảo mật 4 lớp hiện đại Cho thuê ngắn hạn theo tháng hoặc dài hạn nhiều năm Hệ thống kho ngay trung tâm, thuận tiện truy cập 24/7 Cho thuê chỉ từ 1m2, linh hoạt tăng giảm theo nhu cầu thực tế Hệ thống bảo mật 4 lớp hiện đại Cho thuê ngắn hạn theo tháng hoặc dài hạn nhiều năm Hệ thống kho ngay trung tâm, thuận tiện truy cập 24/7\n\n#### Kho Mát\n\n### Dịch Vụ Kho Mát\n\nDuy trì ổn định 18°C – 25°C Ngăn chặn tuyệt đối nấm mốc và biến đổi lý hóa Hệ thống điện công suất lớn, không gián đoạn nhiệt độ Đáp ứng điều kiện lưu trữ nghiêm ngặt cho hàng dược phẩm, mỹ phẩm và thực phẩm Duy trì ổn định 18°C – 25°C Ngăn chặn tuyệt đối nấm mốc và biến đổi lý hóa Hệ thống điện công suất lớn, không gián đoạn nhiệt độ Đáp ứng điều kiện lưu trữ nghiêm ngặt cho hàng dược phẩm, mỹ phẩm và thực phẩm\n\n#### Kho Tự Quản\n\n### Dịch Vụ Kho Tự Quản\n\nChủ động 100% trong việc sắp xếp và điều phối hàng Trần cao, sàn chịu lực, xe tải vào tận cửa kho Trục đường huyết mạch, kết nối nhanh trung tâm, đi tỉnh Đầy đủ giấy phép, tiêu chuẩn PCCC, đảm bảo vận hành Chủ động 100% trong việc sắp xếp và điều phối hàng Trần cao, sàn chịu lực, xe tải vào tận cửa kho Trục đường huyết mạch, kết nối nhanh trung tâm, đi tỉnh Đầy đủ giấy phép, tiêu chuẩn PCCC, đảm bảo vận hành"
+}

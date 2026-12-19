@@ -1,0 +1,35 @@
+{
+  "stage2_scope_clean": true,
+  "historical_tables": {
+    "historical_customers.csv": {
+      "rows": 220
+    },
+    "historical_operations.csv": {
+      "rows": 1233,
+      "delay_positive_rate": 0.3017,
+      "date_min": "2025-11-03",
+      "date_max": "2026-12-11"
+    },
+    "historical_payments.csv": {
+      "rows": 1785,
+      "non_cancelled_rows": 1696,
+      "overdue_positive_rate": 0.2005,
+      "date_min": "2025-11-07",
+      "date_max": "2026-11-27"
+    },
+    "historical_warehouse_adjustments.csv": {
+      "rows": 1064,
+      "adjustment_rows": 138,
+      "anomaly_positive_rate": 0.2246
+    }
+  },
+  "stage2_eval_sets": {
+    "sri_requests_eval.json": 120,
+    "oka_qa_eval.json": 84,
+    "idp_documents_eval": 120,
+    "idp_checklists": 50,
+    "idp_summaries": 50,
+    "incidents_complaints_eval.json": 60,
+    "maa_nlq_eval.json": 64
+  }
+}

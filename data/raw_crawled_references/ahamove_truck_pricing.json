@@ -1,0 +1,181 @@
+{
+  "id": "ahamove_truck_pricing",
+  "provider": "Ahamove (Thông tin xe tải/van)",
+  "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+  "srs_mapping": [
+    "POL-TRN-001",
+    "GUIDE-PUB-001"
+  ],
+  "source_url": "https://ahamove.com/thong-tin-bang-gia-chiet-khau-cua-dich-vu-xe-ba-gac-ban-tai-xe-tai-tai-van",
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "title": "THÔNG TIN, BẢNG GIÁ & CHIẾT KHẤU CỦA DỊCH VỤ XE BA GÁC, BÁN TẢI, XE TẢI & TẢI VAN W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS W3.CSS",
+  "block_count": 41,
+  "char_count": 4763,
+  "structured_blocks": [
+    {
+      "tag": "h1",
+      "text": "THÔNG TIN, BẢNG GIÁ & CHIẾT KHẤU CỦA DỊCH VỤ XE BA GÁC, BÁN TẢI, XE TẢI & TẢI VAN"
+    },
+    {
+      "tag": "p",
+      "text": "Ahamove xin trân trọng được gửi đến Quý Đối tác chi tiết về thông tin, bảng giá và chiết khấu của dịch vụ XE 3/4 BÁNH AHAMOVE ."
+    },
+    {
+      "tag": "h3",
+      "text": "1. Thông tin dịch vụ & chiết khấu"
+    },
+    {
+      "tag": "p",
+      "text": "Thông tin chi tiết"
+    },
+    {
+      "tag": "p",
+      "text": "KHU VỰC HOẠT ĐỘNG: + Các tỉnh lân cận: Bình Dương, Đồng nai, Long An, Bắc Ninh,..."
+    },
+    {
+      "tag": "h3",
+      "text": "2. Quy trình giao hàng của Ba gác, Tải, Bán tải và Tải Van"
+    },
+    {
+      "tag": "p",
+      "text": "Xe Tai của Ahamove"
+    },
+    {
+      "tag": "h3",
+      "text": "3. Lưu ý quan trọng"
+    },
+    {
+      "tag": "p",
+      "text": "(1) LƯU Ý VỀ QUY ĐỊNH LIÊN LẠC"
+    },
+    {
+      "tag": "p",
+      "text": "Nhằm nâng cao chất lượng dịch vụ, giảm thiểu khiếu nại và tạo dựng niềm tin từ khách hàng để từ đó gia tăng nhu cầu sử dụng các dịch vụ, cải thiện thu nhập cho cộng đồng Đối tác. Đối tác BẮT BUỘC thực hiện theo quy định dưới đây."
+    },
+    {
+      "tag": "p",
+      "text": "- Liên lạc với Người nhận tối thiểu 3 cuộc gọi trong vòng 15’ (Cuộc gọi đầu tiên cách cuộc gọi cuối cùng 15’) trong trường hợp không liên lạc được/Khách hàng không nghe máy. - Khi Người nhận từ chối nhận hàng cần liên lạc để báo tin với Người gửi trước khi quay về trả hàng. Trường hợp không liên lạc được cần để lại tin nhắn cho Người gửi. - Chỉ liên lạc với Khách hàng nhằm mục đích giao nhận hàng hoặc xử lý sự cố đơn hàng. - Lưu giữ lịch sử cuộc gọi tối thiểu 07 ngày để cung cấp khi được yêu cầu xử lý khiếu nại."
+    },
+    {
+      "tag": "p",
+      "text": "(2) LƯU Ý VỀ QUY ĐỊNH BẰNG CHỨNG XÁC THỰC"
+    },
+    {
+      "tag": "p",
+      "text": "(3) MỘT SỐ LƯU Ý KHÁC"
+    },
+    {
+      "tag": "p",
+      "text": "1. Đối với các Khách hàng nhỏ lẻ cần có hoá đơn. 2. Thời gian chờ lấy hàng từ 30 - 45 phút, nếu lâu hơn Đối tác vui lòng thương lượng với Khách. 3. Đối với các xe có tải trọng lớn cần lưu ý khung giờ cấm tải để tránh việc nhận đơn. 4. Công ty chỉ hỗ trợ Đối tác khi đúng và đủ giấy tờ về mặt pháp lý. 5. Trong trường hợp hàng hóa bị giam giữ bởi Quản lý Thị Trường thì chủ hàng sẽ giải quyết. 6. Trường hợp đang vận chuyển mà cơ quan chức năng giữ lại mà không có giấy tờ xe, thì Đối tác sẽ đứng ra chịu trách nhiệm. 7. Nếu khách hàng không có yêu cầu niêm phong xe tải thì Đối tác sẽ không chịu trách nhiệm về số lượng hàng hóa bên trong thùng."
+    },
+    {
+      "tag": "h3",
+      "text": "4. Bảng giá Dịch vụ SIÊU TỐC - Xe 3/4 bánh"
+    },
+    {
+      "tag": "p",
+      "text": "Xem chi tiết dịch vụ SIÊU TỐC"
+    },
+    {
+      "tag": "h3",
+      "text": "5. Bảng giá dịch vụ TIÊU CHUẨN 500kg - 5000kg"
+    },
+    {
+      "tag": "li",
+      "text": "Cho phép ghép tối đa 03 đơn hàng/chuyến đi"
+    },
+    {
+      "tag": "li",
+      "text": "Đối tác tuân thủ thời gian theo quy định như sau:"
+    },
+    {
+      "tag": "p",
+      "text": "*Lưu ý: Bảng giá chưa bao gồm các phi phí phát sinh như phí cầu đường, chành xe,…"
+    },
+    {
+      "tag": "h3",
+      "text": "6. Thông tin dịch vụ 4H - Xe tải"
+    },
+    {
+      "tag": "li",
+      "text": "Khu vực áp dụng: TP. Hồ Chí Minh và Hà Nội"
+    },
+    {
+      "tag": "li",
+      "text": "Cho phép ghép tối đa 03 đơn hàng/chuyến đi"
+    },
+    {
+      "tag": "li",
+      "text": "Thời gian giao hàng: Tối đa 05 tiếng (kể từ lúc nhận đơn)"
+    },
+    {
+      "tag": "p",
+      "text": "* Lưu ý: Bảng giá chưa bao gồm các phi phí phát sinh như phí cầu đường, chành xe,…"
+    },
+    {
+      "tag": "h3",
+      "text": "7. Thông tin dịch vụ đi kèm"
+    },
+    {
+      "tag": "h4",
+      "text": "* Dịch vụ kèm theo"
+    },
+    {
+      "tag": "li",
+      "text": "Tất cả phí dịch vụ kèm theo đã được cộng vào tổng phí khi khách hàng đặt kèm, vì thế Đối tác KHÔNG thêm thu phí này."
+    },
+    {
+      "tag": "p",
+      "text": "Xem chi tiết về dịch vụ KÈM THEO"
+    },
+    {
+      "tag": "p",
+      "text": "1. Quay lại điểm lấy hàng : - Sau khi Đối tác hoàn thành giao hàng đến Người nhận, vui lòng quay lại điểm Người gửi để giao/trả hàng theo yêu cầu (đơn hàng đi 2 chiều). - Trường hợp không thực hiện quay lại, Ahamove sẽ áp dụng Chế tài xử lý theo quy định đảm bảo chất lượng tài xế. 2. Hỗ trợ tài xế : Khách hàng hỗ trợ thêm phí cho Đối tác (phần hỗ trợ sẽ được cộng vào tổng phí đơn hàng, nên Đối tác không cần thu thêm từ Khách hàng) 3. Chứng từ điện tử : - Là tính năng giúp Khách hàng theo dõi việc xác thực chứng từ sau hoàn thành đơn hàng. - Bác tài vui lòng chụp hình chứng từ có đầy đủ chữ ký khách hàng hoặc biên nhận để xác minh đã thực hiện giao hàng. - Ahamove không yêu cầu hoàn trả bản cứng. 4. Phí chờ : - Chờ tối đa 15 phút tính từ thời điểm đến vị trí lấy hàng đối với dịch vụ Tiết kiệm 100Kg - 200Kg - 300Kg và 4H . - Chờ tối đa 30 phút tính từ thời điểm đến vị trí lấy hàng đối với các dịch vụ vận chuyển 3-4 Bánh còn lại . - Bắt đầu tính PHÍ CHỜ nếu vượt thời gian chờ tối đa của từng dịch vụ. Cụ thể: Cộng thêm 60,000 vnđ/giờ cho tất cả dịch vụ Đối tác lưu ý : Tất cả các phí dịch vụ kèm theo sẽ được hiển thị chi tiết trên đơn hàng và cộng vào tổng phí. Đối tác TUYỆT ĐỐI KHÔNG THU THÊM TIỀN từ Khách hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Thông tin về dịch vụ Bốc xếp"
+    },
+    {
+      "tag": "p",
+      "text": "*Lưu ý: Trong quá trình thực hiện đơn hàng, nếu có Phí dịch vụ phát sinh, Đối tác vui lòng gửi yêu cầu phát sinh theo hương dẫn tại để được Ahamove hỗ trợ:"
+    },
+    {
+      "tag": "p",
+      "text": "Hướng dẫn gửi yêu cầu PHÍ PHÁT SINH"
+    },
+    {
+      "tag": "h4",
+      "text": "* Dịch vụ chuyển nhà"
+    },
+    {
+      "tag": "li",
+      "text": "Áp dụng cho dịch vụ SIÊU TỐC"
+    },
+    {
+      "tag": "p",
+      "text": "Thông tin chi tiết"
+    },
+    {
+      "tag": "li",
+      "text": "Địa hình vận chuyển: Không quá 1 tầng/ lầu tại 2 chiều. Khu vực nhận/giao hàng là khu vực không cấm dừng đỗ phương tiện."
+    },
+    {
+      "tag": "li",
+      "text": "Khoảng cách luân chuyển đồ lên/xuống tới nhà dưới 100m"
+    },
+    {
+      "tag": "li",
+      "text": "Đồ dùng đã được đóng gói hoặc đã được tháo lắp (giường tủ, bàn ghế, tủ lạnh, máy giặt, điều hòa)"
+    },
+    {
+      "tag": "li",
+      "text": "Không phát sinh dịch vụ đóng gói hoặc tháo lắp thiết bị"
+    },
+    {
+      "tag": "p",
+      "text": "Nếu cần hỗ trợ về các vấn đề khác, Quý Đối tác vui lòng yêu cầu trợ giúp tại mục Tài khoản > Tổng đài hỗ trợ > Trò chuyện ngay trên ứng dụng Tài xế Aha."
+    }
+  ],
+  "full_markdown": "# THÔNG TIN, BẢNG GIÁ & CHIẾT KHẤU CỦA DỊCH VỤ XE BA GÁC, BÁN TẢI, XE TẢI & TẢI VAN\n\nAhamove xin trân trọng được gửi đến Quý Đối tác chi tiết về thông tin, bảng giá và chiết khấu của dịch vụ XE 3/4 BÁNH AHAMOVE .\n\n### 1. Thông tin dịch vụ & chiết khấu\n\nThông tin chi tiết\nKHU VỰC HOẠT ĐỘNG: + Các tỉnh lân cận: Bình Dương, Đồng nai, Long An, Bắc Ninh,...\n\n### 2. Quy trình giao hàng của Ba gác, Tải, Bán tải và Tải Van\n\nXe Tai của Ahamove\n\n### 3. Lưu ý quan trọng\n\n(1) LƯU Ý VỀ QUY ĐỊNH LIÊN LẠC\nNhằm nâng cao chất lượng dịch vụ, giảm thiểu khiếu nại và tạo dựng niềm tin từ khách hàng để từ đó gia tăng nhu cầu sử dụng các dịch vụ, cải thiện thu nhập cho cộng đồng Đối tác. Đối tác BẮT BUỘC thực hiện theo quy định dưới đây.\n- Liên lạc với Người nhận tối thiểu 3 cuộc gọi trong vòng 15’ (Cuộc gọi đầu tiên cách cuộc gọi cuối cùng 15’) trong trường hợp không liên lạc được/Khách hàng không nghe máy. - Khi Người nhận từ chối nhận hàng cần liên lạc để báo tin với Người gửi trước khi quay về trả hàng. Trường hợp không liên lạc được cần để lại tin nhắn cho Người gửi. - Chỉ liên lạc với Khách hàng nhằm mục đích giao nhận hàng hoặc xử lý sự cố đơn hàng. - Lưu giữ lịch sử cuộc gọi tối thiểu 07 ngày để cung cấp khi được yêu cầu xử lý khiếu nại.\n(2) LƯU Ý VỀ QUY ĐỊNH BẰNG CHỨNG XÁC THỰC\n(3) MỘT SỐ LƯU Ý KHÁC\n1. Đối với các Khách hàng nhỏ lẻ cần có hoá đơn. 2. Thời gian chờ lấy hàng từ 30 - 45 phút, nếu lâu hơn Đối tác vui lòng thương lượng với Khách. 3. Đối với các xe có tải trọng lớn cần lưu ý khung giờ cấm tải để tránh việc nhận đơn. 4. Công ty chỉ hỗ trợ Đối tác khi đúng và đủ giấy tờ về mặt pháp lý. 5. Trong trường hợp hàng hóa bị giam giữ bởi Quản lý Thị Trường thì chủ hàng sẽ giải quyết. 6. Trường hợp đang vận chuyển mà cơ quan chức năng giữ lại mà không có giấy tờ xe, thì Đối tác sẽ đứng ra chịu trách nhiệm. 7. Nếu khách hàng không có yêu cầu niêm phong xe tải thì Đối tác sẽ không chịu trách nhiệm về số lượng hàng hóa bên trong thùng.\n\n### 4. Bảng giá Dịch vụ SIÊU TỐC - Xe 3/4 bánh\n\nXem chi tiết dịch vụ SIÊU TỐC\n\n### 5. Bảng giá dịch vụ TIÊU CHUẨN 500kg - 5000kg\n\n- Cho phép ghép tối đa 03 đơn hàng/chuyến đi\n- Đối tác tuân thủ thời gian theo quy định như sau:\n*Lưu ý: Bảng giá chưa bao gồm các phi phí phát sinh như phí cầu đường, chành xe,…\n\n### 6. Thông tin dịch vụ 4H - Xe tải\n\n- Khu vực áp dụng: TP. Hồ Chí Minh và Hà Nội\n- Cho phép ghép tối đa 03 đơn hàng/chuyến đi\n- Thời gian giao hàng: Tối đa 05 tiếng (kể từ lúc nhận đơn)\n* Lưu ý: Bảng giá chưa bao gồm các phi phí phát sinh như phí cầu đường, chành xe,…\n\n### 7. Thông tin dịch vụ đi kèm\n\n#### * Dịch vụ kèm theo\n\n- Tất cả phí dịch vụ kèm theo đã được cộng vào tổng phí khi khách hàng đặt kèm, vì thế Đối tác KHÔNG thêm thu phí này.\nXem chi tiết về dịch vụ KÈM THEO\n1. Quay lại điểm lấy hàng : - Sau khi Đối tác hoàn thành giao hàng đến Người nhận, vui lòng quay lại điểm Người gửi để giao/trả hàng theo yêu cầu (đơn hàng đi 2 chiều). - Trường hợp không thực hiện quay lại, Ahamove sẽ áp dụng Chế tài xử lý theo quy định đảm bảo chất lượng tài xế. 2. Hỗ trợ tài xế : Khách hàng hỗ trợ thêm phí cho Đối tác (phần hỗ trợ sẽ được cộng vào tổng phí đơn hàng, nên Đối tác không cần thu thêm từ Khách hàng) 3. Chứng từ điện tử : - Là tính năng giúp Khách hàng theo dõi việc xác thực chứng từ sau hoàn thành đơn hàng. - Bác tài vui lòng chụp hình chứng từ có đầy đủ chữ ký khách hàng hoặc biên nhận để xác minh đã thực hiện giao hàng. - Ahamove không yêu cầu hoàn trả bản cứng. 4. Phí chờ : - Chờ tối đa 15 phút tính từ thời điểm đến vị trí lấy hàng đối với dịch vụ Tiết kiệm 100Kg - 200Kg - 300Kg và 4H . - Chờ tối đa 30 phút tính từ thời điểm đến vị trí lấy hàng đối với các dịch vụ vận chuyển 3-4 Bánh còn lại . - Bắt đầu tính PHÍ CHỜ nếu vượt thời gian chờ tối đa của từng dịch vụ. Cụ thể: Cộng thêm 60,000 vnđ/giờ cho tất cả dịch vụ Đối tác lưu ý : Tất cả các phí dịch vụ kèm theo sẽ được hiển thị chi tiết trên đơn hàng và cộng vào tổng phí. Đối tác TUYỆT ĐỐI KHÔNG THU THÊM TIỀN từ Khách hàng.\nThông tin về dịch vụ Bốc xếp\n*Lưu ý: Trong quá trình thực hiện đơn hàng, nếu có Phí dịch vụ phát sinh, Đối tác vui lòng gửi yêu cầu phát sinh theo hương dẫn tại để được Ahamove hỗ trợ:\nHướng dẫn gửi yêu cầu PHÍ PHÁT SINH\n\n#### * Dịch vụ chuyển nhà\n\n- Áp dụng cho dịch vụ SIÊU TỐC\nThông tin chi tiết\n- Địa hình vận chuyển: Không quá 1 tầng/ lầu tại 2 chiều. Khu vực nhận/giao hàng là khu vực không cấm dừng đỗ phương tiện.\n- Khoảng cách luân chuyển đồ lên/xuống tới nhà dưới 100m\n- Đồ dùng đã được đóng gói hoặc đã được tháo lắp (giường tủ, bàn ghế, tủ lạnh, máy giặt, điều hòa)\n- Không phát sinh dịch vụ đóng gói hoặc tháo lắp thiết bị\nNếu cần hỗ trợ về các vấn đề khác, Quý Đối tác vui lòng yêu cầu trợ giúp tại mục Tài khoản > Tổng đài hỗ trợ > Trò chuyện ngay trên ứng dụng Tài xế Aha."
+}

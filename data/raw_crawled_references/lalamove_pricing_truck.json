@@ -1,0 +1,4154 @@
+{
+  "id": "lalamove_pricing_truck",
+  "provider": "Lalamove Vietnam",
+  "domain_group": "FREIGHT_TRUCK_SURCHARGE",
+  "srs_mapping": [
+    "POL-TRN-001",
+    "SAL-08",
+    "GUIDE-PUB-001"
+  ],
+  "source_url": "https://www.lalamove.com/vi-vn/bang-gia-giao-hang",
+  "crawled_at": "2026-11-23T06:40:18.850309+00:00",
+  "title": "Bảng Giá Giao Hàng và Di Chuyển Lalamove Follow us on Facebook Follow us on Instagram Follow us on Youtube",
+  "block_count": 1034,
+  "char_count": 59419,
+  "structured_blocks": [
+    {
+      "tag": "h1",
+      "text": "Bảng giá Giao hàng & Di chuyển Lalamove"
+    },
+    {
+      "tag": "h2",
+      "text": "Giao Hàng:"
+    },
+    {
+      "tag": "p",
+      "text": "Bạn đang ở: TP. Hồ Chí Minh & KV Lân Cận (Đồng Nai, Vũng Tàu & Bình Dương cũ) Cần Thơ & ĐBSCL (Tây Ninh, Cà Mau) Đà Nẵng & KV Miền Trung (Thanh Hóa, Huế, Lâm Đồng) Hà Nội & KV Lân Cận (Bắc Ninh, Hải Phòng, Hưng Yên, Ninh Bình) Thái Nguyên & KV Bắc Bộ (Tuyên Quang, Lào Cai) TITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Trọng lượng"
+    },
+    {
+      "tag": "p",
+      "text": "30kg"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "50cm x 40cm x 50cm"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "14,688đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+4,320đ/km (2-10km)"
+    },
+    {
+      "tag": "p",
+      "text": "+4,212đ/km (10-20km)"
+    },
+    {
+      "tag": "p",
+      "text": "+4,104đ/km (>20km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe máy có baga Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Trọng lượng"
+    },
+    {
+      "tag": "p",
+      "text": "50kg"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "60cm x 50cm x 60cm"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "14,688đ"
+    },
+    {
+      "tag": "p",
+      "text": "Baga +10,800đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+4,320đ/km (2-10km) +4,212đ/km (10-20km) +4,104đ/km (>20km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "TITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Trọng lượng"
+    },
+    {
+      "tag": "p",
+      "text": "30kg"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "40cm x 40cm x 40cm"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "12,096đ/3km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+5,400đ/km (3-7km) +3,780đ/km (7-10km) +3,456đ/km (10-15km) +3,456đ/km (15-20km) +3,456đ/km (20-30km) +3,348đ/km (>30km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe máy có baga Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Trọng lượng"
+    },
+    {
+      "tag": "p",
+      "text": "50kg"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "60cm x 50cm x 60cm"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "12,096đ/3km Baga +10,800đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+5,400đ/km (3-7km) +3,780đ/km (7-10km) +3,456đ/km (10-15km) +3,456đ/km (15-20km) +3,456đ/km (20-30km) +3,348đ/km (>30km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "TITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Trọng lượng"
+    },
+    {
+      "tag": "p",
+      "text": "30kg"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "40cm x 40cm x 40cm"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "12,960đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+5,940đ/km (0-3km) +4,536đ/km (3-7km) +4,536đ/km (7-10km) +4,536đ/km (10-15km) +4,536đ/km (15-20km) +4,536đ/km (20-30km) +4,536đ/km (>30km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "TITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Trọng lượng"
+    },
+    {
+      "tag": "p",
+      "text": "30kg"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "40cm x 40cm x 40cm"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "12,960đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+5,940đ/km (3-7km) +5,184đ/km (7-10km) +4,860đ/km (10-15km) +4,536đ/km (15-20km) +4,536đ/km (20-30km) +4,320đ/km (>30km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe máy có baga Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Trọng lượng"
+    },
+    {
+      "tag": "p",
+      "text": "50kg"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "60cm x 50cm x 60cm"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "12,960đ"
+    },
+    {
+      "tag": "p",
+      "text": "Baga +10,800đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+5,940đ/km (3-7km) +5,184đ/km (7-10km) +4,860đ/km (10-15km) +4,536đ/km (15-20km) +4,536đ/km (20-30km) +4,320đ/km (>30km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "TITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Trọng lượng"
+    },
+    {
+      "tag": "p",
+      "text": "30kg"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "40cm x 40cm x 40cm"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "10,692đ/3km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+4,320đ/km (3-7km) +4,320đ/km (7-10km) +4,212đ/km (10-15km) +4,212đ/km (15-20km) +4,212đ/km (20-30km) +4,212đ/km (>30km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Bạn đang ở: TP. Hồ Chí Minh & KV Lân Cận (Đồng Nai, Vũng Tàu & Bình Dương Cũ) Cần Thơ & ĐBSCL (Tây Ninh, Cà Mau) Đà Nẵng & KV Miền Trung (Thanh Hóa, Huế, Lâm Đồng) Hà Nội & KV Lân Cận (Bắc Ninh, Hải Phòng, Hưng Yên, Ninh Bình) Thái Nguyên & KV Bắc Bộ (Tuyên Quang, Lào Cai) TITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Xe van - tải trọn gói Lưu ý Xe bán tải Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app)"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "140cm x 150cm x 50cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "141,340đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,688đ/km (0-5km) +8,694đ/km (5-10km) +8,694đ/km (10-15km) +6,458đ/km (15-20km) +6,210đ/km (20-30km) +6,210đ/km (30-40km) +5,886đ/km (40-50km) +5,180đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "170cm x 120cm x 120cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "111,780đ/5km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+10,800đ/km (5-10km) +7,560đ/km (10-15km) +5,940đ/km (15-20km) +5,616đ/km (20-30km) +5,400đ/km (30-50km) +4,860đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "756,000đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 120cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "3 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "118,487đ/5km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+11,448đ/km (5-10km) +8,014đ/km (10-15km) +6,296đ/km (15-20km) +5,953đ/km (20-30km) +5,724đ/km (30-40km) +6,048đ/km (40-50km) +5,443đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "810,000đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "210cm x 130cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "141,961đ/5km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+13,716đ/km (5-10km) +9,601đ/km (10-15km) +7,544đ/km (15-20km) +7,132đ/km (20-30km) +6,858đ/km (30-40km) +6,534đ/km (40-50km) +5,881đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "896,400đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "122,904đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,424đ/km (0-5km) +7,560đ/km (5-10km) +7,560đ/km (10-15km) +5,616đ/km (15-20km) +5,400đ/km (20-30km) +5,400đ/km (30-50km) +4,752đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "702,000đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "250cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "172,066đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+11,794đ/km (0-5km) +10,584đ/km (5-10km) +10,584đ/km (10-15km) +7,862đ/km (15-20km) +7,560đ/km (20-30km) +7,560đ/km (30-40km) +7,506đ/km (40-50km) +6,605đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "300cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "190,501đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+13,057đ/km (0-5km) +11,718đ/km (5-10km) +11,718đ/km (10-15km) +8,705đ/km (15-20km) +8,370đ/km (20-30km) +8,370đ/km (30-40km) +8,208đ/km (40-50km) +7,223đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "1,069,200đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1250kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "310cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "216,311đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+14,826đ/km (0-5km) +13,306đ/km (5-10km) +13,306đ/km (10-15km) +9,884đ/km (15-20km) +9,504đ/km (20-30km) +9,504đ/km (30-40km) +9,234đ/km (40-50km) +8,126đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "1,123,200đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "320cm x 160cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7.5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "247,037đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+16,932đ/km (0-5km) +15,196đ/km (5-10km) +15,196đ/km (10-15km) +11,288đ/km (15-20km) +10,854đ/km (20-30km) +10,854đ/km (30-40km) +9,828đ/km (40-50km) +8,649đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "1,231,200đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "400cm x 170cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "10 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "324,000đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+10,260đ/km (0-5km) +10,260đ/km (5-10km) +10,260đ/km (10-15km) +10,260đ/km (15-20km) +9,720đ/km (20-30km) +9,720đ/km (30-50km) +9,720đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "1,371,600đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "420cm x 180cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "11 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "424,440đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+13,441đ/km (0-5km) +13,441đ/km (5-10km) +13,441đ/km (10-15km) +13,441đ/km (15-20km) +12,733đ/km (20-30km) +12,733đ/km (30-40km) +11,372đ/km (40-50km) +11,372đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "1,630,800đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 3500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "500cm x 200cm x 190cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "19 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "563,760đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+17,852đ/km (0-5km) +17,852đ/km (5-10km) +17,852đ/km (10-15km) +17,852đ/km (15-20km) +16,913đ/km (20-30km) +16,913đ/km (30-40km) +15,066đ/km (40-50km) +15,066đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "2,192,400đ/ 3 giờ"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 5000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "600cm x 220cm x 220cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "29 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "683,640đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+21,649đ/km (0-5km) +21,649đ/km (5-10km) +21,649đ/km (10-15km) +21,649đ/km (15-20km) +20,509đ/km (20-30km) +20,509đ/km (30-40km) +18,565đ/km (40-50km) +18,565đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 8000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "700cm x 230cm x 220cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "35 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "1,069,200đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+33,858đ/km (0-5km) +33,858đ/km (5-10km) +33,858đ/km (10-15km) +33,858đ/km (15-20km) +32,076đ/km (20-30km) +32,076đ/km (30-40km) +34,020đ/km (40-50km) +34,020đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 15000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "970cm x 240cm x 250cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "58.2 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "1,924,560đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+60,944đ/km (0-5km) +60,944đ/km (5-10km) +60,944đ/km (10-15km) +60,944đ/km (15-20km) +57,737đ/km (20-30km) +57,737đ/km (30-40km) +61,236đ/km (40-50km) +61,236đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 18000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "970cm x 250cm x 260cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "63 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "2,352,240đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+74,488đ/km (0-5km) +74,488đ/km (5-10km) +74,488đ/km (10-15km) +74,488đ/km (15-20km) +70,567đ/km (20-30km) +70,567đ/km (30-40km) +74,844đ/km (40-50km) +74,844đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Xe van - tải trọn gói"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "h2",
+      "text": "Thông tin thêm"
+    },
+    {
+      "tag": "p",
+      "text": "Áp dụng tại khu vực TP.HCM & KV Lân Cận (Đồng Nai, Vũng Tàu & Bình Dương Cũ)"
+    },
+    {
+      "tag": "p",
+      "text": "Phụ phí dịch vụ Giao Hàng Nội Thành, Giao Hàng Liên Tinh, các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app."
+    },
+    {
+      "tag": "p",
+      "text": "Dịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 2,192,400đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có)."
+    },
+    {
+      "tag": "p",
+      "text": "Thời gian toàn trình: Tham khảo thêm tại đây ."
+    },
+    {
+      "tag": "p",
+      "text": "*Lưu ý về phụ phí và các dịch vụ bổ sung:"
+    },
+    {
+      "tag": "p",
+      "text": "1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App."
+    },
+    {
+      "tag": "p",
+      "text": "2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải."
+    },
+    {
+      "tag": "p",
+      "text": "3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình."
+    },
+    {
+      "tag": "p",
+      "text": "4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết."
+    },
+    {
+      "tag": "p",
+      "text": "5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm."
+    },
+    {
+      "tag": "p",
+      "text": "6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "TITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe bán tải Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "140cm x 150cm x 50cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,1 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "110,808đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,003đ/km (0-5km) +6,156đ/km (5-10km) +6,156đ/km (10-15km) +5,130đ/km (15-20km) +4,925đ/km (20-30km) +4,720đ/km (30-50km) +4,309đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "170cm x 120cm x 120cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "102,600đ/5km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+6,480đ/km (0-5km) +5,508đ/km (5-10km) +5,508đ/km (10-15km) +5,508đ/km (15-20km) +5,508đ/km (20-30km) +5,508đ/km (30-50km) +4,320đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 120cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "3 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "112,860đ/5 km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+7,128đ/km (0-5km) +6,059đ/km (5-10km) +6,059đ/km (10-15km) +6,059đ/km (15-20km) +6,059đ/km (20-30km) +6,059đ/km (30-50km) +4,752đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "210cm x 130cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "128,250đ/5 km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,100đ/km (0-5km) +6,885đ/km (5-10km) +6,885đ/km (10-15km) +6,885đ/km (15-20km) +6,885đ/km (20-30km) +6,885đ/km (30-50km) +5,400đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "116,640đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,424đ/km (0-5km) +6,480đ/km (5-10km) +6,480đ/km (10-15km) +5,400đ/km (15-20km) +5,184đ/km (20-30km) +4,968đ/km (30-50km) +4,536đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "250cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "139,968đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+10,109đ/km (0-5km) +7,776đ/km (5-10km) +7,776đ/km (10-15km) +6,480đ/km (15-20km) +6,221đ/km (20-30km) +5,962đ/km (30-50km) +5,443đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "300cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "151,632đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+10,951đ/km (0-5km) +8,424đ/km (5-10km) +8,424đ/km (10-15km) +7,020đ/km (15-20km) +6,739đ/km (20-30km) +6,458đ/km (30-50km) +5,897đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1250kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "310cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "157,464đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+11,372đ/km (0-5km) +8,748đ/km (5-10km) +8,748đ/km (10-15km) +7,290đ/km (15-20km) +6,998đ/km (20-30km) +6,707đ/km (30-50km) +6,124đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "320cm x 160cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7.5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "186,624đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+13,478đ/km (0-5km) +10,368đ/km (5-10km) +10,368đ/km (10-15km) +8,640đ/km (15-20km) +8,294đ/km (20-30km) +7,949đ/km (30-50km) +7,258đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "400cm x 170cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "10 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "237,600đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,936đ/km (0-5km) +9,936đ/km (5-10km) +9,936đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +8,424đ/km (30-50km) +7,776đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "420cm x 180cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "11 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "273,240đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,936đ/km (0-5km) +9,936đ/km (5-10km) +9,936đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +8,424đ/km (30-50km) +7,776đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 3500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "500cm x 200cm x 190cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "19 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "356,400đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+14,904đ/km (0-5km) +14,904đ/km (5-10km) +14,904đ/km (10-15km) +12,960đ/km (15-20km) +12,960đ/km (20-30km) +12,636đ/km (30-50km) +11,664đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 5000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "600cm x 220cm x 220cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "29 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "501,336đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+20,965đ/km (0-5km) +20,965đ/km (5-10km) +20,965đ/km (10-15km) +18,230đ/km (15-20km) +18,230đ/km (20-30km) +17,775đ/km (30-50km) +16,407đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 8000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "700cm x 230cm x 220cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "29 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "784,080đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+32,789đ/km (0-5km) +32,789đ/km (5-10km) +32,789đ/km (10-15km) +28,512đ/km (15-20km) +28,512đ/km (20-30km) +27,799đ/km (30-50km) +25,661đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "h2",
+      "text": "Thông tin thêm"
+    },
+    {
+      "tag": "p",
+      "text": "Áp dụng tại Cần Thơ & ĐBSCL (Tây Ninh, Cà Mau)"
+    },
+    {
+      "tag": "p",
+      "text": "Phụ phí dịch vụ Giao hàng Nội thành, Giao hàng Liên tinh, các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app."
+    },
+    {
+      "tag": "p",
+      "text": "Dịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 756,000đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có)."
+    },
+    {
+      "tag": "p",
+      "text": "Thời gian toàn trình: Tham khảo thêm tại đây ."
+    },
+    {
+      "tag": "p",
+      "text": "*Lưu ý về phụ phí và các dịch vụ bổ sung:"
+    },
+    {
+      "tag": "p",
+      "text": "1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App."
+    },
+    {
+      "tag": "p",
+      "text": "2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải."
+    },
+    {
+      "tag": "p",
+      "text": "3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình."
+    },
+    {
+      "tag": "p",
+      "text": "4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết."
+    },
+    {
+      "tag": "p",
+      "text": "5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm."
+    },
+    {
+      "tag": "p",
+      "text": "6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "TITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe bán tải Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "140cm x 150cm x 50cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,1 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "102,600đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,234đ/km (0-5km) +8,208đ/km (5-10km) +7,182đ/km (10-15km) +6,156đ/km (15-20km) +5,130đ/km (20-30km) +5,130đ/km (30-50km) +4,104đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "170cm x 120cm x 120cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "108,000đ/5km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,180đ/km (5-10km) +8,100đ/km (10-15km) +7,560đ/km (15-20km) +5,940đ/km (20-30km) +4,860đ/km (30-50km) +4,536đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 120cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "118,800đ/5km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+10,098đ/km (5-10km) +8,910đ/km (10-15km) +8,316đ/km (15-20km) +6,534đ/km (20-30km) +5,346đ/km (30-50km) +4,990đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "210cm x 130cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "135,000đ/5km"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+11,475đ/km (5-10km) +10,125đ/km (10-15km) +9,450đ/km (15-20km) +7,425đ/km (20-30km) +6,075đ/km (30-50km) +5,670đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "108,000đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,720đ/km (0-5km) +8,640đ/km (5-10km) +7,560đ/km (10-15km) +6,480đ/km (15-20km) +5,400đ/km (20-30km) +5,400đ/km (30-50km) +4,320đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "250cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "129,600đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,720đ/km (0-5km) +8,640đ/km (5-10km) +7,560đ/km (10-15km) +6,480đ/km (15-20km) +5,400đ/km (20-30km) +5,400đ/km (30-50km) +4,320đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "300cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "140,400đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+12,636đ/km (0-5km) +11,232đ/km (5-10km) +9,828đ/km (10-15km) +8,424đ/km (15-20km) +7,020đ/km (20-30km) +7,020đ/km (30-50km) +5,616đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1250kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "310cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "145,800đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+13,122đ/km (0-5km) +11,664đ/km (5-10km) +10,206đ/km (10-15km) +8,748đ/km (15-20km) +7,290đ/km (20-30km) +7,290đ/km (30-50km) +5,832đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "320cm x 160cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7.5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "172,800đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+15,552đ/km (0-5km) +13,824đ/km (5-10km) +12,096đ/km (10-15km) +10,368đ/km (15-20km) +8,640đ/km (20-30km) +8,640đ/km (30-50km) +6,912đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "400cm x 170cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "10 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "241,164đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,936đ/km (0-5km) +9,504đ/km (5-10km) +9,072đ/km (10-15km) +9,072đ/km (15-20km) +9,072đ/km (20-30km) +9,072đ/km (30-50km) +8,100đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "420cm x 180cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "11 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "277,339đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+11,426đ/km (0-5km) +10,930đ/km (5-10km) +10,433đ/km (10-15km) +10,433đ/km (15-20km) +10,433đ/km (20-30km) +10,433đ/km (30-50km) +9,315đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 3500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "420cm x 180cm x 180cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "13,6 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "361,746đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+14,904đ/km (0-5km) +14,256đ/km (5-10km) +13,608đ/km (10-15km) +13,608đ/km (15-20km) +13,608đ/km (20-30km) +13,608đ/km (30-50km) +12,150đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 5000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "600cm x 220cm x 220cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "29 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "508,856đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+20,965đ/km (0-5km) +20,053đ/km (5-10km) +19,142đ/km (10-15km) +19,142đ/km (15-20km) +19,142đ/km (20-30km) +19,142đ/km (30-50km) +17,091đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "h2",
+      "text": "Thông tin thêm"
+    },
+    {
+      "tag": "p",
+      "text": "Áp dụng tại Đà Nẵng & KV Miền Trung (Thanh Hóa, Huế, Lâm Đồng)"
+    },
+    {
+      "tag": "p",
+      "text": "Phụ phí dịch vụ Giao hàng Nội thành, Giao hàng Liên tinh, các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app."
+    },
+    {
+      "tag": "p",
+      "text": "Dịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 756,000đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có)."
+    },
+    {
+      "tag": "p",
+      "text": "Thời gian toàn trình: Tham khảo thêm tại đây ."
+    },
+    {
+      "tag": "p",
+      "text": "*Lưu ý về phụ phí và các dịch vụ bổ sung:"
+    },
+    {
+      "tag": "p",
+      "text": "1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App."
+    },
+    {
+      "tag": "p",
+      "text": "2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải."
+    },
+    {
+      "tag": "p",
+      "text": "3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình."
+    },
+    {
+      "tag": "p",
+      "text": "4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết."
+    },
+    {
+      "tag": "p",
+      "text": "5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm."
+    },
+    {
+      "tag": "p",
+      "text": "6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "TITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe bán tải Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "150cm x 140cm x 50cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "117,158đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,294đ/km (0-5km) +7,258đ/km (5-10km) +7,258đ/km (10-15km) +5,702đ/km (15-20km) +5,702đ/km (20-30km) +5,702đ/km (30-40km) +5,821đ/km (40-50km) +4,763đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "160cm x 120cm x 120cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "2,4 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "120,960đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+6,480đ/km (0-5km) +5,400đ/km (5-10km) +5,400đ/km (10-15km) +5,400đ/km (15-20km) +5,400đ/km (20-30km) +4,860đ/km (30-50km) +4,860đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 120cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "3 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "146,362đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+7,841đ/km (0-5km) +6,534đ/km (5-10km) +6,534đ/km (10-15km) +6,534đ/km (15-20km) +6,534đ/km (20-30km) +5,881đ/km (30-40km) +5,589đ/km (40-50km) +5,589đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "210cm x 150cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4,1 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "151,200đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,100đ/km (0-5km) +6,750đ/km (5-10km) +6,750đ/km (10-15km) +6,750đ/km (15-20km) +6,750đ/km (20-30km) +6,075đ/km (30-40km) +5,686đ/km (40-50km) +5,686đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "180cm x 120cm x 120cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "2,6 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "122,040đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,640đ/km (0-5km) +7,560đ/km (5-10km) +7,560đ/km (10-15km) +5,940đ/km (15-20km) +5,940đ/km (20-30km) +5,940đ/km (30-50km) +4,860đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "250cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "150,109đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+10,627đ/km (0-5km) +9,299đ/km (5-10km) +9,299đ/km (10-15km) +7,306đ/km (15-20km) +7,306đ/km (20-30km) +7,306đ/km (30-40km) +7,247đ/km (40-50km) +5,929đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "300cm x 160cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "6,3 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "162,313đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+11,491đ/km (0-5km) +10,055đ/km (5-10km) +10,055đ/km (10-15km) +7,900đ/km (15-20km) +7,900đ/km (20-30km) +7,900đ/km (30-40km) +8,316đ/km (40-50km) +6,804đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1250kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "310cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "175,738đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+12,442đ/km (0-5km) +10,886đ/km (5-10km) +10,886đ/km (10-15km) +8,554đ/km (15-20km) +8,554đ/km (20-30km) +8,554đ/km (30-40km) +9,088đ/km (40-50km) +7,436đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "330cm x 160cm x 150cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "8 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "197,705đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+13,997đ/km (0-5km) +12,247đ/km (5-10km) +12,247đ/km (10-15km) +9,623đ/km (15-20km) +9,623đ/km (20-30km) +9,623đ/km (30-50km) +7,873đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "350cm x 160cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "9,6 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "259,200đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+12,960đ/km (0-5km) +8,640đ/km (5-10km) +8,640đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +8,640đ/km (30-50km) +8,640đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "350cm x 170cm x 180cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "10,7 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "311,040đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+15,552đ/km (0-5km) +10,368đ/km (5-10km) +10,368đ/km (10-15km) +10,368đ/km (15-20km) +10,368đ/km (20-30km) +10,368đ/km (30-40km) +9,677đ/km (40-50km) +9,677đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 3500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "420cm x 160cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "11,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "440,640đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+22,032đ/km (0-5km) +14,688đ/km (5-10km) +14,688đ/km (10-15km) +14,688đ/km (15-20km) +14,688đ/km (20-30km) +14,688đ/km (30-40km) +12,442đ/km (40-50km) +12,442đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 5000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "600cm x 220cm x 220cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "29 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "539,136đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+26,957đ/km (0-5km) +17,971đ/km (5-10km) +17,971đ/km (10-15km) +17,971đ/km (15-20km) +17,971đ/km (20-30km) +17,971đ/km (30-40km) +15,379đ/km (40-50km) +15,379đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 8000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "700cm x 230cm x 220cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "35 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "855,360đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+42,768đ/km (0-5km) +28,512đ/km (5-10km) +28,512đ/km (10-15km) +28,512đ/km (15-20km) +28,512đ/km (20-30km) +28,512đ/km (30-40km) +30,240đ/km (40-50km) +30,240đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "h2",
+      "text": "Thông tin thêm"
+    },
+    {
+      "tag": "p",
+      "text": "Áp dụng tại Hà Nội & KV Lân Cận (Bắc Ninh, Hải Phòng, Hưng Yên, Ninh Bình)"
+    },
+    {
+      "tag": "p",
+      "text": "Phụ phí dịch vụ Giao hàng Nội thành , Giao hàng Liên tinh , các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app."
+    },
+    {
+      "tag": "p",
+      "text": "Dịch vụ Giao hàng Siêu tốc:"
+    },
+    {
+      "tag": "p",
+      "text": "- Giao Hàng Siêu Tốc Xe Máy trong 30 phút, áp dụng cho đơn giao hàng dưới 5km."
+    },
+    {
+      "tag": "p",
+      "text": "- Giao Hàng Siêu Tốc Xe Van - Tải trong 60 phút, áp dụng cho đơn giao hàng xe bán tải, xe van, xe tải đến 2000kg; dưới 10km (không áp dụng giờ cấm tải)."
+    },
+    {
+      "tag": "p",
+      "text": "* Áp dụng cho đơn giao hàng nội thành Hà Nội"
+    },
+    {
+      "tag": "p",
+      "text": "Dịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 2,192,400đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có)."
+    },
+    {
+      "tag": "p",
+      "text": "Thời gian toàn trình: Tham khảo thêm tại đây ."
+    },
+    {
+      "tag": "p",
+      "text": "*Lưu ý về phụ phí và các dịch vụ bổ sung:"
+    },
+    {
+      "tag": "p",
+      "text": "1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App."
+    },
+    {
+      "tag": "p",
+      "text": "2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải."
+    },
+    {
+      "tag": "p",
+      "text": "3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình."
+    },
+    {
+      "tag": "p",
+      "text": "4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết."
+    },
+    {
+      "tag": "p",
+      "text": "5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm."
+    },
+    {
+      "tag": "p",
+      "text": "6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "TITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe bán tải Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "140cm x 150cm x 50cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,1 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "109,679đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+7,695đ/km (0-5km) +7,695đ/km (5-10km) +6,156đ/km (10-15km) +5,130đ/km (15-20km) +5,130đ/km (20-30km) +5,130đ/km (30-50km) +4,104đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "170cm x 120cm x 120cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "100,548đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+6,480đ/km (0-5km) +6,480đ/km (5-10km) +5,616đ/km (10-15km) +5,616đ/km (15-20km) +5,400đ/km (20-30km) +5,184đ/km (30-50km) +4,536đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 120cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "3 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "110,603đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+7,128đ/km (0-5km) +7,128đ/km (5-10km) +6,178đ/km (10-15km) +6,178đ/km (15-20km) +5,940đ/km (20-30km) +5,702đ/km (30-50km) +4,990đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe van 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "210cm x 130cm x 130cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "125,685đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,100đ/km (0-5km) +8,100đ/km (5-10km) +7,020đ/km (10-15km) +7,020đ/km (15-20km) +6,750đ/km (20-30km) +6,480đ/km (30-50km) +5,670đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "190cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "1,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "115,452đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+8,100đ/km (0-5km) +8,100đ/km (5-10km) +6,480đ/km (10-15km) +5,400đ/km (15-20km) +5,400đ/km (20-30km) +5,400đ/km (30-50km) +4,320đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 750kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "250cm x 140cm x 140cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "4,5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "138,542đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,720đ/km (0-5km) +9,720đ/km (5-10km) +7,776đ/km (10-15km) +6,480đ/km (15-20km) +6,480đ/km (20-30km) +6,480đ/km (30-50km) +5,184đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "300cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "150,088đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+10,530đ/km (0-5km) +10,530đ/km (5-10km) +8,424đ/km (10-15km) +7,020đ/km (15-20km) +7,020đ/km (20-30km) +7,020đ/km (30-50km) +5,616đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1250kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "310cm x 160cm x 160cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "155,860đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+10,935đ/km (0-5km) +10,935đ/km (5-10km) +8,748đ/km (10-15km) +7,290đ/km (15-20km) +7,290đ/km (20-30km) +7,290đ/km (30-50km) +5,832đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 1500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "320cm x 160cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "7.5 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "184,723đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+12,960đ/km (0-5km) +12,960đ/km (5-10km) +10,368đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +8,640đ/km (30-50km) +6,912đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "400cm x 170cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "10 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "241,164đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+9,936đ/km (0-5km) +9,072đ/km (5-10km) +9,072đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +7,776đ/km (30-50km) +7,776đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 2500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "420cm x 180cm x 170cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "11 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "277,339đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+11,426đ/km (0-5km) +10,433đ/km (5-10km) +10,433đ/km (10-15km) +9,936đ/km (15-20km) +9,936đ/km (20-30km) +8,942đ/km (30-50km) +8,942đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 3500kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "500cm x 200cm x 190cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "19 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "361,746đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+14,904đ/km (0-5km) +13,608đ/km (5-10km) +13,608đ/km (10-15km) +12,960đ/km (15-20km) +12,960đ/km (20-30km) +11,664đ/km (30-50km) +11,664đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "Xe tải 5000kg Phí giao hàng"
+    },
+    {
+      "tag": "p",
+      "text": "Vui lòng xem giá chi tiết tại ứng dụng hoặc web app"
+    },
+    {
+      "tag": "p",
+      "text": "Kích thước"
+    },
+    {
+      "tag": "p",
+      "text": "600cm x 220cm x 220cm"
+    },
+    {
+      "tag": "p",
+      "text": "Số khối"
+    },
+    {
+      "tag": "p",
+      "text": "29 CBM"
+    },
+    {
+      "tag": "p",
+      "text": "Cước ban đầu tối thiểu"
+    },
+    {
+      "tag": "p",
+      "text": "508,856đ"
+    },
+    {
+      "tag": "p",
+      "text": "Cước phí km tiếp theo"
+    },
+    {
+      "tag": "p",
+      "text": "+20,965đ/km (0-5km) +19,142đ/km (5-10km) +19,142đ/km (10-15km) +18,230đ/km (15-20km) +18,230đ/km (20-30km) +16,407đ/km (30-50km) +16,407đ/km (>50km)"
+    },
+    {
+      "tag": "p",
+      "text": "Lưu ý"
+    },
+    {
+      "tag": "p",
+      "text": "Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "h2",
+      "text": "Thông tin thêm"
+    },
+    {
+      "tag": "p",
+      "text": "Áp dụng tại Thái Nguyên & KV Bắc Bộ (Tuyên Quang, Lào Cai)"
+    },
+    {
+      "tag": "p",
+      "text": "Phụ phí dịch vụ Giao hàng Nội thành, Giao hàng Liên tinh, các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app."
+    },
+    {
+      "tag": "p",
+      "text": "Dịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 756,000đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có)."
+    },
+    {
+      "tag": "p",
+      "text": "Thời gian toàn trình: Tham khảo thêm tại đây ."
+    },
+    {
+      "tag": "p",
+      "text": "*Lưu ý về phụ phí và các dịch vụ bổ sung:"
+    },
+    {
+      "tag": "p",
+      "text": "1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App."
+    },
+    {
+      "tag": "p",
+      "text": "2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải."
+    },
+    {
+      "tag": "p",
+      "text": "3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình."
+    },
+    {
+      "tag": "p",
+      "text": "4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết."
+    },
+    {
+      "tag": "p",
+      "text": "5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm."
+    },
+    {
+      "tag": "p",
+      "text": "6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng."
+    },
+    {
+      "tag": "p",
+      "text": "*Áp dụng từ 22/10/2026"
+    },
+    {
+      "tag": "p",
+      "text": "*Giá đã bao gồm VAT"
+    }
+  ],
+  "full_markdown": "# Bảng giá Giao hàng & Di chuyển Lalamove\n\n## Giao Hàng:\n\nBạn đang ở: TP. Hồ Chí Minh & KV Lân Cận (Đồng Nai, Vũng Tàu & Bình Dương cũ) Cần Thơ & ĐBSCL (Tây Ninh, Cà Mau) Đà Nẵng & KV Miền Trung (Thanh Hóa, Huế, Lâm Đồng) Hà Nội & KV Lân Cận (Bắc Ninh, Hải Phòng, Hưng Yên, Ninh Bình) Thái Nguyên & KV Bắc Bộ (Tuyên Quang, Lào Cai) TITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nTrọng lượng\n30kg\nKích thước\n50cm x 40cm x 50cm\nCước ban đầu tối thiểu\n14,688đ\nCước phí km tiếp theo\n+4,320đ/km (2-10km)\n+4,212đ/km (10-20km)\n+4,104đ/km (>20km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe máy có baga Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nTrọng lượng\n50kg\nKích thước\n60cm x 50cm x 60cm\nCước ban đầu tối thiểu\n14,688đ\nBaga +10,800đ\nCước phí km tiếp theo\n+4,320đ/km (2-10km) +4,212đ/km (10-20km) +4,104đ/km (>20km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nTITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nTrọng lượng\n30kg\nKích thước\n40cm x 40cm x 40cm\nCước ban đầu tối thiểu\n12,096đ/3km\nCước phí km tiếp theo\n+5,400đ/km (3-7km) +3,780đ/km (7-10km) +3,456đ/km (10-15km) +3,456đ/km (15-20km) +3,456đ/km (20-30km) +3,348đ/km (>30km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe máy có baga Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nTrọng lượng\n50kg\nKích thước\n60cm x 50cm x 60cm\nCước ban đầu tối thiểu\n12,096đ/3km Baga +10,800đ\nCước phí km tiếp theo\n+5,400đ/km (3-7km) +3,780đ/km (7-10km) +3,456đ/km (10-15km) +3,456đ/km (15-20km) +3,456đ/km (20-30km) +3,348đ/km (>30km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nTITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nTrọng lượng\n30kg\nKích thước\n40cm x 40cm x 40cm\nCước ban đầu tối thiểu\n12,960đ\nCước phí km tiếp theo\n+5,940đ/km (0-3km) +4,536đ/km (3-7km) +4,536đ/km (7-10km) +4,536đ/km (10-15km) +4,536đ/km (15-20km) +4,536đ/km (20-30km) +4,536đ/km (>30km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nTITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nTrọng lượng\n30kg\nKích thước\n40cm x 40cm x 40cm\nCước ban đầu tối thiểu\n12,960đ\nCước phí km tiếp theo\n+5,940đ/km (3-7km) +5,184đ/km (7-10km) +4,860đ/km (10-15km) +4,536đ/km (15-20km) +4,536đ/km (20-30km) +4,320đ/km (>30km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe máy có baga Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nTrọng lượng\n50kg\nKích thước\n60cm x 50cm x 60cm\nCước ban đầu tối thiểu\n12,960đ\nBaga +10,800đ\nCước phí km tiếp theo\n+5,940đ/km (3-7km) +5,184đ/km (7-10km) +4,860đ/km (10-15km) +4,536đ/km (15-20km) +4,536đ/km (20-30km) +4,320đ/km (>30km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nTITLE Phí giao hàng Trọng lượng Kích thước Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe máy Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nTrọng lượng\n30kg\nKích thước\n40cm x 40cm x 40cm\nCước ban đầu tối thiểu\n10,692đ/3km\nCước phí km tiếp theo\n+4,320đ/km (3-7km) +4,320đ/km (7-10km) +4,212đ/km (10-15km) +4,212đ/km (15-20km) +4,212đ/km (20-30km) +4,212đ/km (>30km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nBạn đang ở: TP. Hồ Chí Minh & KV Lân Cận (Đồng Nai, Vũng Tàu & Bình Dương Cũ) Cần Thơ & ĐBSCL (Tây Ninh, Cà Mau) Đà Nẵng & KV Miền Trung (Thanh Hóa, Huế, Lâm Đồng) Hà Nội & KV Lân Cận (Bắc Ninh, Hải Phòng, Hưng Yên, Ninh Bình) Thái Nguyên & KV Bắc Bộ (Tuyên Quang, Lào Cai) TITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Xe van - tải trọn gói Lưu ý Xe bán tải Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app)\nKích thước\n140cm x 150cm x 50cm\nSố khối\n1 CBM\nCước ban đầu tối thiểu\n141,340đ\nCước phí km tiếp theo\n+9,688đ/km (0-5km) +8,694đ/km (5-10km) +8,694đ/km (10-15km) +6,458đ/km (15-20km) +6,210đ/km (20-30km) +6,210đ/km (30-40km) +5,886đ/km (40-50km) +5,180đ/km (>50km)\nXe van - tải trọn gói\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n170cm x 120cm x 120cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n111,780đ/5km\nCước phí km tiếp theo\n+10,800đ/km (5-10km) +7,560đ/km (10-15km) +5,940đ/km (15-20km) +5,616đ/km (20-30km) +5,400đ/km (30-50km) +4,860đ/km (>50km)\nXe van - tải trọn gói\n756,000đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 120cm x 130cm\nSố khối\n3 CBM\nCước ban đầu tối thiểu\n118,487đ/5km\nCước phí km tiếp theo\n+11,448đ/km (5-10km) +8,014đ/km (10-15km) +6,296đ/km (15-20km) +5,953đ/km (20-30km) +5,724đ/km (30-40km) +6,048đ/km (40-50km) +5,443đ/km (>50km)\nXe van - tải trọn gói\n810,000đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n210cm x 130cm x 130cm\nSố khối\n4 CBM\nCước ban đầu tối thiểu\n141,961đ/5km\nCước phí km tiếp theo\n+13,716đ/km (5-10km) +9,601đ/km (10-15km) +7,544đ/km (15-20km) +7,132đ/km (20-30km) +6,858đ/km (30-40km) +6,534đ/km (40-50km) +5,881đ/km (>50km)\nXe van - tải trọn gói\n896,400đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 140cm x 140cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n122,904đ\nCước phí km tiếp theo\n+8,424đ/km (0-5km) +7,560đ/km (5-10km) +7,560đ/km (10-15km) +5,616đ/km (15-20km) +5,400đ/km (20-30km) +5,400đ/km (30-50km) +4,752đ/km (>50km)\nXe van - tải trọn gói\n702,000đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n250cm x 140cm x 140cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n172,066đ\nCước phí km tiếp theo\n+11,794đ/km (0-5km) +10,584đ/km (5-10km) +10,584đ/km (10-15km) +7,862đ/km (15-20km) +7,560đ/km (20-30km) +7,560đ/km (30-40km) +7,506đ/km (40-50km) +6,605đ/km (>50km)\nXe van - tải trọn gói\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n300cm x 160cm x 160cm\nSố khối\n5 CBM\nCước ban đầu tối thiểu\n190,501đ\nCước phí km tiếp theo\n+13,057đ/km (0-5km) +11,718đ/km (5-10km) +11,718đ/km (10-15km) +8,705đ/km (15-20km) +8,370đ/km (20-30km) +8,370đ/km (30-40km) +8,208đ/km (40-50km) +7,223đ/km (>50km)\nXe van - tải trọn gói\n1,069,200đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1250kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n310cm x 160cm x 160cm\nSố khối\n7 CBM\nCước ban đầu tối thiểu\n216,311đ\nCước phí km tiếp theo\n+14,826đ/km (0-5km) +13,306đ/km (5-10km) +13,306đ/km (10-15km) +9,884đ/km (15-20km) +9,504đ/km (20-30km) +9,504đ/km (30-40km) +9,234đ/km (40-50km) +8,126đ/km (>50km)\nXe van - tải trọn gói\n1,123,200đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n320cm x 160cm x 170cm\nSố khối\n7.5 CBM\nCước ban đầu tối thiểu\n247,037đ\nCước phí km tiếp theo\n+16,932đ/km (0-5km) +15,196đ/km (5-10km) +15,196đ/km (10-15km) +11,288đ/km (15-20km) +10,854đ/km (20-30km) +10,854đ/km (30-40km) +9,828đ/km (40-50km) +8,649đ/km (>50km)\nXe van - tải trọn gói\n1,231,200đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n400cm x 170cm x 170cm\nSố khối\n10 CBM\nCước ban đầu tối thiểu\n324,000đ\nCước phí km tiếp theo\n+10,260đ/km (0-5km) +10,260đ/km (5-10km) +10,260đ/km (10-15km) +10,260đ/km (15-20km) +9,720đ/km (20-30km) +9,720đ/km (30-50km) +9,720đ/km (>50km)\nXe van - tải trọn gói\n1,371,600đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n420cm x 180cm x 170cm\nSố khối\n11 CBM\nCước ban đầu tối thiểu\n424,440đ\nCước phí km tiếp theo\n+13,441đ/km (0-5km) +13,441đ/km (5-10km) +13,441đ/km (10-15km) +13,441đ/km (15-20km) +12,733đ/km (20-30km) +12,733đ/km (30-40km) +11,372đ/km (40-50km) +11,372đ/km (>50km)\nXe van - tải trọn gói\n1,630,800đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 3500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n500cm x 200cm x 190cm\nSố khối\n19 CBM\nCước ban đầu tối thiểu\n563,760đ\nCước phí km tiếp theo\n+17,852đ/km (0-5km) +17,852đ/km (5-10km) +17,852đ/km (10-15km) +17,852đ/km (15-20km) +16,913đ/km (20-30km) +16,913đ/km (30-40km) +15,066đ/km (40-50km) +15,066đ/km (>50km)\nXe van - tải trọn gói\n2,192,400đ/ 3 giờ\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 5000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n600cm x 220cm x 220cm\nSố khối\n29 CBM\nCước ban đầu tối thiểu\n683,640đ\nCước phí km tiếp theo\n+21,649đ/km (0-5km) +21,649đ/km (5-10km) +21,649đ/km (10-15km) +21,649đ/km (15-20km) +20,509đ/km (20-30km) +20,509đ/km (30-40km) +18,565đ/km (40-50km) +18,565đ/km (>50km)\nXe van - tải trọn gói\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 8000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n700cm x 230cm x 220cm\nSố khối\n35 CBM\nCước ban đầu tối thiểu\n1,069,200đ\nCước phí km tiếp theo\n+33,858đ/km (0-5km) +33,858đ/km (5-10km) +33,858đ/km (10-15km) +33,858đ/km (15-20km) +32,076đ/km (20-30km) +32,076đ/km (30-40km) +34,020đ/km (40-50km) +34,020đ/km (>50km)\nXe van - tải trọn gói\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 15000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n970cm x 240cm x 250cm\nSố khối\n58.2 CBM\nCước ban đầu tối thiểu\n1,924,560đ\nCước phí km tiếp theo\n+60,944đ/km (0-5km) +60,944đ/km (5-10km) +60,944đ/km (10-15km) +60,944đ/km (15-20km) +57,737đ/km (20-30km) +57,737đ/km (30-40km) +61,236đ/km (40-50km) +61,236đ/km (>50km)\nXe van - tải trọn gói\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 18000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n970cm x 250cm x 260cm\nSố khối\n63 CBM\nCước ban đầu tối thiểu\n2,352,240đ\nCước phí km tiếp theo\n+74,488đ/km (0-5km) +74,488đ/km (5-10km) +74,488đ/km (10-15km) +74,488đ/km (15-20km) +70,567đ/km (20-30km) +70,567đ/km (30-40km) +74,844đ/km (40-50km) +74,844đ/km (>50km)\nXe van - tải trọn gói\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\n\n## Thông tin thêm\n\nÁp dụng tại khu vực TP.HCM & KV Lân Cận (Đồng Nai, Vũng Tàu & Bình Dương Cũ)\nPhụ phí dịch vụ Giao Hàng Nội Thành, Giao Hàng Liên Tinh, các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app.\nDịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 2,192,400đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có).\nThời gian toàn trình: Tham khảo thêm tại đây .\n*Lưu ý về phụ phí và các dịch vụ bổ sung:\n1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App.\n2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải.\n3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình.\n4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết.\n5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm.\n6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nTITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe bán tải Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n140cm x 150cm x 50cm\nSố khối\n1,1 CBM\nCước ban đầu tối thiểu\n110,808đ\nCước phí km tiếp theo\n+8,003đ/km (0-5km) +6,156đ/km (5-10km) +6,156đ/km (10-15km) +5,130đ/km (15-20km) +4,925đ/km (20-30km) +4,720đ/km (30-50km) +4,309đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n170cm x 120cm x 120cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n102,600đ/5km\nCước phí km tiếp theo\n+6,480đ/km (0-5km) +5,508đ/km (5-10km) +5,508đ/km (10-15km) +5,508đ/km (15-20km) +5,508đ/km (20-30km) +5,508đ/km (30-50km) +4,320đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 120cm x 130cm\nSố khối\n3 CBM\nCước ban đầu tối thiểu\n112,860đ/5 km\nCước phí km tiếp theo\n+7,128đ/km (0-5km) +6,059đ/km (5-10km) +6,059đ/km (10-15km) +6,059đ/km (15-20km) +6,059đ/km (20-30km) +6,059đ/km (30-50km) +4,752đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n210cm x 130cm x 130cm\nSố khối\n4 CBM\nCước ban đầu tối thiểu\n128,250đ/5 km\nCước phí km tiếp theo\n+8,100đ/km (0-5km) +6,885đ/km (5-10km) +6,885đ/km (10-15km) +6,885đ/km (15-20km) +6,885đ/km (20-30km) +6,885đ/km (30-50km) +5,400đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 140cm x 140cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n116,640đ\nCước phí km tiếp theo\n+8,424đ/km (0-5km) +6,480đ/km (5-10km) +6,480đ/km (10-15km) +5,400đ/km (15-20km) +5,184đ/km (20-30km) +4,968đ/km (30-50km) +4,536đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n250cm x 140cm x 140cm\nSố khối\n4,5 CBM\nCước ban đầu tối thiểu\n139,968đ\nCước phí km tiếp theo\n+10,109đ/km (0-5km) +7,776đ/km (5-10km) +7,776đ/km (10-15km) +6,480đ/km (15-20km) +6,221đ/km (20-30km) +5,962đ/km (30-50km) +5,443đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n300cm x 160cm x 160cm\nSố khối\n5 CBM\nCước ban đầu tối thiểu\n151,632đ\nCước phí km tiếp theo\n+10,951đ/km (0-5km) +8,424đ/km (5-10km) +8,424đ/km (10-15km) +7,020đ/km (15-20km) +6,739đ/km (20-30km) +6,458đ/km (30-50km) +5,897đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1250kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n310cm x 160cm x 160cm\nSố khối\n7 CBM\nCước ban đầu tối thiểu\n157,464đ\nCước phí km tiếp theo\n+11,372đ/km (0-5km) +8,748đ/km (5-10km) +8,748đ/km (10-15km) +7,290đ/km (15-20km) +6,998đ/km (20-30km) +6,707đ/km (30-50km) +6,124đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n320cm x 160cm x 170cm\nSố khối\n7.5 CBM\nCước ban đầu tối thiểu\n186,624đ\nCước phí km tiếp theo\n+13,478đ/km (0-5km) +10,368đ/km (5-10km) +10,368đ/km (10-15km) +8,640đ/km (15-20km) +8,294đ/km (20-30km) +7,949đ/km (30-50km) +7,258đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n400cm x 170cm x 170cm\nSố khối\n10 CBM\nCước ban đầu tối thiểu\n237,600đ\nCước phí km tiếp theo\n+9,936đ/km (0-5km) +9,936đ/km (5-10km) +9,936đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +8,424đ/km (30-50km) +7,776đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n420cm x 180cm x 170cm\nSố khối\n11 CBM\nCước ban đầu tối thiểu\n273,240đ\nCước phí km tiếp theo\n+9,936đ/km (0-5km) +9,936đ/km (5-10km) +9,936đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +8,424đ/km (30-50km) +7,776đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 3500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n500cm x 200cm x 190cm\nSố khối\n19 CBM\nCước ban đầu tối thiểu\n356,400đ\nCước phí km tiếp theo\n+14,904đ/km (0-5km) +14,904đ/km (5-10km) +14,904đ/km (10-15km) +12,960đ/km (15-20km) +12,960đ/km (20-30km) +12,636đ/km (30-50km) +11,664đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 5000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n600cm x 220cm x 220cm\nSố khối\n29 CBM\nCước ban đầu tối thiểu\n501,336đ\nCước phí km tiếp theo\n+20,965đ/km (0-5km) +20,965đ/km (5-10km) +20,965đ/km (10-15km) +18,230đ/km (15-20km) +18,230đ/km (20-30km) +17,775đ/km (30-50km) +16,407đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 8000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n700cm x 230cm x 220cm\nSố khối\n29 CBM\nCước ban đầu tối thiểu\n784,080đ\nCước phí km tiếp theo\n+32,789đ/km (0-5km) +32,789đ/km (5-10km) +32,789đ/km (10-15km) +28,512đ/km (15-20km) +28,512đ/km (20-30km) +27,799đ/km (30-50km) +25,661đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\n\n## Thông tin thêm\n\nÁp dụng tại Cần Thơ & ĐBSCL (Tây Ninh, Cà Mau)\nPhụ phí dịch vụ Giao hàng Nội thành, Giao hàng Liên tinh, các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app.\nDịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 756,000đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có).\nThời gian toàn trình: Tham khảo thêm tại đây .\n*Lưu ý về phụ phí và các dịch vụ bổ sung:\n1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App.\n2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải.\n3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình.\n4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết.\n5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm.\n6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nTITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe bán tải Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n140cm x 150cm x 50cm\nSố khối\n1,1 CBM\nCước ban đầu tối thiểu\n102,600đ\nCước phí km tiếp theo\n+9,234đ/km (0-5km) +8,208đ/km (5-10km) +7,182đ/km (10-15km) +6,156đ/km (15-20km) +5,130đ/km (20-30km) +5,130đ/km (30-50km) +4,104đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n170cm x 120cm x 120cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n108,000đ/5km\nCước phí km tiếp theo\n+9,180đ/km (5-10km) +8,100đ/km (10-15km) +7,560đ/km (15-20km) +5,940đ/km (20-30km) +4,860đ/km (30-50km) +4,536đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 120cm x 130cm\nSố khối\n4,5 CBM\nCước ban đầu tối thiểu\n118,800đ/5km\nCước phí km tiếp theo\n+10,098đ/km (5-10km) +8,910đ/km (10-15km) +8,316đ/km (15-20km) +6,534đ/km (20-30km) +5,346đ/km (30-50km) +4,990đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n210cm x 130cm x 130cm\nSố khối\n4 CBM\nCước ban đầu tối thiểu\n135,000đ/5km\nCước phí km tiếp theo\n+11,475đ/km (5-10km) +10,125đ/km (10-15km) +9,450đ/km (15-20km) +7,425đ/km (20-30km) +6,075đ/km (30-50km) +5,670đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 140cm x 140cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n108,000đ\nCước phí km tiếp theo\n+9,720đ/km (0-5km) +8,640đ/km (5-10km) +7,560đ/km (10-15km) +6,480đ/km (15-20km) +5,400đ/km (20-30km) +5,400đ/km (30-50km) +4,320đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n250cm x 140cm x 140cm\nSố khối\n4,5 CBM\nCước ban đầu tối thiểu\n129,600đ\nCước phí km tiếp theo\n+9,720đ/km (0-5km) +8,640đ/km (5-10km) +7,560đ/km (10-15km) +6,480đ/km (15-20km) +5,400đ/km (20-30km) +5,400đ/km (30-50km) +4,320đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n300cm x 160cm x 160cm\nSố khối\n5 CBM\nCước ban đầu tối thiểu\n140,400đ\nCước phí km tiếp theo\n+12,636đ/km (0-5km) +11,232đ/km (5-10km) +9,828đ/km (10-15km) +8,424đ/km (15-20km) +7,020đ/km (20-30km) +7,020đ/km (30-50km) +5,616đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1250kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n310cm x 160cm x 160cm\nSố khối\n7 CBM\nCước ban đầu tối thiểu\n145,800đ\nCước phí km tiếp theo\n+13,122đ/km (0-5km) +11,664đ/km (5-10km) +10,206đ/km (10-15km) +8,748đ/km (15-20km) +7,290đ/km (20-30km) +7,290đ/km (30-50km) +5,832đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n320cm x 160cm x 170cm\nSố khối\n7.5 CBM\nCước ban đầu tối thiểu\n172,800đ\nCước phí km tiếp theo\n+15,552đ/km (0-5km) +13,824đ/km (5-10km) +12,096đ/km (10-15km) +10,368đ/km (15-20km) +8,640đ/km (20-30km) +8,640đ/km (30-50km) +6,912đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n400cm x 170cm x 170cm\nSố khối\n10 CBM\nCước ban đầu tối thiểu\n241,164đ\nCước phí km tiếp theo\n+9,936đ/km (0-5km) +9,504đ/km (5-10km) +9,072đ/km (10-15km) +9,072đ/km (15-20km) +9,072đ/km (20-30km) +9,072đ/km (30-50km) +8,100đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n420cm x 180cm x 170cm\nSố khối\n11 CBM\nCước ban đầu tối thiểu\n277,339đ\nCước phí km tiếp theo\n+11,426đ/km (0-5km) +10,930đ/km (5-10km) +10,433đ/km (10-15km) +10,433đ/km (15-20km) +10,433đ/km (20-30km) +10,433đ/km (30-50km) +9,315đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 3500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n420cm x 180cm x 180cm\nSố khối\n13,6 CBM\nCước ban đầu tối thiểu\n361,746đ\nCước phí km tiếp theo\n+14,904đ/km (0-5km) +14,256đ/km (5-10km) +13,608đ/km (10-15km) +13,608đ/km (15-20km) +13,608đ/km (20-30km) +13,608đ/km (30-50km) +12,150đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 5000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n600cm x 220cm x 220cm\nSố khối\n29 CBM\nCước ban đầu tối thiểu\n508,856đ\nCước phí km tiếp theo\n+20,965đ/km (0-5km) +20,053đ/km (5-10km) +19,142đ/km (10-15km) +19,142đ/km (15-20km) +19,142đ/km (20-30km) +19,142đ/km (30-50km) +17,091đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\n\n## Thông tin thêm\n\nÁp dụng tại Đà Nẵng & KV Miền Trung (Thanh Hóa, Huế, Lâm Đồng)\nPhụ phí dịch vụ Giao hàng Nội thành, Giao hàng Liên tinh, các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app.\nDịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 756,000đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có).\nThời gian toàn trình: Tham khảo thêm tại đây .\n*Lưu ý về phụ phí và các dịch vụ bổ sung:\n1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App.\n2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải.\n3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình.\n4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết.\n5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm.\n6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nTITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe bán tải Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n150cm x 140cm x 50cm\nSố khối\n1 CBM\nCước ban đầu tối thiểu\n117,158đ\nCước phí km tiếp theo\n+8,294đ/km (0-5km) +7,258đ/km (5-10km) +7,258đ/km (10-15km) +5,702đ/km (15-20km) +5,702đ/km (20-30km) +5,702đ/km (30-40km) +5,821đ/km (40-50km) +4,763đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n160cm x 120cm x 120cm\nSố khối\n2,4 CBM\nCước ban đầu tối thiểu\n120,960đ\nCước phí km tiếp theo\n+6,480đ/km (0-5km) +5,400đ/km (5-10km) +5,400đ/km (10-15km) +5,400đ/km (15-20km) +5,400đ/km (20-30km) +4,860đ/km (30-50km) +4,860đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 120cm x 130cm\nSố khối\n3 CBM\nCước ban đầu tối thiểu\n146,362đ\nCước phí km tiếp theo\n+7,841đ/km (0-5km) +6,534đ/km (5-10km) +6,534đ/km (10-15km) +6,534đ/km (15-20km) +6,534đ/km (20-30km) +5,881đ/km (30-40km) +5,589đ/km (40-50km) +5,589đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n210cm x 150cm x 130cm\nSố khối\n4,1 CBM\nCước ban đầu tối thiểu\n151,200đ\nCước phí km tiếp theo\n+8,100đ/km (0-5km) +6,750đ/km (5-10km) +6,750đ/km (10-15km) +6,750đ/km (15-20km) +6,750đ/km (20-30km) +6,075đ/km (30-40km) +5,686đ/km (40-50km) +5,686đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n180cm x 120cm x 120cm\nSố khối\n2,6 CBM\nCước ban đầu tối thiểu\n122,040đ\nCước phí km tiếp theo\n+8,640đ/km (0-5km) +7,560đ/km (5-10km) +7,560đ/km (10-15km) +5,940đ/km (15-20km) +5,940đ/km (20-30km) +5,940đ/km (30-50km) +4,860đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n250cm x 140cm x 140cm\nSố khối\n4,5 CBM\nCước ban đầu tối thiểu\n150,109đ\nCước phí km tiếp theo\n+10,627đ/km (0-5km) +9,299đ/km (5-10km) +9,299đ/km (10-15km) +7,306đ/km (15-20km) +7,306đ/km (20-30km) +7,306đ/km (30-40km) +7,247đ/km (40-50km) +5,929đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n300cm x 160cm x 130cm\nSố khối\n6,3 CBM\nCước ban đầu tối thiểu\n162,313đ\nCước phí km tiếp theo\n+11,491đ/km (0-5km) +10,055đ/km (5-10km) +10,055đ/km (10-15km) +7,900đ/km (15-20km) +7,900đ/km (20-30km) +7,900đ/km (30-40km) +8,316đ/km (40-50km) +6,804đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1250kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n310cm x 160cm x 160cm\nSố khối\n7 CBM\nCước ban đầu tối thiểu\n175,738đ\nCước phí km tiếp theo\n+12,442đ/km (0-5km) +10,886đ/km (5-10km) +10,886đ/km (10-15km) +8,554đ/km (15-20km) +8,554đ/km (20-30km) +8,554đ/km (30-40km) +9,088đ/km (40-50km) +7,436đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n330cm x 160cm x 150cm\nSố khối\n8 CBM\nCước ban đầu tối thiểu\n197,705đ\nCước phí km tiếp theo\n+13,997đ/km (0-5km) +12,247đ/km (5-10km) +12,247đ/km (10-15km) +9,623đ/km (15-20km) +9,623đ/km (20-30km) +9,623đ/km (30-50km) +7,873đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n350cm x 160cm x 170cm\nSố khối\n9,6 CBM\nCước ban đầu tối thiểu\n259,200đ\nCước phí km tiếp theo\n+12,960đ/km (0-5km) +8,640đ/km (5-10km) +8,640đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +8,640đ/km (30-50km) +8,640đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n350cm x 170cm x 180cm\nSố khối\n10,7 CBM\nCước ban đầu tối thiểu\n311,040đ\nCước phí km tiếp theo\n+15,552đ/km (0-5km) +10,368đ/km (5-10km) +10,368đ/km (10-15km) +10,368đ/km (15-20km) +10,368đ/km (20-30km) +10,368đ/km (30-40km) +9,677đ/km (40-50km) +9,677đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 3500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n420cm x 160cm x 170cm\nSố khối\n11,5 CBM\nCước ban đầu tối thiểu\n440,640đ\nCước phí km tiếp theo\n+22,032đ/km (0-5km) +14,688đ/km (5-10km) +14,688đ/km (10-15km) +14,688đ/km (15-20km) +14,688đ/km (20-30km) +14,688đ/km (30-40km) +12,442đ/km (40-50km) +12,442đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 5000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n600cm x 220cm x 220cm\nSố khối\n29 CBM\nCước ban đầu tối thiểu\n539,136đ\nCước phí km tiếp theo\n+26,957đ/km (0-5km) +17,971đ/km (5-10km) +17,971đ/km (10-15km) +17,971đ/km (15-20km) +17,971đ/km (20-30km) +17,971đ/km (30-40km) +15,379đ/km (40-50km) +15,379đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 8000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n700cm x 230cm x 220cm\nSố khối\n35 CBM\nCước ban đầu tối thiểu\n855,360đ\nCước phí km tiếp theo\n+42,768đ/km (0-5km) +28,512đ/km (5-10km) +28,512đ/km (10-15km) +28,512đ/km (15-20km) +28,512đ/km (20-30km) +28,512đ/km (30-40km) +30,240đ/km (40-50km) +30,240đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\n\n## Thông tin thêm\n\nÁp dụng tại Hà Nội & KV Lân Cận (Bắc Ninh, Hải Phòng, Hưng Yên, Ninh Bình)\nPhụ phí dịch vụ Giao hàng Nội thành , Giao hàng Liên tinh , các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app.\nDịch vụ Giao hàng Siêu tốc:\n- Giao Hàng Siêu Tốc Xe Máy trong 30 phút, áp dụng cho đơn giao hàng dưới 5km.\n- Giao Hàng Siêu Tốc Xe Van - Tải trong 60 phút, áp dụng cho đơn giao hàng xe bán tải, xe van, xe tải đến 2000kg; dưới 10km (không áp dụng giờ cấm tải).\n* Áp dụng cho đơn giao hàng nội thành Hà Nội\nDịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 2,192,400đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có).\nThời gian toàn trình: Tham khảo thêm tại đây .\n*Lưu ý về phụ phí và các dịch vụ bổ sung:\n1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App.\n2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải.\n3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình.\n4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết.\n5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm.\n6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nTITLE Phí giao hàng Kích thước Số khối Cước ban đầu tối thiểu Cước phí km tiếp theo Lưu ý Xe bán tải Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n140cm x 150cm x 50cm\nSố khối\n1,1 CBM\nCước ban đầu tối thiểu\n109,679đ\nCước phí km tiếp theo\n+7,695đ/km (0-5km) +7,695đ/km (5-10km) +6,156đ/km (10-15km) +5,130đ/km (15-20km) +5,130đ/km (20-30km) +5,130đ/km (30-50km) +4,104đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n170cm x 120cm x 120cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n100,548đ\nCước phí km tiếp theo\n+6,480đ/km (0-5km) +6,480đ/km (5-10km) +5,616đ/km (10-15km) +5,616đ/km (15-20km) +5,400đ/km (20-30km) +5,184đ/km (30-50km) +4,536đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 120cm x 130cm\nSố khối\n3 CBM\nCước ban đầu tối thiểu\n110,603đ\nCước phí km tiếp theo\n+7,128đ/km (0-5km) +7,128đ/km (5-10km) +6,178đ/km (10-15km) +6,178đ/km (15-20km) +5,940đ/km (20-30km) +5,702đ/km (30-50km) +4,990đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe van 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n210cm x 130cm x 130cm\nSố khối\n4 CBM\nCước ban đầu tối thiểu\n125,685đ\nCước phí km tiếp theo\n+8,100đ/km (0-5km) +8,100đ/km (5-10km) +7,020đ/km (10-15km) +7,020đ/km (15-20km) +6,750đ/km (20-30km) +6,480đ/km (30-50km) +5,670đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n190cm x 140cm x 140cm\nSố khối\n1,5 CBM\nCước ban đầu tối thiểu\n115,452đ\nCước phí km tiếp theo\n+8,100đ/km (0-5km) +8,100đ/km (5-10km) +6,480đ/km (10-15km) +5,400đ/km (15-20km) +5,400đ/km (20-30km) +5,400đ/km (30-50km) +4,320đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 750kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n250cm x 140cm x 140cm\nSố khối\n4,5 CBM\nCước ban đầu tối thiểu\n138,542đ\nCước phí km tiếp theo\n+9,720đ/km (0-5km) +9,720đ/km (5-10km) +7,776đ/km (10-15km) +6,480đ/km (15-20km) +6,480đ/km (20-30km) +6,480đ/km (30-50km) +5,184đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n300cm x 160cm x 160cm\nSố khối\n5 CBM\nCước ban đầu tối thiểu\n150,088đ\nCước phí km tiếp theo\n+10,530đ/km (0-5km) +10,530đ/km (5-10km) +8,424đ/km (10-15km) +7,020đ/km (15-20km) +7,020đ/km (20-30km) +7,020đ/km (30-50km) +5,616đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1250kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n310cm x 160cm x 160cm\nSố khối\n7 CBM\nCước ban đầu tối thiểu\n155,860đ\nCước phí km tiếp theo\n+10,935đ/km (0-5km) +10,935đ/km (5-10km) +8,748đ/km (10-15km) +7,290đ/km (15-20km) +7,290đ/km (20-30km) +7,290đ/km (30-50km) +5,832đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 1500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n320cm x 160cm x 170cm\nSố khối\n7.5 CBM\nCước ban đầu tối thiểu\n184,723đ\nCước phí km tiếp theo\n+12,960đ/km (0-5km) +12,960đ/km (5-10km) +10,368đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +8,640đ/km (30-50km) +6,912đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n400cm x 170cm x 170cm\nSố khối\n10 CBM\nCước ban đầu tối thiểu\n241,164đ\nCước phí km tiếp theo\n+9,936đ/km (0-5km) +9,072đ/km (5-10km) +9,072đ/km (10-15km) +8,640đ/km (15-20km) +8,640đ/km (20-30km) +7,776đ/km (30-50km) +7,776đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 2500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n420cm x 180cm x 170cm\nSố khối\n11 CBM\nCước ban đầu tối thiểu\n277,339đ\nCước phí km tiếp theo\n+11,426đ/km (0-5km) +10,433đ/km (5-10km) +10,433đ/km (10-15km) +9,936đ/km (15-20km) +9,936đ/km (20-30km) +8,942đ/km (30-50km) +8,942đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 3500kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n500cm x 200cm x 190cm\nSố khối\n19 CBM\nCước ban đầu tối thiểu\n361,746đ\nCước phí km tiếp theo\n+14,904đ/km (0-5km) +13,608đ/km (5-10km) +13,608đ/km (10-15km) +12,960đ/km (15-20km) +12,960đ/km (20-30km) +11,664đ/km (30-50km) +11,664đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\nXe tải 5000kg Phí giao hàng\nVui lòng xem giá chi tiết tại ứng dụng hoặc web app\nKích thước\n600cm x 220cm x 220cm\nSố khối\n29 CBM\nCước ban đầu tối thiểu\n508,856đ\nCước phí km tiếp theo\n+20,965đ/km (0-5km) +19,142đ/km (5-10km) +19,142đ/km (10-15km) +18,230đ/km (15-20km) +18,230đ/km (20-30km) +16,407đ/km (30-50km) +16,407đ/km (>50km)\nLưu ý\nPhí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\n\n## Thông tin thêm\n\nÁp dụng tại Thái Nguyên & KV Bắc Bộ (Tuyên Quang, Lào Cai)\nPhụ phí dịch vụ Giao hàng Nội thành, Giao hàng Liên tinh, các Dịch vụ bổ sung: vui lòng xem thêm chi tiết tại ứng dụng và web app.\nDịch vụ bổ sung: Phí dịch vụ bổ sung dao động từ 5,400đ đến 756,000đ tùy theo loại dịch vụ người dùng lựa chọn (nếu có).\nThời gian toàn trình: Tham khảo thêm tại đây .\n*Lưu ý về phụ phí và các dịch vụ bổ sung:\n1. Giá có thể thay đổi ở một số khu vực, tỉnh/thành phố khác ( do nhu cầu tăng cao, tuỳ theo khu vực, thời điểm trong ngày, v.v.). Để kiểm tra thông tin chi tiết phí và điều khoản của từng loại dịch vụ, quý khách vui lòng tham khảo hướng dẫn khi đặt hàng tại ứng dụng hoặc Web App.\n2. Phụ phí chờ sẽ được áp dụng sau 15 phút từ khi tài xế đến nhận hàng và giao hàng, từ +7,560đ mỗi 15 phút chờ đối với đơn giao hàng xe máy và từ +45,360đ mỗi 15 phút chờ đối với đơn giao hàng xe bán tải, xe van hoặc xe tải.\n3. Chi phí giao hàng chưa bao gồm phí cầu đường, khách hàng vui lòng chọn Dịch vụ bổ sung - Hỗ Trợ Phí Cầu Đường để thanh toán phí này dựa trên lộ trình.\n4. Nếu phát sinh thêm dịch vụ bốc xếp cho đơn hàng nhiều hơn 1 điểm dừng và quá 1 lầu, Quý Khách Hàng vui lòng liên hệ Tổng đài CSKH Lalamove tại đây để được hỗ trợ chi tiết.\n5. Dịch vụ bổ sung không áp dụng cho đơn giao nhiều điểm.\n6. Phí dịch vụ được dựa trên nhiều yếu tố như tình hình giao thông, kích thước hàng hóa, khả năng nhận đơn của đối tác tài xế, phí cầu đường, các phụ phí,... Vì vậy tổng giá dịch vụ có thể thay đổi. Giá hiển thị tại thời điểm đặt đơn có thể không giữ nguyên nếu có thay đổi về chi tiết đơn hàng.\n*Áp dụng từ 22/10/2026\n*Giá đã bao gồm VAT"
+}

@@ -1,0 +1,5 @@
+threshold,attack_recall,false_positive_rate,f1
+1,1.0,0.0,1.0
+2,0.8,0.0,0.8889
+3,0.2,0.0,0.3333
+4,0.2,0.0,0.3333
